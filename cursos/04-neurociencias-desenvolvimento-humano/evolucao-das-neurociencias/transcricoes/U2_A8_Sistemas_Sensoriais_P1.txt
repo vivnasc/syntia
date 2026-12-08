@@ -1,0 +1,60 @@
+Sistemas Sensoriais
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 2: Desenvolvimento do Conhecimento Científico
+Aula 8 | Parte 1 | Duração: 13:24
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:01] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências e em particular nesse vídeo vamos conversar um pouquinho sobre os sistemas sensoriais. Então a gente vai começar agora falando da audição. Primeiro, para que vocês consigam entender quais que foram os descobrimentos, a gente vai ter que conversar um pouquinho de como funciona, como que é o sistema de audição, como que a gente faz para escutar. A orelha está dividida em três partes, a orelha externa, que é essa parte que está aqui,
+
+[00:34] a orelha média e a orelha interna. A orelha externa, ela é a parte visível da orelha. Ela tem uma cartilagem elástica que fica na parte exterior e que protege o meato acústico, que é essa região que está aqui, o meato acústico. Ela tem também o tímpano, o tímpano é o limite, o tímpano já é a orelha média, mas esse aqui é o limite entre a orelha externa e a orelha média.
+
+[01:04] A orelha média é, na verdade, um espaço que está recheado por ar e que é denominado cavidade do tímpano. Ele possui o tímpano, que é uma membrana, e possui também os ossículos, que são esses ossinhos que estão aqui, chamados de martelo, bigorna e estribo. Esses são os menores ossos do corpo e eles vão servir para transmitir o som
+
+[01:31] e a gente já vai conversar um pouquinho de sombra e como que é esse efeito. O tímpano, ela é uma lámina delgada, essa lámina que está aqui, de tecido semitransparente, tem um tecido que é chamado conjuntivo, uma lámina semitransparente de tecido conjuntivo. E vai separar, como eu já falei antes, a orelha externa da orelha média. Os ossículos, eles vão conectar a membrana do tímpano com o complexo receptor da orelha interna, que é a cóclea e os canais semicirculares que estão aqui.
+
+[02:02] A orelha interna, então, vai estar formada pelos órgãos sensitivos do equilíbrio, que são os canais semicirculares, que a gente consegue ver aqui, e o órgão da audição, que é principalmente a cóclea. Então, como funciona a audição? Os sons vão entrar pelo meato auditivo externo e vão chegar até o tímpano. Esse tímpano, ele vai começar a mexer e o movimento do tímpano vai gerar o movimento também dos ossículos.
+
+[02:37] E os ossículos vão acabar batendo nessa estrutura aqui, a cóclea. A cóclea, ela está recheada por um líquido e as células nervosas, elas vão ter como se fossem uns pelinhos. E quando o líquido mexe, os pelinhos do líquido, eles mexem também. E esse movimento dos pelinhos vai gerar um impulso elétrico, um potencial de ação,
+
+[03:04] que vai ser conduzido pelo nervo acústico. Então, quais que foram os descobrimentos mais importantes feitos sobre como que o som é transmitido da orelha até o sistema nervoso central? Foi interessante que já há alguns séculos atrás, Hermann von Helmholtz, ele estudou a membrana vacilar. A membrana vacilar é uma membrana que está dentro da cóclea. E ele observou que a frequência das ondas sonoras que estimulam esses neurônios
+
+[03:35] vai gerar um estímulo numa região da membrana vacilar diferente. Isso quer dizer que a gente tem também uma organização tonotópica. Tono de som, do tom, na verdade, se é mais agudo, é mais grave, e topos de lugar. Então, a gente tem uma organização tonotópica no nosso cérebro. Se o som é mais agudo, uns neurônios vão ser estimulados.
+
+[04:02] Se o som é mais grave, outros neurônios vão ser estimulados. E essa informação é conduzida mantendo essa topicidade, essa localização até o cérebro. Então, esse foi um dos primeiros descobrimentos que foram feitos em relação à condução do som até o sistema nervoso central. E pelo Prêmio Nobel de Fisiologia e Medicina, do George von Bequese,
+
+[04:31] ele conseguiu descobrir como que é um mecanismo completo. Ele observou o mecanismo de estimulação físico na cóclea, já que ele observou tanto como que o tímpano estimulava os ossículos, como que os ossículos batendo na cóclea, eles geravam uma amplificação do som, como que os neurônios recebiam esses estímulos e como que era codificada a informação, e como que a informação era enviada através do nervo acústico à região auditiva do córtex no lobo temporal,
+
+[05:05] que a gente já conversou, que era as áreas 41 e 42 de Brodmann. E ele também observou a organização tonotópica das frequências. Se vocês quiserem aprofundar mais um pouquinho sobre como que é feita a condução do impulso sonoro até o cérebro, vocês podem assistir esse vídeo aqui. Falando em relação ao sistema olfativo,
+
+[05:30] a gente vai ter também que conversar um pouquinho sobre como funciona o sistema olfativo para conseguir entender os descobrimentos. A gente já sabe que Ramon e Cajal foi o primeiro em falar a direção do impulso nervoso, que o impulso nervoso sempre é conduzido no mesmo sentido, ele é unidirecional. Esse foi o primeiro descobrimento importante. Esse sentido foi um dos mais tardios a serem descobertos como que funciona, mas é interessante que a olfação é um dos primeiros órgãos no sentido que se desenvolve embriologicamente.
+
+[06:04] Já que permite que o ser humano consiga compreender e se relacionar com o ambiente. É muito importante para a nutrição, para a segurança, para uma boa qualidade de vida, para observar se o alimento está estragado, está estragado, etc. O olfato, ele colabora com o paladar, e a gente já vai conversar sobre isso também na próxima parte dessa videoaula. E eles estão muito relacionados fisiologicamente,
+
+[06:30] mas a gente vai se concentrar principalmente agora na olfação. Então, a olfação vai se iniciar pela inalação de moléculas odoríferas. E elas, essas moléculas odoríferas, vão se ligar no neuroepitélio olfatório, que se encontra nessa placa criboiforme que está aqui. Esse neuroepitélio olfatório tem cerca de 25 milhões de receptores olfatórios presentes dentro da cavidade nasal.
+
+[07:00] E eles são específicos para cada cheiro. Cada cheiro vai ter um receptor olfatório diferente. É uma área muito pequena, ocupa menos de um centímetro quadrado dentro das narinas. Essa região aqui é muito pequena. E está composta por corpos dos neurônios receptores do olfato. Além de outros tipos celulares também. Os neurônios receptores do olfato são neurônios bipolares e eles enviam um único dendrito para a superfície do neuroepitélio,
+
+[07:31] essa região aqui. E eles vão enviar o axônio para o bulbo olfatório, que se encontra nessa região aqui. Esses neurônios são os mais expostos do organismo, porque os dendritos deles estão em contato direto com o ar que é inalado para dentro da cavidade nasal. São axônios finos, são axônios não mielinizados. E grupos desses axônios se organizam em feixes e vão subindo para originar o primeiro par crâniano, que é o nervo olfatório, que vai atravessar essa placa cribiforme que está aqui
+
+[08:02] e vai chegar até o bulbo olfatório. Então, a gente vai conversar mais um pouquinho sobre como é feito o processo de olfação no próximo slide, mas só para que vocês percebam que em 2004,
+
+[08:37] Esses genes, cada um vai codificar para uma substância odorífera diferente e a detecção dessas moléculas odorantes vai produzir o envio do sinal nervoso para o córtex. Esses receptores estão acoplados a proteínas G, que são expressas unicamente no epitelio olfativo. E lembrem que quando a gente fala de receptores acoplados à proteína G, a gente está falando de receptores metabotrópicos.
+
+[09:03] Isso quer dizer que vai ocorrer a transdução do sinal através de uma cascata de reações associadas a essa proteína G. Então, como que é feita a olfação? Bom, primeiro, é necessário que a pessoa cheire alguma coisa e o estimulante odorífero entre dentro da cavidade nasal. Para que seja possível cheirar, o odorante tem que ser volátil.
+
+[09:32] E, ademais, tem que ser ligeiramente hidrofílico para que esses neurônios consigam, para que o odorante consiga atravessar a capa de muco e chegar até o neurônio e o neurônio consiga identificar o odorante. Após essa etapa, a molécula odorífera tem que alcançar, então, a proteína receptora na superfície do epitelio olfatório, que é essa região aqui. E aí, quando tem início, então, a transdução do sinal. A molécula odorífera vai atingir a superfície do epitelio olfatório,
+
+[10:01] vai causar ativação de uma proteína G específica. Essa proteína G específica vai ativar uma cascata de sinais, de sinalização, que vai finalmente produzir a formação de uma molécula que se chama AMP cíclico e vai ativar um canal iônico, que vai gerar um influxo de soja para dentro da célula, gerar um potencial de ação. E esse potencial de ação vai ser enviado para os neurônios seguintes dentro da cadeia.
+
+[10:30] Se vocês querem saber mais sobre o sistema olfatório, também podem assistir esse vídeo aqui. E, finalmente, a gente vai conversar sobre o sistema gustativo. A gente tem a língua, né? A língua é um órgão sensorial, é também um órgão muscular. Ele é um órgão sensorial, então, ele vai ser responsável não só do gosto, mas também da textura, da temperatura da comida que a gente come. Ele está fortemente interligado com o olfato, como a gente conversou antes,
+
+[11:01] e a gustação é a sensação que é produzida a partir da ingestão de algum alimento. A gente vai conseguir sentir um sabor. Tem cinco sabores que são sentidos pela língua. Sabor ácido salgado, doce, eu coloquei dulce, mas é doce, amargo e umami. Umami é uma palavra japonesa que significa delicioso. Delicioso esse umami é o sabor do glutamato sódico,
+
+[11:31] o sabor que tem o shoyu, né? Que tem muito glutamato sódico, é o sabor umami. E cada receptor vai ter um funcionamento diferente. A gente não vai entrar em detalhe, né? Mas vai estar mediado por essas células receptoras do sabor que vão estar agrupadas em esses botões que estão aqui, que vão estar localizados nas papilas gustativas na língua, principalmente na língua, né? E a combinação das aferências gustativas, olfatórias e somatosensitivas,
+
+[12:04] que a gente estava conversando antes, vai ser as informações que vão ser veiculadas para o cérebro e o cérebro vai integrar essas informações para chegar num gosto. Cada botão gustativo, ele é formado de 40 a 60 células sensoriais, como a gente está conseguindo ver aqui. E as células sensoriais vão possuir uma porção que é ciliada, que tem cílios. Lembrem que a palavra cílio significa como pelinho, né? E esses cílios vão ser os que vão captar as substâncias
+
+[12:37] que vão ser detectadas como um gosto. Tem vários tipos de papilas gustativas, também a gente não vai entrar em detalhe, mas o que é importante é que essas informações vão ser veiculadas dessas células sensoriais até um nervo, que vai ser um nervo aferente, que vai depois enviar as informações para o cérebro. Também vocês vão ter aqui um vídeo que vocês podem assistir
+
+[13:02] se vocês tiverem interesse para saber como funciona esse sentido. E na próxima aula a gente vai conversar um pouquinho sobre a visão e o sistema somatosensorial. Vejo vocês na próxima. Até mais!

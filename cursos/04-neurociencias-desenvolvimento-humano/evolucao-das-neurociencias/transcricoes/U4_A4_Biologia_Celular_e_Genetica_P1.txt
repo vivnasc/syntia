@@ -1,0 +1,60 @@
+Biologia Celular e Genética
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 4 | Parte 1 | Duração: 13:02
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:02] Olá, nesse novo vídeo da nossa disciplina Evolução das Neurociências, vamos começar a segunda parte da nossa unidade 4. Em particular, vamos começar a estudar as novas técnicas que foram surgindo para ajudar no estudo das neurociências. Mas antes de começarmos com isso, temos que fazer um pequeno resumo que vai ser útil para entender como que essas técnicas funcionam. E vamos fazer um resumo de biologia celular e de genética. Primeiro, e a gente já conversou isso um pouquinho antes,
+
+[00:30] o que é um organismo vivo? A gente já falou sobre isso na primeira unidade, não sei se vocês lembram, que tinha algumas regras para que a gente conseguisse falar que um organismo é vivo. Primeiro, vai ter que ter um elevado grau de complexidade química e de organização. Ele vai ter que ter sistemas de prestação, transformação e uso da energia do ambiente. Vai ter que ter funções definidas para cada um dos componentes do organismo e a regulação das interações entre eles. Mecanismos para detectar e responder as alterações no ambiente,
+
+[01:02] os seus estímulos, como a gente já conversou muitas vezes. Capacidade de autorreplicação e autoensamblamento e capacidade de mudar ao longo do tempo graças à evolução gradativa. Aqui a gente tem todos os reinos animais, que a gente vai considerar como vivos. Além disso, é importante mostrar que existem muitos milhões de espécies vivas que a gente conhece, mais de 10 milhões de espécies que estão vivendo na Terra hoje.
+
+[01:31] Pode ser muito mais do que 10 milhões. São 10 milhões que a gente tem noção da existência, mas pode ser muito mais. E tem todo tipo de organismo, tem desde células individuais até organismos multicelulares que são formados a partir de uma única célula. Então, essas células, elas devem possuir a maquinária necessária para juntar os materiais do ambiente e construir uma nova célula à sua imagem, com cópias da sua informação que vai ser herdada pelas células filhas.
+
+[02:00] Na imagem aqui, a gente consegue ver que tem uma célula se dividindo nesse momento, gerando uma cópia igual. Essa aqui e essa aqui, as duas estão em fase de divisão. E essas aqui acima, elas acabam de ser divididas. Acabam de se dividir. Uma célula mãe vai formar duas células filhas que são semelhantes, idênticas à célula mãe. Essa aqui também está em processo de divisão. Todas as células vão transmitir as informações usando o mesmo código, o DNA.
+
+[02:32] Tem dois tipos de células em particular, temos as células que são chamadas de eucariontes, como todas as células do organismo humano, elas são eucariontes. Por quê? Porque a informação genética, o DNA, vai estar guardado dentro de um núcleo. Esse núcleo vai ter uma membrana externa que vai separar o núcleo do restante do interior da célula. Membrana nuclear, chamada.
+
+[03:01] E essa célula vai ter algumas outras estruturas e vai ter uma membrana externa que vai dividir o interior da célula do exterior. As células que são chamadas de eucariontes, elas não têm o DNA em um envoltório particular. Elas têm o DNA simplesmente solto no citoplasma, como a gente está conseguindo ver aqui. A membrana celular é uma parte muito importante da célula, porque ela define a periferia da célula, ela define o que é dentro da célula e o que é fora.
+
+[03:34] A gente já conversou bastante sobre a membrana celular dos neurônios, mas é importante lembrar que isso é uma bicamada lipídica, ou seja, que tem duas camadas de lipígios, e que ela é seletivamente permeável. A gente já falou sobre isso, para que qualquer coisa que seja um pouquinho maior de tamanho possa ingressar dentro da célula, tem que ter um receptor específico que permita o ingresso dessa substância.
+
+[04:00] Então, pode ser um íon, as moléculas de água geralmente elas atravessam livremente, algumas moléculas muito pequenas também. Mas se tiver um pouquinho mais de carga, ou se for um pouquinho maior, precisa ser um transportador específico. Essa membrana possui proteínas que vão atuar no transporte, como eu falei antes, mas também vão atuar na recepção de sinais, como essas que estão aqui, e vai ter enzimas também. Relembrem que essas enzimas vão ser proteínas que vão catalisar alguma reação química. Dentro da membrana, na parte interior, vai estar o citoplasma.
+
+[04:34] O citoplasma é composto pelo citossol, que é um líquido, e por partículas que estão em suspensão, que vão ter uma função específica. O núcleo das células eucariontes, ela vai armazenar e replicar o genoma. Quando for necessário, esse genoma vai ser replicado para ser, por exemplo, transformado em duas células filhas. Como a gente conversou antes, nos eucariotas vai ter uma membrana nuclear,
+
+[05:01] nos procariotas não vai ter uma membrana. Nos eucariotas, a gente vai ter, além disso, umas organelas membranosas, como essa que está vendo aqui, o retículo endoplasmico rugoso, o aparelho de Golgi, e algumas outras estruturas que vão ajudar na síntese, por exemplo, de proteínas. E o citoesqueleto vai ser a estrutura subjacente a todas essas organelas que vão acabar organizando o citoplasma. Temos alguns tipos diferentes de moléculas dentro das células,
+
+[05:32] e essas moléculas podem ser organizadas em diferentes níveis. Quando a gente chama de unidades monoméricas, é como o pequeno pedacinho que forma cada uma dessas grandes moléculas que a gente vai ter no final. Então, por exemplo, o DNA, ele é composto por pequenos pedacinhos, que são os nucleotídeos. As proteínas, elas são compostas por pequenos pedacinhos, que são os aminoácidos. E a celulose, que é parte da estrutura da célula,
+
+[06:00] que permite que a célula tenha uma estrutura rígida definida, vai estar composta por açúcares, no caso das células das plantas. A celulose é específica das células das plantas. Essas macromoléculas, por sua vez, elas vão se agregar para formar complexos supramoleculares. Então, a cromatina vai ser um agregado de moléculas de DNA. A membrana plasmática vai ser um agregado de lipídios, de proteínas, de glicoproteínas e outras substâncias.
+
+[06:32] Então, esse aqui é o complexo supramolecular. E a parede celular, que está presente nas plantas, como eu falei, vai ser um complexo de celulose. E tudo isso junto vai formar as diferentes células e as organelas que estão dentro das células. Então, só para ter um exemplo de como que seria uma organização supramolecular, a gente tem aqui as bases nitrogenadas, que a gente vai conversar um pouquinho mais para frente, são os nucleotídeos.
+
+[07:01] As bases nitrogenadas formam os nucleotídeos. E essas bases nitrogenadas, os nucleotídeos, eles vão se agregar para formar o DNA. Esse DNA vai formar uma hélice dupla, quando falamos de Watson e Crick. E esse DNA também vai se enrolar sobre si mesmo, e junto com algumas proteínas, que são chamadas distonas, que a gente vai ver na última parte dessa unidade, vão se enrolar sobre si mesmo
+
+[07:30] para formar uma estrutura um pouco mais apertada. E essa estrutura vai se enrolar sobre si mesma também, e tudo isso vai formar os cromossomos, que é o que a gente vê quando estuda, por exemplo, uma célula em processo de divisão celular. A mesma coisa acontece com as proteínas. Originalmente, uma proteína não é mais do que uma cadeia de aminoácidos, cada um desse sendo um aminoácido. Só que essas cadeias de aminoácidos podem se agregar de diferentes modos, formando uma alfa-hélice
+
+[08:00] ou formando uma folha beta. E essas estruturas secundárias podem, por sua vez, se agregar para formar uma estrutura terciária, ou seja, uma proteína enrolada sobre a estrutura secundária enrolada sobre si mesma. E como, por exemplo, no caso da hemoglobina, são quatro proteínas que estão interagindo entre elas, como essa que a gente consegue ver aqui. Então, essa aqui que seria a estrutura quaternária.
+
+[08:30] São agregados de várias moléculas de proteína que vão precisar da existência das outras para terem a sua função. Conversando um pouquinho em relação aos ácidos nucleicos, a gente vai ter dois tipos, o DNA e o RNA. O DNA é o encarregado de codificar a informação genética, mas os dois vão ter mais ou menos a mesma estrutura. Vai ter uma base nitrogenada, que é isso que a gente consegue ver aqui na imagem. Então, tem dois tipos de bases nitrogenadas,
+
+[09:02] as purinas e as pirimidinas. As purinas vão ser adenina e guanina. As pirimidinas do DNA vão ser timina e citosina, mas no RNA, a timina é substituída pelo uracilo. Então, no RNA, as bases nitrogenadas vão ser adenina, uracilo e citosina. Essas bases nitrogenadas, elas vão se unir de um jeito específico. A adenina sempre se une com timina e guanina sempre se une com citosina.
+
+[09:31] E no caso do RNA, a adenina une com uracilo. Essas bases nitrogenadas, elas vão ser parte de um nucleotígio, que vai ser um açúcar com um grupo fosfato e a base nitrogenada. A gente vê a base nitrogenada aqui, o açúcar e o grupo fosfato. As cadeias de DNA, então, vão ser simplesmente moléculas e nucleotígios que vão estar ligados um com o outro para formar a cadeia de DNA. E no caso do DNA,
+
+[10:00] essas vão ser duas cadeias que vão formar a dupla hélice, como a gente já conversou, e no caso do RNA, vai ter uma cadeia simples. Vamos conversar um pouquinho mais sobre o DNA? E é importante que o DNA, como a gente já falou também, ele vai guardar as informações genéticas da célula. como eu falei antes, é uma cadeia de DNA. A gente vai ter aqui, por exemplo, uma adenina e aqui uma timina. As duas cadeias vão estar ligadas entre si por uniões,
+
+[10:31] que se chamam de ponte hidrogênio, entre as duas bases nitrogenadas, entre a adenina e a timina. Aqui, entre a guanina e a citosina, a mesma situação. temos a formação de pontes hidrogênio. o DNA, ele vai guardar as informações genéticas da célula e o genoma é a sequência completa do DNA da célula. Quando a gente chama, quando a gente pensa no projeto genoma humano, o que aconteceu foi que todo o DNA foi sequenciado,
+
+[11:00] ou seja, as pessoas souberam exatamente que posição tinha cada uma das bases nitrogenadas dentro de uma célula do corpo. A sequência linear do DNA, essa sequência que está aqui, o que vai fazer é codificar proteínas com estrutura tridimensional. E aí, a gente começa a conversar um pouquinho sobre o chamado dogma central da biologia molecular. O DNA, ele pode se replicar a si mesmo, e aí vai formar uma célula filha,
+
+[11:31] a partir de uma mãe, forma duas filhas idênticas à mãe. ele pode ser transcribido também e vai formar uma cadeia de RNA. Esse RNA, ele pode ser traduzido e pode formar uma proteína. A transcrição vai ocorrer porque o DNA e o RNA têm praticamente a mesma linguagem, são bases nitrogenadas. Mas a tradução vai ocorrer tem que transformar cada uma, cada grupo de três bases nitrogenadas
+
+[12:01] em um aminoácido. tem que ter uma mudança na linguagem. A linguagem entre o DNA e o RNA é praticamente o mesmo. A linguagem entre o RNA e a proteína é uma linguagem totalmente diferente. é chamado de tradução. Isso aqui é o dogma central da biologia molecular. A informação genética é expressada através da produção de RNA e proteínas. As células vão usar essas proteínas como catalisadoras das reações, como a gente conversou
+
+[12:31] antes, as enzimas vão ter função estrutural, vão gerar os movimentos. Cada proteína é codificada por um gene específico dentro da cadeia do DNA. A tradução de RNA para proteína, os mecanismos são iguais em todos os tipos celulares e as células precisam de energia para realizar esse processo. na próxima aula a gente vai conversar, aproveitando que fizemos esse pequeno resumo, sobre quais que são os modelos que a gente usa atualmente
+
+[13:01] na próxima aula. Até mais!

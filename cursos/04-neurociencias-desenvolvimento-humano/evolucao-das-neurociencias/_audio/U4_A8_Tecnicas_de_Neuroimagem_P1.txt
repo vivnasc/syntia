@@ -1,0 +1,66 @@
+Técnicas de Neuroimagem
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 8 | Parte 1 | Duração: 14:38
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. As afirmações clínicas são da videoaula e não foram verificadas para uso diagnóstico.
+
+[00:01] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências. E nesse vídeo a gente vai conversar sobre diferentes técnicas de neuroimagem. Vamos começar primeiro fazendo um pequeno repasso dos planos anatômicos. A gente conversou isso no primeiro módulo, mas eu queria que vocês lembrassem que a gente vai ter um eixo crânio-caudal, que significa de cima para baixo, um eixo de direita para a esquerda e um eixo anteroposterior, que vai na frente e sai atrás.
+
+[00:31] E temos também três planos que vão estar sendo definidos. Vamos ter o plano coronal, que vai fazer fatias nesse sentido, o plano sagital, que vai ser nesse sentido, e o plano axial, que vai ser assim. Então a gente consegue ver aqui uma imagem, por exemplo, de um plano sagital, que é esse plano que a gente vê aqui na imagem, uma imagem de um plano coronal, que é esse plano que a gente está vendo aqui, e uma imagem de um plano axial, que é esse que a gente está vendo aqui,
+
+[01:00] da região do cérebro. Vamos começar primeiro conversando um pouco sobre a tomografia computadorizada e a ressonância magnética nuclear. Nos dois casos, a gente consegue fazer cortes bidimensionais. E é muito importante, por exemplo, na tomografia computadorizada, que muitas vezes os cortes não são exatamente no plano axial que a gente conhece. Às vezes eles vêm ligeiramente, com uma ligeira inclinação. Isso é para conseguir maximizar a área do cérebro,
+
+[01:33] que a gente vai ver e minimizar a exposição aos raios X, que a gente vai conversar um pouquinho para isso. Mas sempre que a gente faz tanto uma tomografia computadorizada como uma ressonância magnética, tem que vir com uma imagem localizadora que vai mostrar que parte do cérebro que está sendo visto em cada uma das imagens. Conversemos então um pouquinho sobre a tomografia computadorizada. E como eu falei anteriormente, ela está baseada em tecnologia de raios X.
+
+[02:04] Então, é um escâner redondo, como a gente está conseguindo ver aqui, que a pessoa vai entrar dentro desse escâner e a cama vai parar e a pessoa vai receber uma série de feixes de raios X. E a detecção vai ser feita pelos sensores que estão do extremo oposto de onde o feixe é emitido. E todas essas imagens vão ser colectadas por um computador e analisadas.
+
+[02:31] Pode ser uma reconstrução 2D. Hoje em dia também tem reconstrução em três dimensões. E ela vai identificar a densidade dos tecidos. As áreas que são mais escuras são chamadas de hipodensas, que a gente vai ver em negro. As áreas mais claras são chamadas de hiperdensas, que a gente vai ver branca. E o tecido isodenso é o tecido que é mais cinzento. Então, só para ver uma imagem aqui, a gente tem aqui o tecido hiperdenso, que é o osso.
+
+[03:01] É a imagem que está representando o crânio. A região mais escura é o tecido hipodenso. E o cérebro que é isodenso. Ele tem uma densidade cinza. Então, se chama-se isodenso. Nesse tipo de imagens, a gente vai conseguir, por exemplo, identificar osso, como a gente está vendo aqui, dano no osso. Hemorragia, sangramento, mudanças neuropatológicas
+
+[03:30] produzidas por algum tipo de problema, como um edema, um tumor, objetos estranhos. Aqui na imagem, a gente está vendo, por exemplo, um infarto cerebral. E o infarto cerebral, a gente só consegue enxergar umas seis a doze horas após o evento e vai aparecer com uma região hipodensa provocada pelo edema e pela morte celular dos neurônios e de outros tipos celulares da região. Agora, também pode ser estudada a hemorragia. Se a gente tem uma hemorragia fresca,
+
+[04:01] ela vai parecer hiperdensa, ou seja, mais branca, parecida com o osso. Se duas, três semanas depois da hemorragia, a gente consegue ver como uma região hipodensa. Então, segundo o período em que essa hemorragia seja estudada, vai ter uma coloração diferente. Essa técnica é mais barata que outras técnicas que usam campo magnético, que a gente vai ver agora mesmo. Mas essa, por exemplo, essas técnicas de campo magnético estão contraindicadas para pessoas, por exemplo,
+
+[04:30] com um marcapasso. Então, essa técnica aqui pode ser feita com pessoas Também essa técnica pode ser feita com contraste. O contraste que é dado geralmente é iodo. E o iodo é uma substância que é hiperdensa. Então, ela vai servir para marcar mais fortemente as áreas de maior vascularidade, ou onde a barreira hematoencefálica tenha sido rompida. A ressonância magnética é uma técnica que é baseada
+
+[05:02] na ressonância, na frequência de ressonância dos núcleos atômicos. Em particular, ela usa os prótons, ou o núcleo de hidrogênio, o núcleo mais comum utilizado é esse aqui. E o que vai acontecer é que esses núcleos vão estar todos em uma direção diferente. Esses núcleos vão ter uma propriedade que é chamada de spin, que a gente não vai entrar em detalhes aqui, mas cada um vai estar orientado em um sentido diferente. E quando eu coloco um campo magnético,
+
+[05:30] esses spins vão se orientar todos no sentido do campo magnético. Quando o campo magnético é desligado, a molécula relaxa, nesse caso aqui o próton relaxa, e volta a seu spin normal, e nessa volta ela libera energia. E essa máquina o que vai fazer, então, é medir esse tipo de liberação de energia. As imagens, então, vão ser chamadas de hiperintensas, que são as áreas mais brilhantes. Como a gente tem uma maior quantidade de prótons,
+
+[06:01] por exemplo, na água, as estruturas com mais água vão ser mais brilhantes, e as estruturas com menos água vão ser mais escuras, por exemplo. E a resolução espacial é muito melhor que na tomografia computadorizada. Eu posso seguir, por exemplo, uma hemorragia, e a gente vai conversar um pouquinho sobre isso, como que esse seguimento é feito. É interessante também que os prótons vão voltar em dois tempos para o estado inicial. Um tempo que é chamado de relaxação T1 e outro tempo que é chamado de relaxação T2.
+
+[06:33] Então, a gente consegue obter imagens de dois tempos diferentes, como a gente está vendo nessa imagem aqui. Temos o tempo de relaxação T1 e o tempo de relaxação T2. No tempo de relaxação T2, tudo que seja líquido aparece muito brilhante, muito hiperdenso. Então, foi utilizada uma segunda técnica, nesse caso aqui, que permite fazer que o tecido que aparece mais intenso, a água, principalmente o líquido cefalorraquígio,
+
+[07:03] apareça na cor negra. E isso vai permitir que, se eu tenho algum tipo de lesão, por exemplo, não seja coberto pelo brilho do líquido cefalorraquígio, nesse caso aqui. Então, aqui a gente está vendo um paciente de oito anos que tem encefalite de Rasmussen. Não sei se vocês conhecem, mas esse tipo de encefalite é uma encefalite muito grave, que geralmente precisa
+
+[07:32] a remoção de um hemisfério inteiro. É um hemisfério inteiro que tem processos epiléticos, então precisa a remoção de todo o hemisfério. Então, aqui a gente tem as diferenças de cores, né? Para cada um desses tempos e para o FLIR. E a gente consegue ver que vai ter, por exemplo, a substância branca vai ser branca no T1, mas vai ser cinza escura, como a gente consegue ver aqui no T2, e no FLIR é mais cinza.
+
+[08:01] Aqui a gente está conseguindo ver também. A água vai ser negra no T1, ou seja, nesse caso aqui o líquido cefalorraquígio, vai ser branca no T2 e vai ser cinza escura no FLIR. E assim a gente consegue ver e mapear as diferentes, por exemplo, lesões dentro do cérebro. O RMN tem algumas vantagens. Por exemplo, ela é de muito alto contraste e ela tem uns detalhes anatômicos muito impressionantes.
+
+[08:31] As imagens são muito claras e podemos tirar imagens também das estruturas vacilares, do tronco encefálico, da medula. Então, é muito importante para, por exemplo, esse tipo de lesões. Mas ela é muito demorada e é muito cara também. A performance não é tão boa quanto na tomografia computadorizada, que permite fazer a progressão temporal. E ela não é boa para, por exemplo, hemorragias recentes ou danos em estruturas ósseas.
+
+[09:00] Então, se eu tenho um osso quebrado, é mais provável que faça uma tomografia computadorizada que uma ressonância magnética. E como a gente conversou antes, não pode ser feito em pacientes com marcapassos ou com fragmentos metálicos. As tomografias computadorizadas são muito rápidas e elas têm uma melhor performance quando se trata de osso e hemorragias. Mas as imagens não são de tão boa resolução. Isso a gente conseguiu ver um pouquinho nas imagens que eu mostrei. E também existe um efeito de mascaramento pela presença dos ossos, que são muito brilhantes.
+
+[09:31] A mesma coisa acontece no RMN, com a presença da água, mas isso pode ser melhorado com a técnica do FLER. Uma outra técnica que é derivada da ressonância magnética é a imagem de difusão por ressonância magnética, que também serve para mapear água. Essa técnica vai usar um tempo de aquisição muito rápido, leva um minuto o tempo total de escaneamento e vai ter gradientes para medir a difusão cerebral dos prótons
+
+[10:00] das moléculas de água no tecido cerebral. É uma técnica que pode detectar mudanças celulares associadas, por exemplo, a um derrame isquêmico agudo e ela permite, sim, observar derrames com uns 30 minutos que se iniciou o processo, por exemplo. E ela baseia-se, então, na ideia de que as moléculas de água podem difundir de igual modo e igual probabilidade, porque não tem nenhum impedimento para atravessar
+
+[10:32] as membranas celulares, mas se tem alguma estrutura que impede a difusão, por exemplo, aqui a gente vê os ventrículos, não vai poder difundir por essa região. Outras técnicas, mas essa técnica, por exemplo, é uma técnica muito invasiva, é a neuroangiografia e serve para ver os vasos sanguíneos. É uma técnica invasiva porque o paciente precisa estar sedado e o cateter precisa ser inserido com contraste e o cateter vai chegar
+
+[11:00] até os vasos do cérebro para fazer a angiografia. Mas permite detectar, por exemplo, placas ateroscleróticas, aneurismas, malformações e permite também ajudar no planejamento de neurocirurgias. As técnicas de neuroimagem funcional são técnicas que permitem estudar a fisiologia das estruturas. Então, a gente tem, por exemplo, a primeira que foi descoberta, foi o primeiro método desenvolvido, foi o eletroencefalograma.
+
+[11:31] E ele vai permitir medir as correntes elétricas que estão no cérebro. Cada uma dessas correntes elétricas vai ser medida por um eletrodo, como esses que a gente está vendo aqui. E o padrão, o tipo de onda que a gente vai observar vai depender do estado de alerta do paciente, por exemplo. Mas tem outras técnicas mais modernas, por exemplo, neuroimagem funcional por tomografia por emissão de positrones. Nesse caso, se utilizam radioisótopos radioativos.
+
+[12:01] A gente está vendo alguns exemplos aqui na imagem. Vemos aqui uma ressonância magnética e aqui temos um radioisótopo radioativo que funciona para consumo de glicose, um que funciona para marcar tumores malignos. Lembre-se que quando a gente tem um tumor, aumenta o consumo de glicose nessa região. Esse é todo o mesmo cérebro, né? Nos tumores, geralmente no centro, o oxigênio não chega. Então, tem hipóxia, que é falta de oxigênio na região.
+
+[12:31] E aqui tem um marcador para tumores gliais, sim? Aqui tem um marcador também para proliferação celular. Então, a gente consegue ver que provavelmente essa pessoa tem um paciente, esse paciente tem um tumor nessa região e foi visto isso através de vários tipos de marcadores diferentes. A ressonância magnética funcional, ela vai trabalhar detectando a deoxiemoglobina. A deoxiemoglobina é a hemoglobina que aparece quando os neurônios estão muito ativos, né?
+
+[13:03] É porque o oxigênio, ele é carregado pela hemoglobina e quando a hemoglobina, ela não tem mais o oxigênio, é chamada de deoxiemoglobina, sim? Então, a ressonância magnética funcional vai detectar esta substância e vai poder fazer um correlato entre a atividade dos neurônios e grau de consumo de oxigênio. E a eletroencefalografia e a magnetoencefalografia, a gente já conversou um pouquinho da eletroencefalografia,
+
+[13:31] que mede corrente elétrica no cérebro. A magnetoencefalografia mede campos magnéticos gerados pelas correntes e servem para medir a atividade eletrofisiológica dos neurônios. Aqui a gente consegue ver algumas vantagens e desvantagens de cada uma dessas técnicas. Da tomografia computadorizada, a principal desvantagem é a radiação. Da ressonância magnética nuclear, é que é caro, sim, não aparece aqui, mas é caro e não pode ser usado com todos os pacientes.
+
+[14:01] A ressonância magnética funcional leva muito tempo de processamento. O PET é invasivo porque precisa a injeção de um contraste. E o EEG e o que mede campos magnéticos, eles vão ter uma boa resolução, mas não serve para avaliar todo tipo de doença. Serve mais, por exemplo, para pacientes epiléticos. Muito bem, esse aqui é o final da nossa aula e na próxima aula a gente vai conversar um pouquinho
+
+[14:35] Até a próxima aula.

@@ -1,0 +1,66 @@
+Epigenética
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 9 | Parte 1 | Duração: 14:46
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:00] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências e nesse vídeo vamos começar a última parte da nossa unidade 4 intitulada Novos Descobrimentos do Campo das Neurociências. Em particular, vamos conversar agora um pouco sobre a epigenética. A epigenética foi proposta há muito tempo atrás, como sendo uma probabilidade que ela existisse, para expressar uma camada extra de informação que permite que as células sejam diferenciadas em diferentes tipos celulares.
+
+[00:33] Então, a gente tem um óvulo fertilizado com um espermatozoide, vamos pensar em um humano, e tem só um tipo celular. Mas quando esse óvulo começa o processo de divisão, no começo essas células são todas iguais, mas depois elas vão se diferenciando. E essa diferenciação vai dar lugar finalmente a todos os tipos de tecido que conhecemos no embrião. No embrião e no corpo humano depois, né?
+
+[01:01] Então, só para lembrar um pouquinho, a gente falou sobre os ácidos nucleicos, falamos que em uma célula eucarionte, esses ácidos nucleicos vão estar dentro do núcleo, e o núcleo vai estar delimitado por uma membrana, que vai ser chamada de membrana nuclear. Esse núcleo vai possuir dentro o código genético, que é o DNA. O DNA vai estar formado por bases nitrogenadas dentro de um núcleo tígio, que vão ser adenina, timina, guarina e citocina.
+
+[01:30] E o RNA vai ser a molécula encarregada da produção, por exemplo, das proteínas. Então, o RNA vai ser cadeia simples e vai ser a transcrição do DNA para a formação das proteínas, por exemplo. E em lugar de ter timina, o RNA tem uracil. E esse DNA, em particular, dentro do núcleo, ele também, e a gente já conversou um pouquinho sobre isso, não se encontra a cadeia dupla, assim, livremente,
+
+[02:00] senão que ela vai se encontrar formando estruturas muito complexas, que a gente também já conversou sobre isso, né? As estruturas que chamamos de terciárias ou quaternárias. Então, o DNA, ele tem uma cadeia linear, né? Formando uma dupla hélice com a outra cadeia complementar. E esse DNA vai se enrolar sobre si mesmo através de uma proteína que vai formar como um núcleo. Esse núcleo é chamado de nucleosomo.
+
+[02:31] E essa proteína que ajuda na formação desse nucleosomo é chamada de uma histona. Essas histonas vão se encontrar, né? Ao longo de toda a cadeia do DNA, formando umas outras estruturas muito mais complexas, que é essa que está aqui. E essa cadeia, essa fibra, né? Que podemos chamar, ela também se encontra enrolada sobre si mesma e com mais proteínas que ajudam nesse enrolamento até que finalmente chegamos a um cromossomo.
+
+[03:01] Esse grau de complexidade é tudo mediado por proteínas, como podemos ver aqui, né? O DNA mais simples, depois as histonas que vão ajudar no enrolamento das proteínas e o enrolamento mais ajustado de todos, que é finalmente o cromossomo. A cromatina tem dois estados. A cromatina é justamente esse DNA enrolado nas histonas, né? Podemos encontrar a heterocromatina,
+
+[03:32] que é a cromatina mais condensada e como essa cromatina está muito condensada, muito apertada, então as proteínas não conseguem entrar dentro dela e esses genes são inactivos. Quer dizer, por exemplo, a RNA polimerase não consegue entrar lá e não consegue produzir a cadeia de RNA para gerar a proteína, né? Tem dois tipos de heterocromatina. Tem a cromatina, que é chamada de facultativa, que é diferente para cada tipo celular,
+
+[04:00] então tem proteínas que não se expressam em um tipo celular e se expressam em outro, ou para cada tempo da célula. Uma célula que precisa expressar uma proteína em algum momento, mas não precisa expressar depois, então essa cromatina se condensa. Mas também tem a chamada de constitutiva, que vai ter um papel estrutural, vai permitir que esse cromossomo mantenha sua estrutura. Então tem os centrômeros, que é o centro do cromossomo, os telômeros, que são as partes mais externas, e os cromosomos sexuais,
+
+[04:30] que têm também muita heterocromatina constitutiva. é a cromatina que está mais aberta e as proteínas, então, conseguem entrar e sintetizar o RNA para produzir as proteínas que essa célula precisa. Então, diferentes marcações estão associadas com a eucromatina e a heterocromatina. Vamos estudar um pouco como que foi o descobrimento da epigenética. E o primeiro em falar de, não do termo epigenética,
+
+[05:01] mas começar a estudar, foi Art Riggs. E ele falou que, ele começou a estudar que as mudanças na expressão gênica hereditária, que ocorrem sem mudança na sequência de DNA. Então, eu vou ter uma mudança na expressão das proteínas, quer dizer que eu vou produzir mais ou menos uma proteína, o que vai dar uma mudança no fenótipo, ou seja, o que eu consigo observar com os meus olhos, mas não tem uma mudança nas sequências de DNA. Ele observou que tem dois tipos desse tipo de mudanças.
+
+[05:32] A primeira é a hereditariedade mitótica, quer dizer, a mãe vai produzir duas células filhas que são idênticas a ela. E essas duas células vão expressar os mesmos genes. Essa homogeneidade é para manter a identidade celular. Eu não posso fazer muitas mudanças nesse momento, porque eu tenho que manter a identidade celular. E depois tem alguns tipos de reprogramação epigenética. Por exemplo, o ovócito e o espermatozoide têm que passar por algumas mudanças
+
+[06:01] epigenéticas. No desenvolvimento do embrião, também tem que ter algumas mudanças que vão permitir que as células se diferenciem para um ou outro tecido. E o começo da diferenciação celular. Quando a gente fala de diferenciação celular, podemos pensar em várias causas. Em atividades de fatores de transcrição muito específicos para cada uma das linhagens, mas também em marcações epigenéticas no DNA, que vão determinar o princípio, o fim
+
+[06:30] e o centro de um cromosomo, propiciar estrutura para o cromosomo e alterar como que esse gene é lido. Ou seja, a ativação ou silenciamento de uma proteína, de um gene para produzir uma proteína. E isso vai gerar a diferenciação de cada um dos tipos celulares que encontramos no corpo humano ou em qualquer animal multicelular. Então, tem alguns tipos de modificações epigenéticas que vamos estudar. Vamos ver principalmente
+
+[07:00] a metilação de DNA, as modificações pós-traducionais de histonas e o remodelamento da cromatina variante de histonas. Não vamos entrar em detalhe no RNA não codificante. Mas primeiro, então, vamos falar um pouquinho sobre a metilação do DNA. Essa metilação vai ocorrer na citocina, na base nitrogenada da citocina e vai ter uma sustitução de um próton ou de um hidrogênio por um grupo metilo.
+
+[07:30] Essa modificação epigenética é muito estável e geralmente está relacionada ao silenciamento de genes. se eu encontro muitas dessas modificações é porque esse gene não vai ser transcrito. Então, ele vai ocorrer em regiões muito específicas do DNA. Essa modificação é mutagênica porque esse grupo metilo depois pode ser modificado e obter, no lugar de uma citocina, uma tirocina nesse lugar. Então, pode gerar algum tipo de mutação,
+
+[08:00] uma timina, desculpa, pode gerar algum tipo de mutação. E tem uma teoria que é um modelo da defesa genômica que fala que se essa mutação, se essa metilação é mutagênica, deve ter que ter algum benefício para o organismo ou o organismo não faria isso. Não é que não faria, mas as mutações seriam muito mais prejudiciais que os benefícios trazidos pela metilação. essa metilação tem que ter algum tipo de benefício
+
+[08:31] para o organismo. As regiões em que esse DNA está metilado são várias regiões diferentes dentro de um gene. Tem umas regiões que são chamadas de ilhas CPG, muitas bases C e muitas bases G nessa região, que geralmente estão no começo do gene, que vocês lembram, o começo do gene é a região promotora, a que vai incentivar a transcrição desse gene e, portanto, vai regular
+
+[09:00] a expressão dos genes próximos. Como a gente já conversou, a metilação gera silenciamento, se o promotor, que é o que estimula a transcrição, está metilado, é provável que essa proteína não seja produzida, o RNA não seja transcrito e o RNA não produz a proteína a partir da tradução. Então, as regiões que são intergênicas, no meio de dois genes, elas também estão metiladas, isso vai ajudar a manter
+
+[09:30] a integridade do genoma e também vai ajudar a silenciar promotores, alguns promotores que não são necessários e os animais que são nocaute na enzima que metila essas citocinas, elas apresentam inestabilidade genômica, isso quer dizer que elas não têm o que chamamos de genes frágeis, Os elementos repetitivos, eles estão geralmente metilados também pelas mesmas razões que a gente
+
+[10:00] conversou anteriormente, manter a integridade genômica, prevenir transposição que a mudança de um gene de uma região principalmente na parte de formação das gametas, dentre outras características. As modificações pós-traducionais de histonas também é um tipo de variação epigenética, a maior parte das modificações vão ocorrer na cauda N-terminal das histonas, essa que a gente tem aqui na imagem é uma histona e essa histona está formada
+
+[10:30] por quatro proteínas, aqui temos um tipo de histonas, existem outros, temos a histona H4, H3, H2B e H2A e isso que a gente vê aqui é a sequência de aminoácidos da cauda N-terminal de cada uma das histonas e isso que a gente tem aqui é cada uma das modificações que cada um desses aminoácidos pode acontecer, pode ser acetilação, pode ser metilação, fosforilação, ubiquitinação, citrulinação,
+
+[11:00] tem vários tipos de modificações e cada uma vai ajudar a incentivar ou não a transcrição por exemplo de um gene. Essa característica das histonas é chamada do código das histonas, assim como a gente tem o código genético, esse aqui é o código das histonas, porque existe uma variação tão grande de modificações pós-traducionais que podem ser feitas em histonas que a gente até agora ainda não sabe como que cada uma delas e em particular
+
+[11:30] como que a somatória de todas elas vão modificar a atividade por exemplo dessa proteína. O remodelamento da cromatina é outro processo de modificações epigenéticas porque a gente já viu que se a cromatina está mais condensada as proteínas têm mais dificuldade em entrar e o que vai acontecer vai ser que esses genes não vão ser transcritos. Então as proteínas que ajudam no remodelamento da cromatina vão reconhecer as modificações das histonas e vão gerar
+
+[12:00] um complexo com as histonas para gerar esse remodelamento da cromatina. Pode ser para condensar ela mais ou para tentar esticar ela para que as proteínas consigam entrar. Todas elas são dependentes de ATP. ATP é a molécula de energia da célula. Então todas essas modificações precisam energia. Mas é interessante que ainda não é conhecida a ordem em que ocorrem os processos. se a modificação vem primeiro o remodelamento vem depois ou como que funciona esse complexo
+
+[12:30] que permite o remodelamento da cromatina. E finalmente o último que a gente vai conversar é sobre as histonas as variantes de histonas a gente falou de H3 H4 que são as mais comuns mas a gente tem muitos tipos de histonas diferentes. Cada histona vai ter uma característica diferente. aqui a gente tem as histonas que são características das células somáticas e aqui que são características das células germinativas
+
+[13:00] como as gametas então cada histona pode aumentar a estabilidade diminuir a estabilidade pode ter aminoácidos diferentes que podem ser modificados tem muitas que ainda não são conhecidas as características delas e são depositadas essas histonas essas variantes utilizando as proteínas remodeladoras da cromatina eu coloquei algumas funções diferentes das histonas aqui mas na verdade tudo isso ainda está em investigação porque tem como eu falei o código das histonas que a gente
+
+[13:30] ainda não sabe muito bem como funciona mas uma coisa que é interessante que tem muitos experimentos sendo realizados com a epigenética e eles consideram por exemplo que é um modo de ter a memória que pode ser transmitida de mãe para filho então tem um experimento feito com pessoas que atravessaram um período muito ruim de uma guerra eu não lembro qual mas durante esse período eles não tinham comida e as mulheres
+
+[14:00] grávidas tiveram os filhos fora do período da guerra com alimento abundante sem problemas e muitos dos filhos acabaram sendo obesos obviamente que não pode ser ligar uma coisa com a outra totalmente mas é entendido que essa obesidade pode ter sido dada pelas privações que a mãe passou os filhos tem a tendência em comer em excesso foi uma maneira de mandar as informações
+
+[14:34] investigado tem muitas coisas que estão sendo feitas nesse momento esse foi o último vídeo da nossa disciplina espero que vocês tenham gostado e a gente se vê mais pra frente até mais

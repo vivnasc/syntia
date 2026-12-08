@@ -1,0 +1,52 @@
+Descobrimento das Células Nervosas
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 2: Desenvolvimento do Conhecimento Científico
+Aula 3 | Parte 1 | Duração: 11:31
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. Alguns nomes e termos, por exemplo na passagem sobre coloração pela prata, surgem mal reconhecidos nas legendas.
+
+[00:00] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências e em particular vamos começar a segunda parte da nossa segunda unidade falando sobre o descobrimento da transmissão sináptica e para isso vamos ter que conversar primeiro sobre o descobrimento das células nervosas. Uma das técnicas que ajudou nesse descobrimento foi o desenvolvimento da microscopia como a gente conhece ela hoje. O microscópio já existia, mas ele foi começado a utilizar
+
+[00:30] só com a inserção da luz elétrica como fonte luminosa isso foi feito no final do século XIX e no início do século XX. Esse tipo de iluminação, iluminação Kohler que é a iluminação que a gente conhece hoje em dia é um tipo de iluminação que permite que a luz chegue de maneira uniforme na amostra a amostra pode ser vista nessa região aqui na imagem e ela permite não só a iluminação uniforme mas também não permite que a fonte luminosa seja vista pelo olho
+
+[01:03] se vocês olham aqui os raios eles vão se espalhar pela amostra de maneira uniforme mas eles não vão chegar à retina juntos isso quer dizer que a retina não vai conseguir formar a imagem da fonte luminosa enquanto que a amostra se consegue chegar na retina no mesmo lugar isso quer dizer que a retina consegue formar a imagem da amostra isso melhorou muito as imagens que eram obtidas até esse momento
+
+[01:34] outra técnica que foi muito importante no descobrimento das células nervosas foi o método de extinção de prata esse método foi desenvolvido pelo cientista Camilo Golsch um cientista italiano e ele desenvolveu essa técnica que permitiu começar a estudar o sistema nervoso já que permitia observar o neurônio de uma maneira muito detalhada e ele conseguiu observar que existiam umas células
+
+[02:01] que tinham projeções como os axônios e os endritos que a gente conversou antes porém, embora a extinção de Golsch permitia observar essas células o Golsch não pensava que o cérebro estivesse formado por células individuais conectadas entre si ele pensava que era uma complexa rede contínua ele chamava essa rede de retículo e não eram pequenas células interconectadas ele foi o primeiro em descrever estruturas muito complexas
+
+[02:34] como o hipocampo que a gente está vendo aqui na imagem que a gente vai conversar um pouquinho mais pra frente essa imagem é um desenho do Camilo Golsch ele conseguiu observar também o cerebelo, a medula, o bulbo, o fatório um outro cientista muito importante no descobrimento das células nervosas e finalmente na criação da teoria neuronal foi Ramón y Cajal
+
+[03:00] ele era um cientista espanhol ele conheceu a técnica de Golsch e ele começou a utilizar ela mas depois ele acabou melhorando fazendo uma dupla extinção das amostras além de usar alguns outros reagentes que ficavam uma imagem mais nítida e ele conseguiu descrever detalhadamente a estrutura e o papel do corpo neuronal dos axônios e dos dendritos pelo contrário que Golsch ele não acreditava que o cérebro estivesse composto por uma rede
+
+[03:32] ele acreditava que cada uma das células estavam conectadas entre si e transmitiam informações entre elas mas ele não pensava que fosse um retículo ele observou não só as células como unidade mas também ele conseguiu observar os aparelhos receptores ou seja, as prolongações dendríticas o corpo o aparelho emissor ele já, nessa época ele já pensava que o impulso era unidirecional
+
+[04:01] então ele chamava de aparelho receptor aquele que recebia os estímulos aparelho emissor aquele que emitia o impulso e o aparelho distribuidor do sinal que era a arborização terminal da fibra nervosa que a gente viu também quando estudamos a estrutura de um neurônio esse aqui é um desenho também de Ramón e Cajal esse aqui é o tectum óptico de um pardal então a partir dessas observações ele começou a pensar na teoria neuronal
+
+[04:30] a teoria neuronal é uma extensão da teoria celular de Schwung que a gente conversou também antes e ele chamou de teoria neuronal ou doutrina neuronal o primeiro postulado da doutrina neuronal é que o neurônio é a unidade estrutural e funcional do sistema nervoso isso quer dizer que a diferença do que o Camilo Golgi pensava ele conseguiu estender a teoria celular de Schleiden e Schwann e que todo ser vivo é composto por células
+
+[05:00] e ele conseguiu estender isso ao sistema nervoso ele então pensou que os neurônios eram células individuais e independentes que elas não estão o Golgi pensava que elas eram um contínuo e ele falou que não e que elas se comunicam através das sinapses que tem na época ainda não se chamava sinapse um pouquinho depois vai vir essa palavra mas ele já pensava que existia algum tipo de comunicação entre os neurônios ele também estudou a citoarquitetura do neurônio ele não só descobriu que os neurônios
+
+[05:30] são uma unidade básica fundamental mas também ele desenhou a estrutura dos neurônios como a gente viu no desenho anterior e nesse desenho aqui é interessante que esse desenho aqui também é um hipocampo igual àquele desenho que a gente viu do Camilo Golgi finalmente ele também falou que os neurônios são polarizados a polarização dinâmica isso quer dizer que os neurônios têm a capacidade de se manter eletricamente polarizados para receber informações de outros neurônios
+
+[06:01] para os seus dendritos e conduzir para neurônios seguintes ele também fez a descoberta como eu falei antes de que a condução do estímulo elétrico ocorre de forma organizada e unilateral ou seja, o impulso é em um sentido só e ele acabou ganhando o prêmio Nobel de Medicina e Fisiologia junto com Camilo Golgi em 1906 é interessante que o Camilo Golgi quando ele ganhou o prêmio Nobel ele fez um discurso falando da rede reticular
+
+[06:31] e Ramon e Cajal ele fez um discurso falando dos neurônios como unidade, como unidade do sistema nervoso central desse jeito o Ramon e Cajal pode ser considerado o descobridor do neurônio antes de Ramon e Cajal chegar a essa conclusão de que o neurônio é a unidade estrutural do sistema nervoso central já tinha tido algumas outras pessoas que tinham encontrado também as células no sistema nervoso central
+
+[07:01] esse aqui é um desenho de Ramon e Cajal mas Jean Purkinje foi um cientista que foi o descobridor das células de Purkinje por isso que elas se chamam assim e ele descobriu essas células alguns anos antes de Ramon e Cajal só que ele chamou as células de glóbulos porque ele só conseguia ver o corpo celular das células e parecia uma bola então ele chamou de glóbulo e Robert Bentley Todd
+
+[07:30] ele foi um pioneiro em aplicar a teoria celular de Schwann na neuristologia ele identificou a continuidade entre os corpos celulares e o axônio ou seja, que o axônio pertencia a esse corpo celular e ele foi um dos primeiros em pensar que realmente o cérebro está composto por células individuais ele também realizou experimentos de eletrofisiologia ele foi um pioneiro nas duas na neuristologia e na eletrofisiologia a partir dos descobrimentos de Ramon e Cajal
+
+[08:02] os discípulos de Ramon e Cajal também continuaram com as pesquisas e houve algumas pesquisas bastante destacadas por exemplo, Jorge Francisco Telo ele estudou os processos neurodegenerativos e regenerativos dos nervos em placas motoras nos músculos esqueléticos Nicolás Achúcaro ele estudou a macróglia que é um tipo de glia que se encontra também no cérebro Ortega descobriu a micróglia e a gente já conversou bastante
+
+[08:30] Fernando de Castro pesquisou na organização dos complexos sinápticos e Rafael Lorente de Nó foi um dos pioneiros no estudo da estrutura do córtex cerebral a gente sabe que o córtex cerebral hoje em dia a gente sabe que tem camadas ele foi um dos pioneiros em observar cada uma dessas camadas e descrever ele falando também da sinapse a pessoa que inventou a palavra sinapse foi Sir Charles Scott Sherrington
+
+[09:02] ele foi também um pioneiro ele logrou identificar os neurônios motores e sensoriais que estão envolvidos no ato reflexo a gente já falou que outras pessoas tinham conversado bastante sobre os atos reflexos como sendo não conscientes como sendo próprios da medula espinhal e não chegando ao cérebro Sir Charles Scott Sherrington foi o primeiro em determinar que isso tinha um circuito que estava envolvido um neurônio motor e um neurônio sensitivo
+
+[09:31] ele usou animais anestesiados descerebrados e ele observou que ao estimular um grupo muscular se producia uma contração de um músculo mas também um relaxamento do outro do antagonista e é isso que a gente conhece hoje como a inervação recíproca quando a gente flexiona um músculo o outro músculo se relaxa então ele conseguiu tanto estudar os atos motores que não são conscientes como a contração muscular e ele foi o inventor
+
+[10:01] da palavra sinapse foi muito importante no estudo do sistema nervoso central já que ele foi ele entendeu que o cérebro ele tem uma função integradora a gente não pode separar as funções do cérebro pode separar para estudar e é isso que a teoria reducionista vai fazer a gente vai conversar um pouquinho mais sobre isso mas o cérebro integra todos os estímulos então ele funciona
+
+[10:30] como um integrador de estímulos que vão finalmente gerar uma resposta ele também foi o primeiro em falar de sinapses excitatórias e inibitórias na época as sinapses inibitórias eram só consideradas como ausência de excitação e ele foi o primeiro a mostrar que não uma sinapse inibitória também tem um processo por trás na próxima aula a gente então vai começar como o potencial de ação foi descoberto como eles observaram
+
+[11:00] que esse que é o jeito de enviar informações dos neurônios vamos conversar também sobre como o potencial de ação ele é tudo ou nada isso quer dizer que ele vai acontecer ou não vai acontecer mas não vai acontecer pela metade também vamos conversar sobre como foram descobertos os influxos de íons associados à condução do impulso elétrico e finalmente falar de duas técnicas que permitiram esses descobrimentos que são voltage clamp e patch clamp vejo vocês na próxima aula até mais

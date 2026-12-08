@@ -1,0 +1,46 @@
+Memória a Curto Prazo
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 3: Cognição, Aprendizado e Memória
+Aula 2 | Parte 1 | Duração: 09:44
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:01] Olá, nesse novo vídeo da nossa disciplina Evolução das Neurociências, vamos falar sobre a memória a curto prazo. É interessante porque a hipótese da plasticidade neuronal no aprendizado já tinha sido hipotetizada por Ramón e Cajal, e a gente já conversou sobre isso, e ele achava que o exercício mental favorecia mudanças de natureza plástica entre a força das conexões sinápticas e os neurônios.
+
+[00:32] A gente viu depois também que ele um pouquinho se retratou disso, mas a pergunta basicamente é como podemos explicar os processos de aprendizado e de memória em virtude do princípio de especificidade conectiva, que um neurônio só se conecta com um número limitado de células nervosas, que foi o que ele depois terminou falando. Então, basicamente, a gente tem duas possibilidades.
+
+[01:03] O mecanismo subjacente à adquisição de novas memórias e novas formas de aprendizado pode ser a plasticidade das conexões sinápticas ou a atividade elétrica em determinados circuitos elétricos. Essa teoria, ela possui certas limitações. A memória de curto prazo, se ela fosse uma atividade elétrica sostenida, isso não basta para explicar a memória consolidada,
+
+[01:30] já que se requerem mudanças estruturais permanentes para consolidar a memória. Porém, Donald Hebb, que a gente já conversou um pouquinho sobre ele na aula passada, foi aquele que falou que os neurônios que disparam juntos se conectam juntos, ele já tinha pensado na possibilidade de mudanças na conexão sináptica entre neurônios a partir da estimulação repetida. Esse foi o mecanismo que foi pensado que era o mecanismo de formação de memórias no hipocampo.
+
+[02:04] Foi no meio do século XX que o Eric Kandel, ele fez, ele tentou pesquisar justamente como que esses exemplos simples de memória implícita, como habitação, sensibilização e condicionamento clássico, poderiam ser estudados a partir de um animal com um sistema nervoso bastante simples. Ele usou a plícia califórnica, que é esse animal aqui,
+
+[02:30] que ele tem 20 mil neurônios e são todos de muito grande tamanho. Então, ele desenhou um experimento para estudar a habituação e a sensibilização na plícia. A plícia, ela tem um manto e ela tem um sifão, que é essa estrutura aqui, e ela tem a branquia aqui. Quando o sifão é estimulado, essa branquia é contraída, sim? Então, ele primeiro estudou a habituação.
+
+[03:00] O que ele fez foi estimular o sifão com um pequeno chato de água, né? Ao começo, a branquia da plícia, ela contraía para proteger, mas depois de um tempo, ela percebeu que esse chato de água não tinha nenhum potencial nocivo para ela, então a branquia simplesmente parou de contrair. O que ele observou foi que na habituação, que foi esse processo, houve uma liberação menor de um neurotransmissor,
+
+[03:33] nesse caso aqui, do glutamato. O processo de sensibilização foi o contrário. Ele estimulava o sifão com o chato de água, mas ao mesmo tempo dava uma pequena descarga elétrica. Aí ele quebrava o processo de habituação. E ele observou que esse processo, que é a sensibilização, gera uma maior liberação de um neurotransmissor, em particular o glutamato, o que vai facilitar a geração de um potencial de ação.
+
+[04:02] Então ele observou que o aprendizado vai ser uma consequência de um reforço ou de um enfraquecimento da sinapses entre os neurônios e que os neurônios formam um número determinado de conexões que permanece estável ao longo da vida. O que acontece vai ser a plasticidade, que a gente conversou, a modificação dessas conexões para que sejam mais fortes ou mais fracas. Portanto, a gente pode falar tanto de causas genéticas quanto ambientais,
+
+[04:35] no caso do aprendizado como habituação e da sensibilização. A partir das pesquisas do Candeu, foi apresentada a existência de dois circuitos neurais. Os circuitos que são chamados de mediadores, que eles vão induzir comportamentos concretos que estão determinados geneticamente, e circuitos moduladores, que atuam regulando a intensidade das conexões sinápticas.
+
+[05:02] Os interneurônios são um grande exemplo desse tipo de circuitos. Então, só para entender como que funciona, como que foi a teoria que o Candeu propôs, a gente tem aqui uma sinapse entre um neurônio sensorial e a sinapse com um neurônio motor. Podemos pensar que esse neurônio sensorial é um neurônio sensorial que está recebendo informação do jato de água da aplícia, e o neurônio motor é um neurônio que permite a contração tuba da branquia da aplícia.
+
+[05:36] Esse neurônio interneurônio, ele vai facilitar a geração de um potencial de ação, ou vai impedir a geração de um potencial de ação. Vamos ver o que acontece no caso de que esse interneurônio facilite a produção do potencial de ação. Vamos colocar o vídeo, só um instante. Então, vamos ver que vamos começar primeiro recebendo um sinal químico através do interneurônio,
+
+[06:08] e vai existir a liberação de serotonina. Esse aqui é um receptor de serotonina, esse é um receptor metabotrópico, isso quer dizer que vai atuar através de uma proteína G. Essa proteína G vai se unir, por exemplo, a uma outra proteína que a gente tem aqui, que é uma adenilatociclase, e essa adenilatociclase vai produzir AMP cíclico.
+
+[06:31] A gente já conversou bastante sobre o AMP cíclico, falamos que é um dos segundos mensageiros mais utilizados, e esse AMP cíclico vai se unir a uma proteína sinase e vai separar as subunidades catalíticas. Essas subunidades catalíticas, a proteína sinase, o que ela faz é colocar grupos fosfato em outras proteínas, pode ser para ativar ou para inativar. Nesse caso, essa proteína sinase está inativando esse canal de potássio, Então, quando recebe um potencial de ação, vai abrir um canal que vai gerar um influxo de cálcio dentro da célula.
+
+[07:07] Esse influxo de cálcio vai permitir a liberação dos neurotransmissores para ativar o neurônio motor. Então, é interessante que a liberação, a inativação do canal de potássio, nesse caso, O que vai produzir vai ser a dificuldade desse neurônio voltar para o estado de hiperpolarização,
+
+[07:33] o estado de repouso, né? Antes da... Depois de ter gerado o potencial de ação. Então, o potencial de ação vai excitar esse neurônio pré-sináptico por mais tempo. É isso que vai acontecer. Esse neurônio vai ser excitado mais facilmente também. Então, a gente está vendo aqui um caso de uma plasticidade sináptica que é muito rápida, sim? Um interneurônio que vai facilitar, nesse caso, a manutenção de um potencial de ação ao longo do tempo.
+
+[08:07] Então, o neurônio, o interneurônio pode gerar o contrário também. Mas o que é importante foi que Kandel observou que esse mecanismo, por exemplo, do AMP cíclico, é um mecanismo que se encontra em muitas partes do corpo. Então, ele falou que a evolução não precisa de moléculas novas e especializadas para produzir um novo mecanismo adaptativo.
+
+[08:32] É um mecanismo que já existia e já era observado em outras partes do corpo. Outra coisa que é muito interessante é que o organismo estudado por Kandel, que foi a plícia, é um organismo extremadamente simples. Mas os descobrimentos dele, eles podem ser estendidos para o ser humano. Justamente porque as bases neurais que estão por trás desses comportamentos como habituação e sensibilização são mecanismos que são comuns à maior parte dos seres vivos.
+
+[09:02] Então, esse mecanismo é tão antigo que provavelmente, que provavelmente não, que realmente o ser humano tem um mecanismo muito similar em relação à formação de memórias de curto prazo. Pelo menos nesse processo de fortalecimento das conexões. Na próxima aula, a gente vai conversar um pouquinho sobre como que é a consolidação na memória a longo prazo. Se os mecanismos são similares, são diferentes, o que é a potenciação a longo prazo
+
+[09:35] e qual o estado atual de pesquisa em memória. Vejo vocês na próxima aula. Até mais!

@@ -1,0 +1,54 @@
+Descobrimento da Atividade Elétrica no Sistema Nervoso
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 1: Primeiras Perguntas. Antiguidade Clássica e Idade Média
+Aula 9 | Parte 1 | Duração: 11:45
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. Alguns nomes, termos e datas podem ter sido mal reconhecidos nas legendas.
+
+[00:00] Olá e bem-vindos a uma nova aula da nossa disciplina Evolução das Neurociências. Em particular, nessa aula, vamos conversar um pouco sobre o descobrimento da atividade elétrica no sistema nervoso central. Então, a gente tinha antes do descobrimento do potencial de ação, o potencial de ação vai vir um pouco depois, mas a atividade elétrica dentro do corpo, eles acreditavam que o impulso, as informações eram conduzidas do cérebro para o corpo
+
+[00:34] através de, por exemplo, espíritos animais, que eram procedentes do encéfalo e que eles viajavam pelos nervos ocos, eram como se fossem ar, eram como um espírito animal, que era chamado de epineuma. Outra teoria alternativa, ela falava que os espíritos animais conduciam tanto para as extremidades ou para as outras partes do corpo, como de fora do corpo para o cérebro.
+
+[01:06] Só que tinha um problema, quando você vê o nervo anatomicamente falando, o nervo é plano, ele não tem um volume. E acreditava-se que quando esses espíritos entravam dentro do nervo, esse nervo, de algum jeito, ele se inflava e ficava cheio desse ar, dessa epineuma que ia para o cérebro, para fora do cérebro.
+
+[01:31] Só que fizeram vários experimentos e eles observaram que os músculos não aumentavam de tamanho quando se contraíam. Um experimentador, ele colocou o braço dentro de um grande frasco cheio de água e ele falou assim, pelo princípio de Arquimedes, se eu contraio meus músculos, a água tem que sair, porque eu vou ter mais volume. Porém, isso não aconteceu, então essa teoria começou a ser parcialmente descartada,
+
+[02:00] porque ainda vai durar alguns anos, né? A ideia do pneuma e dos espíritos animais. Uma teoria que foi inclusive aceita por Thomas Willis, que a gente falou na aula passada, é que os nervos vão secretar um fluido e esse fluido, quando entra em contato com o sangue, produz uma explosão e essa explosão é a encarregada de contrair o músculo, né? Essa teoria tem dois problemas. O primeiro problema que a gente encontra é que eles fizeram experimentos, né?
+
+[02:32] Cortando os músculos de animais e deixando eles sangrar e colocando em contato com a água, com o sangue e não acontecia nada. Eles não viam essas pequenas explosões que eram faladas que deveriam acontecer. E a outra questão é que os fluidos têm uma velocidade de transmissão muito menor. Então, o tempo que demorariam as informações em chegar ao nosso cérebro ou ao nosso corpo, aos nossos músculos, seria muito maior.
+
+[03:02] Muito maior. E, finalmente, uma teoria que foi apoiada por Isaac Newton era a teoria das vibrações, que os músculos, eles vibram para transmitir as informações. O problema é que os nervos não têm as características físicas que são necessárias para ter essa vibração. Então, fisicamente, seria impossível que os músculos vibrassem. Aí começou toda uma época de glória no desenvolvimento da eletricidade e com a física.
+
+[03:34] Em particular, foi inventada a garrafa de Leiden. E essa garrafa funcionava como um capacitor. Ela mantinha energia positiva. Era uma garrafa com água e um metal condutor. Quando era conectada uma máquina que gera energia eletrostática, essa energia eletrostática era passada para a água. Depois se descobriu que não era água, senão que eram os vidros da parede,
+
+[04:00] da garrafa, que se carregavam com energia positiva. E o condutor, o metal condutor, se carregava com energia com carga negativa. Com íons, né? Com carga negativa. Então, o que que acontecia quando você tocava ou colocava um instrumento metálico? Observava uma faísca, né? Então, essas cargas voltavam a estar todas misturadas novamente. Era o que hoje em dia a gente conhece como um capacitor. Então, essa invenção trouxe toda uma nova quantidade de teorias
+
+[04:34] em relação não só aos impulsos, a condução do impulso nervoso, mas também se poderia ser utilizado de maneira terapêutica, né? E aí começou toda essa ideia da terapia de eletrochoque. Mas, ainda nessa época, já tinha pessoas que não concordavam com o uso da eletricidade como terapia. E as perguntas que começaram sendo feitas foi
+
+[05:00] como, será que a transmissão da ação pode ser, da ação nervosa pode ser feita através da eletricidade? Se for realmente eletricidade, como que a eletricidade percorre o corpo todo sem se espalhar para outros sistemas do organismo? Teve um pesquisador, o John Walsh, ele começou a fazer pesquisa com os órgãos elétricos de um peixe que tinha descargas de eletricidade, e ele mostrou que não, que essas estruturas encarregadas da eletricidade,
+
+[05:33] elas são muito específicas e elas ficam confinadas a essa estrutura e não se espalham para os outros órgãos do corpo. Mas as pessoas começaram a se perguntar, é realmente eletricidade? Não será um fenômeno semelhante, que parece eletricidade, mas não é? E vai ver que é só com esse peixe em particular, vai ver que isso não acontece com os vertebrados, por exemplo. Então, aí começou uma pesquisa bastante intensa em relação à eletricidade.
+
+[06:02] Em particular, Galvani, ele trabalhou, não só ele, mas também a sua mulher, Lucia Gagliatti, e seu sobrinho, Giovanni Aldini, eles conseguiram demonstrar que as células nervosas produzem eletricidade, e que essa eletricidade acaba provocando a contração do músculo. Ele foi, foi uma descoberta acidental, realmente, um dos ajudantes dele, ele tinha deixado umas patas de rã penduradas da bancada,
+
+[06:31] e um dos ajudantes dele estava trabalhando com uma garrafa de Leiden, e com a pinça, enquanto a garrafa emitia as faíscas, ele encostou sem querer com a pinça nas patas do animal, e as patas do animal se contraíram. E aí ele começou a fazer uma série de estudos para conseguir reproduzir isso, e observar se realmente a contração era devida à eletricidade. Teve uma grande disputa entre Lucia e Galvani, e também um muito conhecido físico chamado Alessandro Volta,
+
+[07:03] quem depois inventou a pilha, a pilha de Volta. E eles estiveram em disputa durante muito tempo, porque Lucia e Galvani pensavam que a energia era produzida pelas células, e Volta pensavam que era pela utilização de dois metais, como se fosse uma pilha, que foi o que realmente depois Volta foi inventar. Então, aqui entrou um terceiro físico chamado Humboldt,
+
+[07:37] e ele fez o mesmo experimento e chegou à conclusão que as duas coisas aconteciam, que é o que a gente estudou nos nossos princípios básicos de neurociência, que a célula produz uma eletricidade, mas que essa corrente elétrica que se produz é graças ao uso de dois metais, sódio e potássio. Mas, quando começaram a falar de eletricidade como um jeito de condução
+
+[08:05] do impulso nervoso, foi um pouco o fim da teoria do pneuma. Porém, ainda tinha gente falando do pneuma, sim. Tinha pessoas que falavam que era um recíduo, quando começaram a fazer experimentos com animais decapitados que continuavam mexendo. Se o cérebro estava desligado do corpo, por que o animal continua mexendo? Eles começaram a falar de um recíduo espiritual
+
+[08:31] que ficava na medula. Outros pesquisadores falaram de um pneuma espinhal. Então, começaram a existir algumas teorias tentando explicar isso. Mas essa eletricidade foi o fim da teoria do pneuma, dentre outros experimentos. Mas é importante observar que os avanços no descobrimento da energia como jeito de condução do impulso nervoso também permitiu avanços na neuroquímica e na fisiologia.
+
+[09:02] Por exemplo, um dos primeiros avanços foi a identificação de fósforo dentro do cérebro. Isso levou à identificação de outras substâncias. Por exemplo, foi identificada a albúmina como um dos componentes do cérebro. Posteriormente, foi identificado o colesterol também. Nessa época, lembrem que a teoria celular ainda não existia nem a doutrina neuronal, que a gente vai conversar disso na próxima unidade.
+
+[09:30] Então, eles pensavam que era uma substância única e eles conseguiram identificar entre substância cinzenta e substância branca, segundo a concentração de albúmina, dentro dessas duas substâncias. Também é interessante que foi feita a diferenciação entre os nervos sensoriais e os nervos motores. Isso foi feito por Charles Bell e por François Marguendi, também no final do século XVIII. Não, do século XVIII, falo bem.
+
+[10:01] E eles conseguiram diferenciar isso trabalhando com cachorros. Bell conseguiu demonstrar que as raízes anteriores da medula espinhal são motoras e Marguendi mostrou que as raízes posteriores têm a capacidade sensorial. Com esses descobrimentos foi sendo abandonada progressivamente a noção de alma espinhal, a noção de sentido comum, que também tinha sido postulado por Descartes. Mas, finalmente, um dos últimos avanços dessa época foi a distinção entre sensação e ação reflexa.
+
+[10:38] Isso foi feito por Marshall Hall. Ele primeiro trabalhou com salamandras e ele observou que quando ele cortava a cauda da salamandra, a cauda continuava mexendo normalmente, sem a necessidade do cérebro. Então, ele começou a distinguir entre as ações que são conscientes e as ações que são inconscientes. E ele começou a falar que dentro da própria medula tinha alguns circuitos
+
+[11:04] que eram encarregados de mediar essas ações que não são conscientes, que a gente já conversou também nos capítulos anteriores. Então, esse descobrimento dos circuitos reflexos foi muito importante para acabar com essa ideia da pneuma espinhal. Então, esses foram os avanços que permitiram a criação da medicina moderna, como a gente conhece hoje. Vamos começar a falar um pouquinho mais sobre os descobrimentos nos anos seguintes,
+
+[11:34] seguindo aquele esquema que a gente falou da divisão de etapas que vamos utilizar. E a gente se vê, então, na próxima unidade. Até mais! E aí

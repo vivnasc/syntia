@@ -1,0 +1,60 @@
+Animais Modificados Geneticamente
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 5 | Parte 1 | Duração: 13:09
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:01] Olá, nesse novo vídeo da nossa disciplina Evolução das Neurociências, vamos falar sobre animais modificados geneticamente. A gente já conversou sobre como que o processo de transcrição dos genes, a gente já falou sobre o dogma da biologia celular, não sei se vocês lembram que a gente conversou que o DNA vai ser o código genético que vai ter a informação codificada de como que devem ser ensambladas as proteínas, essa informação vai ser transcripta para uma fita de RNA mensageiro
+
+[00:35] e esse RNA mensageiro vai ser traduzido depois para formar a proteína. Para isso intervêm outros tipos de RNA, como o RNA de transferência, que se ocupa de colocar os aminoácidos correspondentes, o RNA ribomossomal que se encarrega de fazer de guia para a síntese das proteínas. Então esse aqui que é o dogma central da biologia celular, que a gente conversou na última aula, mas o que é um animal modificado geneticamente?
+
+[01:03] Basicamente, o que a gente vai querer estudar é a inativação de um gene, o que acontece quando essa proteína não é mais produzida no animal, por exemplo, ou o que acontece quando um gene é inserido? Qual é o fenotipo resultante? Lembrem que genótipo é a cadeia de DNA com os genes, as proteínas que são codificadas por cada um dos genes, mas o fenótipo é o que a gente observa,
+
+[01:30] como que essa síntese ou não dessa proteína pode afetar ao organismo. Tem vários tipos de regiões onde pode ser modificada a produção de proteínas, como a gente está vendo aqui, pode ser modificada na transcrição, pode ser modificada na tradução, tem vários pontos que essa modificação pode ocorrer, mas a gente vai falar em particular agora no DNA. Então quando a gente fala de um animal modificado geneticamente, está falando de um animal que teve o seu material genético sendo modificado
+
+[02:00] através do uso de engenharia genética ou do DNA recombinante, a gente vai conversar um pouquinho sobre isso. Tem muitos tipos de animais que são modificados geneticamente, porém, no estudo de doenças humanas, como a gente já conversou algumas aulas atrás, o animal preferido é o camundongo, primeiro que é vertebrado e é mamífero, mas também é de fácil manutenção, é barato, é isogênico. Então hoje em dia a gente tem mais de 3 mil espécies de camundongos modificados geneticamente.
+
+[02:30] Tem várias técnicas que são utilizadas, a gente vai conversar um pouquinho sobre cada uma delas, os animais transgênicos, os animais nocaute, os animais por RNA de interferência e a transferência gênica através de vetor viral. Um dos objetivos, como a gente já conversou, é caracterizar os genes individuais. Qual que é a função de cada gene? Que proteína que eles estão sintetizando? O que acontece se eu paro de produzir essa proteína? O que acontece se eu insiro num organismo uma proteína que ele não produz?
+
+[03:04] Então a gente pode analisar isso de um modo natural, pode analisar as variações naturais que ocorrem na natureza normalmente e a gente estuda o fenótipo, ou seja, o que a gente vê. Pode ser estudada as mutações aleatórias. Nesse caso isso demora muito tempo e além disso não tem como controlar quais são os genes que vão ser afetados por essas mutações e também é muito difícil observar quais as variações.
+
+[03:32] Eu teria que observar a variação e depois fazer um sequenciamento do genoma do animal e além disso correlacionar uma mutação com um fenótipo que não sempre é muito fácil de fazer. Então muitas vezes o mecanismo preferido é justamente a mutagênese, ou seja, a geração de mutações ou a transgênese, a colocar um gene novo no animal dirigido, não? Então como eu falei, tem vários tipos de modificações genéticas. Um deles que a gente pode fazer é um organismo transgênico.
+
+[04:03] Num organismo transgênico o que acontece é que é inserido o gene de um outro animal, de uma outra espécie. Então não necessariamente um gene que esse animal produz, que esse animal tem no seu genoma normalmente, não é uma proteína que esse animal produz normalmente. Na imagem vocês estão conseguindo ver os camundongos que eles foram transfectados, eles colocaram dentro do genoma deles uma proteína fluorescente.
+
+[04:30] Então era uma proteína que obviamente eles não produziam e eles começaram a brilhar na escuridão. Vocês conseguem ver, o camundongo do centro, ele é normal, ele não tem o gene, os camundongos dos lados, eles têm o gene. Tem uma história que fala, não sei se é esse experimento em particular, mas fala que esses camundongos eles morreram porque não conseguiam dormir, porque eles ficavam brilhando no escuro e eles não conseguiam dormir e acabaram morrendo. Um método tradicional para fazer esse tipo de transfecção
+
+[05:00] é simplesmente uma injeção no núcleo do óvulo fertilizado. e após a implantação desse óvulo numa fêmea. O que acontece é que os embriões não sempre têm todas as células do corpo, todas as células do corpo possuem o gene, o gene que foi inserido. Então tem que controlar, tem que fazer vários cruzamentos após a inserção para tentar obter um animal que seja homocigoto,
+
+[05:31] que tenha todos os genes inseridos no genoma dele. E outra coisa que a gente não pode controlar com esse tipo de experimentos é o nível de expressão do gene, nem o número de cópias que são inseridas no genoma. Então eu posso produzir muito a proteína, eu posso produzir menos essa proteína. Outro tipo de experimento é o animal no caute. Nesse tipo de animais, o que é feito é que é cortado uma parte ou um gene inteiro para observar o que acontece quando eu não tenho uma proteína.
+
+[06:04] O mecanismo é muito similar ao anterior, só que a gente vai inserir dentro do óvulo fecundado uma sequência de DNA que é complementária com o gene de interesse. Isso vai atravessar um procedimento que é chamado de recombinação homóloga que acontece normalmente nos eucariotos, quando as células estão no processo de divisão. E o que vai acontecer vai ser que esse gene de interesse,
+
+[06:32] junto com o gene que eu inseri, eles vão fazer essa recombinação homóloga e vai ficar só o gene que eu inseri. Mas eu também não consigo controlar quantas das células vão acabar tendo o gene de interesse. Então, o que geralmente é feito é colocar alguma substância que permita a seleção das células que têm o gene de interesse. Por exemplo, a resistência a um antibiótico. Então eu faço isso numa cultura
+
+[07:00] e depois eu trato com um antibiótico e a célula que sobrevive vai ser a célula que vai ter o gene de interesse. E isso vai ser inserido após num óvulo fecundado. O que acontece também é que os animais também são quimera. Isso quer dizer que os animais têm células no corpo que vão ter o gene de interesse, mas também vai ter células no corpo que não vai ter o gene de interesse. Por exemplo, nesses animais aqui,
+
+[07:31] o gene de interesse está marcado com a cor branca. Então se o animal tem a cor branca é porque tem o gene que eu quero estudar. Mas se o animal não tem a cor branca, então as células que não são brancas é porque não tem essas células o gene que eu quero estudar. Então, falando da pele, obviamente que vai ser um gene que vai estar presente no corpo todo. Então, esses animais, como eu falei antes, são quimera. Isso quer dizer que eles vão ter uma mistura dos genes.
+
+[08:00] E o que eu vou ter que fazer vai ser cruzar esses animais até que finalmente consiga um animal que seja totalmente homocigoto para o gene nocaute. Então, é um procedimento bastante complicado. A gente também conversou sobre a transferência gênica via vetor viral. Esse é um método alternativo de produção de animais transgênicos e pode ser utilizado para transferir o material genético de um modo específico.
+
+[08:30] Podem-se usar muitos tipos de vírus, podem-se usar retrovírus. Mas do mesmo modo que o animal formado, finalmente uma quimera, a mesma coisa acontece quando eu embeu em cirurgênio através de um vetor viral. Mas esse vetor viral também pode ser utilizado para inserir, por exemplo, RNAs de interferência. O RNA de interferência, a gente está vendo aqui na imagem, o que vai acontecer vai ser que vai entrar dentro da célula
+
+[09:01] o RNA de transferência, desculpa, o RNA de transferência vai ser inserido dentro da célula e ele vai ser complementário com uma sequência de, por exemplo, um RNA mensageiro. E o que vai acontecer vai ser que essa proteína não vai ser sintetizada. Qual que é a vantagem desse procedimento? É que eu consigo fazer uma inativação, por exemplo, da produção de uma proteína de um modo muito específico, tanto temporalmente como espacialmente.
+
+[09:30] Eu consigo, por exemplo, injetar o RNA de interferência no hipocampo em um tipo celular específico e o que vai acontecer é que durante uma certa quantidade de tempo, em esse lugar, uma proteína específica não vai ser formada. E a técnica mais nova e que acabou ganhando o Prêmio Nobel de Química foi a edição genômica por CRISPR-Cas9. Essa é uma técnica que foi baseada num sistema de defesa das bactérias.
+
+[10:01] CRISPR significa conjunto de repetições palindrómicas curtas regularmente espaçadas e Cas9 é uma espécie de tesoura molecular. Então, essa CRISPR, essa sigla, está fazendo referência a uma região do genoma das bactérias que é caracterizada pela presença de sequências de DNA curtas e repetidas, como a gente está conseguindo ver nessa imagem que está aqui. Então, o que acontece é que essa bactéria, quando um vírus inserta
+
+[10:40] o DNA viral de cadeia dupla, a bactéria vai pegar esse DNA, como a gente está vendo aqui na imagem, pega esse DNA e insere ele dentro dessa sequência CRISPR. E funciona como uma espécie de memória genética. Então, cada vez que o DNA desse vírus seja inserido dentro da bactéria,
+
+[11:05] vai ser uma sequência que vai ser complementar com a sequência que tem no DNA e vai ter umas outras proteínas que são a Cas, tem vários tipos de Cas, né? Mas a Cas9, por exemplo, ela funciona como uma tesoura. Ela vai ter uma proteína que vai ter a sequência de RNA complementar com a sequência do DNA viral que vai ser inserido pelo vírus
+
+[11:30] e vai reconhecer, e o que vai acontecer vai ser que vai cortar esse DNA inativando o vírus. Então, é muito específico como que funciona a detecção da região e essa Cas9 pode ser utilizada, então, para cortar o DNA em regiões específicas e depois inserir o DNA também. Se vocês quiserem, depois vocês podem assistir o vídeo aqui. Ele explica primeiro como que foi descoberto esse sistema em bactérias
+
+[12:02] e depois como que a aplicação pode ajudar a gerar animais geneticamente modificados. Conversando um pouquinho sobre a importância desses animais e as questões mais históricas, o primeiro animal nocaute, ele foi feito em 1989 e o criador ganhou o prêmio Nobel. E isso é muito importante, o primeiro animal nocaute, porque o uso desses animais, não só dos nocautes, mas de todos os animais modificados geneticamente, pode ajudar a elucidar muitas questões que são fundamentais
+
+[12:33] para a ciência e para as neurociências, como a função dos genes e os elementos moleculares associados a ele, como proteínas, RNA mensageiro de transcrição e bosomal, a criação de modelos animais que permitam estudar doenças humanas, a identificação e validação de alvos de drogas e a especificidade das drogas, que é muito utilizado hoje em dia também, e examinar aspectos temporais da função gênica. Na próxima aula, a gente vai conversar um pouquinho mais
+
+[13:00] sobre animais geneticamente modificados, mas em particular com uma técnica muito novidosa que é chamada de optogenética. Espero vocês na próxima aula. Até mais!

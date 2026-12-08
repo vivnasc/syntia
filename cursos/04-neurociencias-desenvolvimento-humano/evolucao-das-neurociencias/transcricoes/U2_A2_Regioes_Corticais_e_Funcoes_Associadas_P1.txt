@@ -1,0 +1,40 @@
+Regiões Corticais e Funções Associadas
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 2: Desenvolvimento do Conhecimento Científico
+Aula 2 | Parte 1 | Duração: 08:13
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. As grafias de nomes próprios na legenda não foram revistas contra o áudio ou os slides.
+
+[00:00] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências. E nesse vídeo vamos conversar um pouco sobre as regiões corticais e as funções que estão associadas a essas regiões. A gente conversou na aula passada sobre a área de broca e como que ela foi descoberta. Uma pessoa, um outro pesquisador que ele admirava muito a broca foi Karl Wernick. E ele também descobriu uma outra área do cérebro que estava relacionada com outro tipo de afasia.
+
+[00:30] Essa afasia é chamada de afasia sensorial ou afasia de Wernick e é diferente da afasia de broca. Na afasia de broca, a pessoa tem dificuldade em falar, tem dificuldade em se expressar, mas ele consegue compreender tudo que ele está escutando. No caso da afasia de Karl Wernick, a pessoa consegue falar com fluidez, só que as palavras que ele fala não têm sentido. Então, a deficiência não é tanto a produção da linguagem,
+
+[01:04] mas a correta compreensão da linguagem, o que é chamado de linguagem vazia. Eles falam sem sentido e eles também têm dificuldade de ler e entender em silêncio. É muito interessante que essas duas áreas que a gente está conversando, aqui a área de broca e aqui a área de Wernick, essas duas áreas, elas têm funções diferentes. A área de broca é a área que a gente chama de motora, que permite a formação das palavras,
+
+[01:34] e a área de Wernick é a área sensorial, que permite identificar o significado das palavras. Então, o Wernick, ele pensou que existia algum tipo de conexão entre essas duas áreas, que hoje a gente sabe que isso é verdade, e que se essa conexão for cortada especificamente, a pessoa conseguiria entender tudo que está sendo falado, e a pessoa conseguiria formular as palavras, mas não conseguiria produzir a linguagem, porque essa região estaria sendo cortada.
+
+[02:04] Essas duas regiões da linguagem, então, foram elucidadas por mecanismos semelhantes, estudando doenças. A identificação dessas duas áreas levou para uma época de florescimento da análise do cérebro, do córtex cerebral, e de tentar entender que região estava associada com cada função.
+
+[02:30] Assim, Eduard Hitzig e Gustav Frisch, eles foram pioneiros em mapeamento das funções motoras, do córtex motor. O que eles faziam era estimular eletricamente o córtex cerebral de cachorros, e eles observavam o que eles chamavam de movimentos colaterais, movimentos sem a consciência do que não foram voluntários, não foram produzidos pela vontade do cachorro, e eles conseguiram, desse jeito, determinar um primitivo mapa cortical de movimentos.
+
+[03:01] Eles, então, estimulavam... Esse aqui é um cérebro humano, né? A gente tem um esquema de uma pessoa, mas eles, basicamente, o que faziam era estimular uma região do córtex motor, e como vocês já sabem, os neurônios motores, eles descem do cérebro pela medula até o músculo, e cada região que eles conseguiam enervar, estimular, ele fazia um movimento diferente no corpo. Então, desse jeito, eles conseguiram fazer um primeiro mapa,
+
+[03:31] onde que eles encontravam, estimulavam a região cortical, e observavam qual o músculo que mexia. Então, conseguiam fazer um mapa do movimento da região cortical. Isso quer dizer que a gente tem uma representação topográfica dos movimentos dentro do córtex. John Hugh Glick-Jackson foi outro cientista muito importante, que ele chegou a conclusões semelhantes. Ele estudou pacientes epiléticos. Depois vamos ver uma outra figura que também estudou personagens...
+
+[04:03] estudou... um outro personagem que também estudou pacientes epiléticos. E ele chegou a uma conclusão muito parecida. Então, John Hugh Glick-Jackson, ele observou que existia um córtex primário-motor e um córtex primário somatosensorial. Então, não só tinha uma organização somatotópica do movimento, mas também tinha uma organização somatotópica das sensações. Quando eu falo uma organização somatotópica, somato significa corpo e topo significa lugar.
+
+[04:32] Quer dizer que o nosso corpo está mapeado dentro dessas regiões do cérebro. Se vocês lembram, quando a gente falou da neuronatomia do cérebro, falamos que esse aqui era o sulco principal. Então, o córtex motor se encontra na parte anterior, ou seja, mais para frente, e o córtex sensorial se encontra mais para trás do sulco principal. Então, desse jeito, John Hugh Glick-Jackson,
+
+[05:00] ele conseguiu elaborar um mapa motor e um mapa sensorial. Isso aqui, posteriormente, vai ser chamado de homúnculo, homúnculo motor e homúnculo sensorial. E aqui está representado em tamanho a estimulação, a inervação de cada uma das regiões. Quanto maior o tamanho, quer dizer que tem mais nervos chegando nessas regiões. Então, a gente tem muitos nervos que chegam, por exemplo, no pé, para a parte sensorial, mas não tantos nervos que chegam para a parte motora.
+
+[05:31] E aqui a gente consegue ver exatamente a intensidade da inervação para cada uma das partes do corpo. Outra pessoa que também teve um papel muito importante nessa organização, nessa elucidação do mapa, foi David Ferrier. Ele fez trabalhos muito precisos, ele começou a estimular regiões muito específicas do córtex cerebral de macacos, principalmente, e ele também tirava essa parte e observava como o macaco
+
+[06:06] não conseguia mais estimular o músculo. Então, ele não conseguia mais fazer o movimento. Ele foi uma das primeiras pessoas a ser indiciado por conta de crueldade contra os animais. E ele foi o primeiro em pensar que a epilepsia tem uma origem cortical, que poderia ser que o córtex esteja envolvido na epilepsia. Falando de epilepsia, teve uma outra pessoa que também trabalhou muito com pacientes
+
+[06:33] epiléticos, que foi o Victor Horsley. Ele foi um pioneiro da neurocirurgia. Ele desenvolveu técnicas que são utilizadas até o dia de hoje. E ele foi um pioneiro da cirurgia para a epilepsia. O que ele fazia? Ele abria o crânio do paciente e ele dava um pequeno impulso elétrico para conseguir determinar onde que estava o foco da epilepsia. Para não fazer uma recessão do cérebro muito grande,
+
+[07:01] ele conseguia determinar o foco específico. E quando ele fazia essa estimulação elétrica, ele observava que tinha movimentos involuntários no paciente. Então, ele também conseguiu, através de uma certa experimentação em humanos, fazer este mapa somatotópico, tanto motor quanto sensorial. Ele também foi o criador do aparelho estereotáxico. O aparelho estereotáxico, esse aparelho que está aqui,
+
+[07:31] a gente utiliza hoje em dia tanto para humanos, para fazer cirurgias de alta precisão, como em animais para fazer, por exemplo, pesquisa, trabalhos de pesquisa. Então, esse foi o desenvolvimento do mapa somatotópico. Hoje em dia, esse mapa permanece com poucas alterações. Então, foi um mapa bem desenhado ao longo dos anos. E na próxima aula, a gente vai conversar um pouco sobre
+
+[08:00] o desenvolvimento de diferentes técnicas microscópicas que permitiram, posteriormente, o descobrimento dos neurônios e o início da teoria neuronal. Vejo vocês na próxima aula. Até mais! Tchau!

@@ -1,0 +1,60 @@
+Células do SN
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 1: Primeiras Perguntas. Antiguidade Clássica e Idade Média
+Aula 5 | Parte 1 | Duração: 13:08
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. Alguns termos aparecem mal reconhecidos na legenda, incluindo células de Schwann em trechos iniciais.
+
+[00:00] Bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências e nesse vídeo a gente vai falar sobre as células que compõem o sistema nervoso. Vamos conversar primeiro dos tipos celulares que podemos encontrar no sistema nervoso. Vamos encontrar neurônios e a gente já conversou um pouquinho sobre neurônios porque falamos que os neurônios vão ser os que vão formar os nervos, em particular as prolongações dos neurônios vão formar os nervos e já falamos dos neurônios também quando estudamos um pouquinho o cérebro.
+
+[00:34] Falamos da substância branca, da substância cinzenta, falamos que a substância cinzenta são os corpos dos neurônios, a substância branca são as projeções dos neurônios. Então dos neurônios já conversamos um pouquinho. Mas a maior quantidade de células que a gente tem hoje, que tem no nosso cérebro, não vão ser os neurônios. A maior quantidade de células são os que a gente chama células da glia. Em particular, a gente vai conversar um pouco dos astrócitos, que é essa célula que está aqui,
+
+[01:04] dos oligodendrócitos, que é essa célula que está aqui, ou as células de João, que são as que estão presentes no sistema nervoso periférico, os oligodendrócitos estão presentes no sistema nervoso central. E vamos conversar também das células da micrópia. Vamos começar primeiro com os neurônios. A estrutura geral de um neurônio, vamos analisar com bastante detalhe,
+
+[01:30] porque a gente tem que depois entender quais que são as diferentes partes para poder entender a condução do impulso elétrico. A gente vai ter um corpo celular, que é essa estrutura que a gente está vendo aqui no meio da figura. No corpo celular, a gente vai ter, como em todas as células, um núcleo. E vai ter outras estruturas que estão dentro do citoplasma do neurônio. Esse neurônio vai ter uma prolongação, que é chamada de axônio. E esse axônio vai terminar em uma série de ramificações,
+
+[02:02] que a gente vai chamar de terminal axônica. Do outro lado, a gente pode ter também prolongações, que vão ser chamadas de dendritos ou dendrites. Dendrito significa árvore em grego. E por essa razão que a gente tem essa estrutura parecendo como os galhos de uma árvore. Alguns neurônios, eles vão ter essa bainha de mielina, que a gente conversou anteriormente.
+
+[02:30] Mas vamos ver ela em mais detalhes quando a gente veja células de João e oligodendrócitos. Concentrando um pouquinho na terminal axônica, o que a gente vai ver se essa terminal axônica estiver em contato com outro neurônio, o que a gente está vendo aqui embaixo. Isso aqui é uma sinapse. Uma sinapse é o ponto onde se produz a comunicação entre um neurônio e o outro. A gente vai conversar mais sobre isso no próximo vídeo também.
+
+[03:03] Mas o que é importante é que quando a gente tem essa comunicação, o que pode acontecer vai ser que o neurônio que está sendo estimulado, a gente vai chamar o neurônio anterior de neurônio pré-sináptico, vai liberar substâncias que vão acabar estimulando ou inibindo, dependendo do caso, o neurônio pós-sináptico, que é o neurônio que está depois, após o outro neurônio,
+
+[03:32] está comunicado com o neurônio pré-sináptico. Não vamos entrar em detalhe agora sobre os diferentes neurotransmissores, isso vai ser visto mais para frente, mas o que é importante também é que o neurônio pode ter muitas sinapses. O neurônio não precisa ter só uma sinapse com outro neurônio. A comunicação é multimodal, os neurônios têm comunicações com outros neurônios que são excitatórios, inibitórios, e a somatória de todas essas conexões
+
+[04:05] vai fazer que o neurônio faça uma ou outra resposta, que tenha uma ou outra resposta. Tem vários tipos de neurônios. Lembrando que esses neurônios vão ser os encarregados de conduzir a informação. Então, por exemplo, se o neurônio tiver só um axônio e não tiver projeções dendríticas do corpo,
+
+[04:30] do soma também chamado corpo do neurônio, então a gente chama de unipolar, um axônio que se divide em duas partes. Os neurônios que são multipolares têm mais de uma projeção, têm uma arborização dendrítica muito grande e têm um axônio que vai conduzir a informação para o neurônio seguinte. E os neurônios bipolares vão ter um axônio e as dendritas para receber as informações.
+
+[05:00] Vamos sempre receber as informações através dos dendritas e enviar as informações através do axônio. Os neurônios anaxônicos são neurônios que têm só dendritas e não têm axônio. Esse é o tipo... Passando aos astrócitos, a nossa primeira célula da glia que a gente vai estudar, o astrócito é uma célula que está encarregada principalmente da nutrição e da homeostasia dos neurônios.
+
+[05:33] Quando eu falo de homeostasia, o que eu estou querendo falar é que todas as condições estejam adequadas para que esse neurônio consiga sobreviver nesse ambiente. Então, o astrócito não só vai prover a alimentação do neurônio e vai oferecer suporte, senão que além disso ele tem muitas outras funções. A gente consegue ver uma imagem aqui de uma microscopia
+
+[06:01] feita com um marcador fluorescente para astrócito e essa é a estrutura desta célula. Esta célula não é uma célula que conduz um impulso elétrico, está envolvida em alguns aspectos da comunicação celular entre neurônios, a gente não vai entrar em detalhe, mas ela não tem a função de conduzir o impulso elétrico. Então, as funções do astrócito, como a gente está conseguindo ver esta célula aqui em verde,
+
+[06:31] por exemplo, vai ser a regulação do fluxo sanguíneo, ele também vai tomar os nutrientes do sangue e vai enviar para o neurônio, aqui em amarelo a gente tem um neurônio, ele vai ajudar na formação e na manutenção da barreira hematoencefálica. Lembrem que não qualquer substância consegue entrar dentro do cérebro e isso acontece porque tem uma barreira que é chamada hematoencefálica que impede a entrada de qualquer substância.
+
+[07:01] Para essa entrada, a substância precisa de transportadores específicos que permitam o ingresso dentro do cérebro. O astrócito também funciona como ele é derivado de uma célula-tronco, ele durante o desenvolvimento ajuda no crescimento e a orientação dos neurônios, ele promove a sinaptogênese, ou seja, a geração de novas sinapses quando é necessário, ele, como eu falei antes, modula a transmissão sináptica,
+
+[07:31] a gente não vai entrar em detalhes nessa parte aqui. Ele funciona também na recaptação de glutamato, a gente já vai conversar sobre isso, mas o glutamato é um neurotransmissor excitatório e quando ele se encontra em grandes quantidades, ele termina sendo tóxico para os neurônios. Então, um dos processos de homeostasia e de manutenção do ambiente celular de jeito tal que esse neurônio consiga sobreviver é recaptar o glutamato
+
+[08:00] que é liberado por outras células, por outros neurônios, a fim de excitar esse circuito. Então, ele funciona na recaptação desse neurotransmissor, ele imobiliza gliócitos durante a inflamação ou trauma, ou seja, ele ajuda no recrutamento de células que vão ajudar a diminuir a inflamação ou a aumentar a inflamação, se o que nesse momento está sendo precisado após um trauma, e ele modula a secreção de hormônios.
+
+[08:32] Vamos continuar falando um pouquinho dos oligodendrócitos e as células de Schwann. A gente consegue ver, então, nessa imagem que eu mostrei aqui, um neurônio, esse aqui é um neurônio do sistema nervoso central, então a gente está vendo os oligodendrócitos. A gente pode ver que um oligodendrócito está encarregado de formar mais de um pedaço da bainha de mielina de um ou de vários neurônios.
+
+[09:02] está com dois neurônios diferentes. Esse oligodendrócito está formando a bainha do mesmo neurônio. Então, o que a gente vê no sistema nervoso central, é isso que eu acabo de explicar, mas o que a gente vê no sistema nervoso periférico é a célula de Schwann. E a célula de Schwann, ela é única, essa célula forma uma única bainha de mielina. Então, a diferença do oligodendrócito, que consegue produzir várias bainhas de mielina,
+
+[09:31] a célula de Schwann só consegue produzir uma por célula. A célula de Schwann tem a mesma função que o oligodendrócito, só que no sistema nervoso periférico. Então, a função desses dois tipos celulares vai ser a mielinização durante o desenvolvimento. A bainha de mielina tem a função de ajudar na propagação do impulso nervoso em alta velocidade. E também, no caso da célula de Schwann,
+
+[10:01] ajuda na regeneração dos axônios quando tem algum dano. Finalmente, a gente vai conversar um pouco da micróglia. é a célula imunitária do sistema nervoso central. A gente tem essa célula que é muito pequena em micróglia. Por isso se chama micróglia, de célula pequena, glia pequena. E a gente consegue ver em essa micrografia também feita com fluorescência
+
+[10:30] os neurônios marcados em vermelho e as micróglias marcadas em verde. está envolvida principalmente com a resposta imunitária. quando tiver alguma infecção, por exemplo, tiver alguma inflamação, a micróglia vai ser ativada um câmbio morfológico, a sua morfologia. Nessa imagem aqui, é uma imagem feita com hematoxilina, que é uma substância que cora núcleos de células.
+
+[11:01] está conseguindo ver que tem um acidente cerebrovascular e as micróglias estão indo para essa região para tentar modular a resposta inflamatória ou conter o sangramento, dependendo se vascular isquêmico ou hemorragia. E elas têm também uma influência na sobrevivência e na morte celular. Elas acabam decidindo que células vão sobreviver e quais vão morrer. o sistema nervoso central
+
+[11:31] na verdade está composto de muitos tipos celulares, e o periférico, e cada célula tem uma função diferente. Como a gente a célula de Schwann principalmente envolvida na formação das painhas de mielina, igual que os oligodendrócitos, mas a célula de Schwann também secreta fatores neurotróficos, porque, como falamos, ajuda na regeneração axônica quando tem um dano no axônio do neurônio.
+
+[12:00] A microglia vai funcionar como células imunes, elas vão se ativar quando tem algum problema resolvê-lo, e funciona como scavengers. E um scavenger é simplesmente como um lugar onde depositar se eu tenho alguma partícula desconhecida, a microglia vai se ativar e vai comer, vai fagocitar, adequada, essa substância desconhecida, pode ser
+
+[12:31] um patógeno, por exemplo, e depois vai dispor dela adequadamente. O astrócito, ele funciona no suporte tanto de alimento quanto suporte estrutural dos neurônios. E a célula ependimal, a gente não falou, mas está envolvida na formação da barreira hematoencefática. No próximo slide, a gente vai conversar agora que sabemos bem as partes do neurônio, como que é a transmissão do impulso elétrico,
+
+[13:00] como que se comunicam os neurônios e como é transmitida a informação através deles. Vejo vocês lá. tchau. Tchau.
