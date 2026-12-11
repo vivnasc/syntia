@@ -1,0 +1,23 @@
+═══ BLOCO C — PRODUTO ═══
+
+[oportunidade] **guia-04-mente** ("Esvaziar a mente em 3 passos") — A aula oferece a base académica que este guia ainda não tem explicitamente: a etimologia de *meditari* e a distinção Oriente/Ocidente transformam "esvaziar a mente" de clichê em conceito com raiz terapêutica real. Sugestão: acrescentar uma nota de abertura ao guia que ancora "esvaziar" no sentido original de *mederi* (cuidar, remediar) — não como fuga, mas como acto medicinal sobre o próprio sistema nervoso. Público já servido; a aula só aprofunda o argumento de autoridade do produto.
+
+[oportunidade] **guia-03-presenca** ("Práticas de presença para o dia a dia") — A tensão Oriente (intuição) / Ocidente (razão) validada pela aula dá ao guia um enquadramento novo: a presença não é uma prática espiritual importada, é o correctivo a um excesso de racionalidade identificado pela ciência. Sugestão: usar essa tensão como frame de abertura do guia — "o Ocidente ensinou-te a pensar; ninguém te ensinou a estar".
+
+[corpo] **mae.cine** — A aula valida, com ciência (ressonância magnética, tomografia), que meditar altera áreas cerebrais ligadas ao equilíbrio do organismo como um todo, incluindo o sistema imunológico e a resposta ao estresse. Para a conta-mãe, isto é ciência com consequência directa: mães em modo sobrevivência, com o sistema nervoso cronicamente activado, têm no corpo a prova de que algo precisa de mudar. **Ideia de reel/carrossel (mae.cine, voz Telma, PT-BR):** Abertura com faca — "Você não está cansada porque é fraca. Você está cansada porque o seu cérebro nunca desligou." Slide a slide: o que a ressonância magnética viu quando alguém parou de pensar por 10 minutos. Fecho no ciclo: "Acaba em Mim começa aqui — no momento em que você aprende a parar." CTA: GUARDAR.
+
+[corpo] **veu.a.veu** — A distinção entre o sentido ocidental de meditar ("pensar sobre algo") e o sentido oriental ("voltar-se para dentro") é didacticamente perfeita para a conta didáctica, sem precisar de vender nada. **Ideia de carrossel (gouache, personagem Nina ou Teresa):** Slide 1 — "Durante anos, achei que meditar era pensar melhor." Slides seguintes: a viagem da palavra desde o latim até ao que a ciência agora confirma. Pergunta de fecho: "E se o que procuras não está lá fora, mas na direcção em que nunca olhaste?" Optimiza para GUARDAR e PARTILHAR.
+
+[oportunidade] **soulab** — A imagem da tensão Oriente/intuição versus Ocidente/razão, e o "ponto menos valorizado no Ocidente: o autoconhecimento", é território natural do laboratório. **Ideia de peça (visual escuro/lunar, soulab.studio):** Uma observação curta — não uma lição — sobre como o Ocidente construiu um mundo inteiro para te distrair de ti. Uma linha, uma imagem, uma pergunta que fica. Sem referência a produtos, sem CTA de venda. Território: sobrevivência → vida, o que se perde quando só se pensa.
+
+[oportunidade] **Novo:** mini-guia ou adição ao **guia-14-parar** ("Quem és quando paras") — A aula fornece o argumento que faltava para justificar a paragem não como preguiça mas como acto terapêutico com 2.500 anos de história e validação por neuroimagem. Para quem compra este guia mas ainda sente culpa em parar, a etimologia de *meditari* (exercitar-se, preparar) e a correlação com *medicina* é o desbloqueador. Sugestão: acrescentar uma secção de abertura com esse argumento de autoridade, ou criar um ebook fundador novo — "A ciência de parar" — para o segmento de mulheres hiperprodutas que só descansam quando têm permissão científica para o fazer.
+
+---
+
+═══ NOTAS ═══
+
+1. A professora diz "medicina transcendental" em vez de "meditação transcendental" a dado momento (por volta de [04:34]) — parece lapso de dicção, não de conteúdo; a apostila confirma "Meditação Transcendental".
+2. No slide e na apostila o nome completo do fundador aparece como "Maharishi Mahesh Yogi"; na transcrição a professora diz apenas "o mestre yogi" e "o Guru Yogi" — a identificação completa está garantida pela apostila.
+3. A professora menciona "a consciência plana" antes de se autocorrigir para "consciência plena" ([09:01]) — transcrição automática captou ambas; vale a versão corrigida.
+4. A aula termina de forma abrupta ([09:32]) sem desenvolver a aplicação prática da consciência plena; essa matéria é desenvolvida nos capítulos seguintes da unidade.
+5. Não há referência a autores específicos dos estudos científicos citados (Davis Center, Associação Americana do Coração, etc.) durante a aula oral — esses dados aparecem na apostila escrita mas não foram mencionados na transcrição desta videoaula.

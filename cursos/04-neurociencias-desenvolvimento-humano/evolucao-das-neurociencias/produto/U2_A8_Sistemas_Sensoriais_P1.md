@@ -1,0 +1,7 @@
+═══ BLOCO C — PRODUTO ═══
+
+---
+
+[oportunidade] **Novo:** série de conteúdo "O teu corpo sabe antes de ti" para **mae.cine** — a aula mostra que o olfato é o primeiro sentido a desenvolver-se embriologicamente e está diretamente ligado à nutrição, à segurança e à relação com o ambiente. Isto abre um ângulo de ciência-com-consequência (voz Telma/mae.cine) sobre como o corpo de uma criança — e da mãe — processa o mundo antes de haver linguagem ou consciência. Para mulheres na jornada "Acaba em Mim" que querem entender de onde vêm respostas físicas automáticas (cheiros que trazem memórias, aversões alimentares herdadas). É uma oportunidade real porque liga neurociência do desenvolvimento a heranças sensoriais, território fértil que nenhum produto atual ocupa directamente.
+
+[oportunidade] **Novo:** post/reel para **veu.a.veu** sobre integração multissensorial como metáfora da experiência interior — "o sabor que sentes não é só o que comes: é o cheiro, a textura, a memória". A ideia de que o cérebro integra três canais (gustativo + olfativo + somatossensorial) para produzir uma única perceção pode ser transposta, em linguagem gouache e com as personagens fixas, para a forma como as pessoas integram emoção, corpo e história para "sentir" uma situação. Enquadra-se na jornada semana Heranças (semana ~9-10 das 13 semanas). Sem CTA de venda; otimiza GUARDAR.
