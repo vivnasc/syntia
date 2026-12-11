@@ -1,0 +1,62 @@
+Sequenciamento Genético
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 7 | Parte 1 | Duração: 13:40
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:00] Olá! Neste novo vídeo da nossa disciplina Evolução das Neurociências, vamos conversar sobre o sequenciamento genético. Originalmente, o primeiro em desenvolver o método de sequenciamento foi o método Sanger. Fredrick Sanger, ele desenvolveu o método de sequenciamento do DNA chamado determinação de cadeia, e a gente vai ver um pouquinho mais para frente o que é isso. E ele, esse método foi desenvolvido em 1977 e foi a primeira geração de sequenciamento.
+
+[00:32] Posteriormente, ele fazia o método manualmente, mas posteriormente foi criada uma máquina para fazer isso. É um método útil e eficaz em sequenciamento de fragmentos com mais ou menos 500, 900 pares de base, ou seja, 500, 900 nucleotídeos, e como o DNA é uma cadeia dupla, então temos duas bases que estão conectadas, uma base para cada cadeia. Então, por isso que a gente fala de pares de base, 500 a 900 pares de base.
+
+[01:00] Ou seja, DNA é uma sequência muito curta. Esse método foi o método utilizado para sequenciar o genoma humano, Mas esse é um método muito caro e muito ineficiente para projetos de larga escala. Por isso foi, depois desenvolvidos alguns outros métodos, que são chamados de Next Generation Sequencing, ou sequenciamento de nova geração. E essa tecnologia permite sequenciar o DNA de uma forma muito mais rápida e muito mais barata
+
+[01:30] em comparação com o método Sanger. Foi utilizado durante muito tempo, é utilizado até hoje em dia, mas também permite sequenciar fragmentos curtos de DNA. Tem que cortar o DNA em fragmentos de entre 50 a 300 nucleotídeos e precisa fazer amplificação do DNA, que a gente vai conversar um pouquinho. A principal característica da terceira geração de sequenciadores é que eles conseguem mapear uma grande quantidade de...
+
+[02:02] um DNA bastante longo, bastante comprido. Então, se chama também de sequenciamento de molécula única. E a gente vai conversar um pouquinho sobre isso. Quando a gente sequenciou o DNA, é muito comum colocá-las em bibliotecas de sequenciamento que são acessíveis para todo mundo. E isso vai permitir também a montagem dos genomas. Foi assim que foi feita a montagem do genoma humano. Vamos falar um pouquinho agora sobre o método Sanger. Esse método vai consistir na adição de nucleotídeos modificados,
+
+[02:34] que são chamados de didesoxirribonucleotídeos, que não possuem o grupo OH livre. Isso quer dizer que quando esse DDNTP, o didesoxirribonucleotídeo, é adicionado, a reação termina aí. Eu não consigo adicionar um novo nucleotídeo, porque eu não tenho aonde adicionar esse novo nucleotídeo.
+
+[03:01] Vamos ver isso nesse vídeo aqui. E o que a gente tem, primeiro, é uma fita de DNA que tem que ser amplificada. Isso não é obrigatório nesse tipo de método, mas é muito comum que seja amplificado para ter uma maior quantidade. Depois, calor é utilizado para separar as duas fitas de DNA e a fita vai ter que ser colocada um primer, que é uma sequência de nucleotídeos, geralmente bastante corta,
+
+[03:30] que precisa estar para que a DNA polimerase, que é a enzima que se encarrega de colocar os outros nucleotídeos, consiga atuar. Depois, essa cadeia de DNA é colocada dentro de quatro tubos de ensaio, por exemplo, a DNA polimerase é adicionada e os nucleotídeos sem o grupo oxi são colocados em esses... Todos os nucleotídeos são colocados nesse lugar e sem o grupo oxi colocado em cada tubo de ensaio um nucleotídeo é diferente.
+
+[04:01] Então, por exemplo, o A aqui, o G aqui, o T aqui, o C ali. Então, o que vai acontecer vai ser que a DNA polimerase ela vai começar a sintetizar o DNA. Esse nucleotídeo que a gente tem marcadinho aqui é aquele que não tem o grupo OH terminal. E quando a DNA polimerase chega nesse ponto, ela não vai conseguir continuar a adição de nucleotídeo para formar a cadeia complementar do DNA.
+
+[04:30] Então, isso vai acontecer nos quatro tubinhos. Cada tubinho vai ter um nucleotídeo sem o grupo OH terminal e vai produzir fragmentos de comprimentos diferentes. Então, a gente depois vai tomar esses quatro tubinhos e vai colocar no que é chamado um shell de poliacrilamida. Esse shell é como uma gelatina e eles vão colocar o resultado de cada um dos tubinhos e vai fazer correr uma corrente elétrica.
+
+[05:00] Como o DNA tem carga, o que vai acontecer vai ser que o DNA vai ir do polo negativo para o polo positivo, porque o DNA tem uma carga negativa pela grande quantidade de grupos OH negativos. Quanto menor seja o DNA, mais ele vai caminhar, mais espaço ele vai recorrer, porque não é só a carga, mas também o peso do DNA que vai determinar a distância. Então, eu consigo fazer a leitura
+
+[05:31] da cadeia de DNA, por exemplo, depois do primer, o primeiro nucleotídeo que eu vou ter vai ser o A, o segundo nucleotídeo que eu vou ter vai ser o G, o terceiro o C, depois o T, etc. Então, consigo, a partir do gel de poliacrilamida, sequenciar todo o meu DNA. Mas isso não pode ser feito com moléculas muito grandes de DNA. Sanger, ele ganhou o Prêmio Nobel duas vezes, em 1958 pela identificação da estrutura cristalina da insulina
+
+[06:02] e em 1980 pelo sequenciamento do DNA. E como eu falei antes, em 1986, foi desenhada uma máquina de sequenciamento de Sanger automática. Após o sequenciamento de primeira geração, surgiu o sequenciamento de segunda geração. Como eu falei antes, o método de primeira geração era muito lento, pode demorar meses em sequenciar o DNA, o genoma completo de um organismo, por exemplo. Então, ele foi, esse sequenciamento de segunda geração,
+
+[06:32] a ideia era que as cadeias de DNA fossem mais curtas, né? Para conseguir fazer as leituras mais rapidamente. A primeira plataforma que surgiu foi a plataforma da Roche, que foi de pirosequenciamento. O que acontecia nessa plataforma era que quando a DNA polimerase, ela incorpora um nucleotídeo, ela ia liberar um pirofosfato, que é uma molécula química que pode ser detectada. E então, segundo a quantidade de liberação de pirofosfato,
+
+[07:02] eles conseguiam identificar o nucleotídeo e então fazer o sequenciamento da cadeia. A plataforma, ela pode sequenciar até DNAs de mil pares de bases e é muito rápida, ela demora alguns dias, né? Em comparação com o método Tanger. O outro método desenvolvido foi o método de Illumina, que é o método que a gente consegue ver nessa imagem aqui. Essa é a plataforma mais popular,
+
+[07:30] a de nova geração, né? Que surgiu e é capaz de realizar sequenciamentos com alta qualidade e tem um valor muito mais acessível que a de Roche. É muito interessante porque ela utiliza o sequenciamento por síntese. É um processo que identifica simultaneamente os nucleotídeos enquanto eles vão sendo incorporados no ácido nucleico. Então vão ser nucleotídeos que são modificados quimicamente que se vão ligar à fita molde do DNA e esses nucleotídeos vão ter umas etiquetas fluorescentes
+
+[08:01] e vão também bloquear a incorporação da próxima base. Então se eu incorporo um nucleotídeo com essa etiqueta fluorescente, eu não consigo incorporar o seguinte e vai emitir um sinal fluorescente. A fluorescência vai indicar qual o nucleotídeo que foi adicionado e finalmente, quando chega nesse ponto final, é clivado e aí consegue a DNA polimerase continuar agregando outros nucleotídeos. O outro tipo de sequenciamento é o ion torrent.
+
+[08:30] Essa é uma plataforma similar à plataforma do Roche, mas no lugar de detectar o pirofosfato, ela vai detectar prótons, né? Então o que acontece é que a gente tem um poço ou um well, né? E vai ser colocado dentro desse poço uma bolinha. Primeiro aqui a gente tem o DNA, o DNA é picotado em sequências bem curtinhas e essas sequências são colocadas dentro de uma bolinha, como essa aqui, que é chamada de bead. Essas sequências, essas bolinhas depois são colocadas em cada um dos pocinhos
+
+[09:02] da placa do ion torrent e é colocado um líquido, e dentro desse líquido vai ter cada um dos nucleotídeos que vão ser adicionados. Quando o nucleotídeo é adicionado, um próton é liberado. Quando o próton é liberado, o que acontece é que o meio é acidificado, ele fica mais ácido e muda a voltagem do meio de cultura, do meio que se encontra dentro do pocinho.
+
+[09:31] Então, eles vão colocar um nucleotídeo específico, por exemplo, citocina, e eles vão observar a mudança do pH. E assim eles vão conseguir saber se foi adicionado um nucleotídeo, ou se a citocina foi adicionada ou não foi adicionada. Então, vamos supor que a gente coloque a citocina, né? Aí libera um próton. Então, ok, a citocina está no lugar certo. Mas depois, para o próximo, eles adicionam chimina. Não acontece nada. Deveria ter uma adenina, né?
+
+[10:00] Adiciona guanina. Não acontece nada. Aí adiciona adenina e aí sim, tem liberação de dois prótons. Então, ele vai detectar a mudança no potencial e vai identificar como que duas adeninas foram adicionadas. Essa técnica tem algumas vantagens. Elas são muito mais rápidas, como eu falei antes, são mais baratas. Bom, mais rápidas e demoram menos tempo. Mais menos tempo de processamento também, não só o tempo de leitura, de sequenciamento, mas menos tempo de processamento para o usuário, né?
+
+[10:31] Para o técnico. Podem ser analisadas muitas cadeias ao mesmo tempo, análise em paralelo, né? E tem muitas aplicações diferentes. Mas tem algumas desvantagens, já que precisa, por exemplo, amplificação, porque precisa ter muitas cadeias de DNA para conseguir fazer análise. Vai ter uma baixa resolução de regiões repetitivas, justamente porque a precisão da liberação de prótons não é tão grande. Baixa resolução de homopolímeros, pela mesma razão, e baixa resolução de modificações de bases.
+
+[11:01] Ou seja, não consegue detectar se existe alguma base modificada. A gente não falou disso, vamos falar um pouquinho mais disso no vídeo de epigenética. Então, surgiram os sequenciamentos de terceira geração. O sequenciamento de terceira geração tem a capacidade de analisar moléculas únicas. Os dois sequenciamentos mais comuns são o SMRT sequencing. E, basicamente, é um pocinho, um well, igual a gente viu antes. E vai imobilizar a cadeia de DNA nessa situação aqui.
+
+[11:32] E vai começar a adicionar nucleotídeos que vão ter um fluoróforo, ou seja, uma molécula que vai florescer com uma cor diferente. Segundo a fluorescência, vai ser um nucleotídeo que foi adicionado. A fluorescência vai ocorrer só quando o nucleotídeo é adicionado. A DNA polimerase coloca o nucleotídeo, corta o fluoróforo, e esse fluoróforo floresce. Tem uma fonte de luz lá embaixo. E quando o fluoróforo floresce, é detectada a fluorescência.
+
+[12:00] Então, esse era o nucleotídeo que era o correto para essa posição. E um outro, de terceira geração, também é o Oxford Nanopore, que tem um sistema um pouco parecido, também é de cadeia única, mas a diferença é que ele vai medir diferenças de voltagem. Então, tem uma voltagem, tem uma corrente que está passando por aqui o tempo todo, e quando o nucleotídeo é adicionado, essa corrente vai mudando. Segundo o nucleotídeo, é a mudança da corrente.
+
+[12:31] Então, com as variações na corrente, eles conseguem analisar a sequência das bases. As vantagens dessa nova geração, terceira, são que pode ser grande parte do genoma, não precisa picotar o DNA, e não precisa também não fazer uma amplificação do sinal, justamente porque pode ser a cadeia inteira. Eles são muito portáveis, eles têm o tamanho de um pendrive, algum deles, e eles têm uma boa resolução de modificação de bases, como eu falei, a gente vai falar sobre isso na parte de epigenética.
+
+[13:03] Mas eles têm uma alta taxa de erros, quase 10% dos erros, e eles têm um rendimento muito baixo. Aqui a gente pode ver um resumo. Não estão os de terceira geração, que estariam por aqui, mais ou menos, porque esse artigo é de 2014, e a nova geração começou a surgir mais ou menos nesse ano. Mas se vocês vão na página do Lex Netherbrack, ele já tem todos os sistemas de sequenciamento colocados nesse gráfico.
+
+[13:31] Muito bem, espero que vocês tenham gostado. Na próxima aula a gente vai conversar um pouquinho sobre técnicas de neuroimagem. Espero vocês na próxima. Até mais!

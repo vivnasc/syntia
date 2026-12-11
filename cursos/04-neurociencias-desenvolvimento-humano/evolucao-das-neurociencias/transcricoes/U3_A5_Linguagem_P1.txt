@@ -1,0 +1,62 @@
+Linguagem
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 3: Cognição, Aprendizado e Memória
+Aula 5 | Parte 1 | Duração: 13:47
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:03] Olá e bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências. Nesse vídeo vamos falar um pouquinho sobre a linguagem. É importante falar que muitos seres vivos conseguem se comunicar, mas a linguagem parece ser exclusiva do ser humano e é uma das maiores habilidades também do ser humano. É uma habilidade que é muito complexa, mas que consegue ser dominada por crianças de 3, 2, 3 anos.
+
+[00:30] E ela funciona em muitos níveis. Ela funciona como fonemas, como morfemas, como palavras, frases, sintaxes. Lembrem que fonemas são os sons e morfemas são os tipos de palavras que compõem a língua e elas podem se juntar para formar frases e essas frases têm uma sintaxe determinada. Uma das pessoas que começou com a pesquisa em linguagem foi mais uma vez o Charles Darwin. E ele observou algumas características da língua e fazendo um paralelo com o que a gente viu nas emoções.
+
+[01:03] A ideia de Darwin sempre era olhar o processo de continuidade entre as outras espécies e os seres humanos. Então ele observou primeiro que a linguagem é uma faculdade superior da mente humana e como tal ela é um resultado de uma melhora nas formas de memória, de atenção, de associação e de imaginação. Darwin sempre pensava desde esse ponto de vista evolutivo, de melhora.
+
+[01:31] A linguagem, então, é a associação de diferentes elementos primários, como a gente conversou anteriormente, e não é instintiva, mas ela é racional e deve a sua origem à imitação e modificação de sons naturais. Então os animais têm sons e a gente utiliza esses sons para criar a nossa linguagem. É interessante que os linguistas têm até hoje uma frase que diz que as línguas são organismos que nascem, se desenvolvem, se reproduzem e morrem.
+
+[02:02] E esse lema foi instituído historicamente, comparativamente, pela semelhança encontrada pelos historiadores das línguas entre a evolução da linguística e a biologia. Então a teoria da evolução das espécies influenciou profundamente o pensamento científico do século XIX. E isso vai se refletir na linguística e a ideia que a linguística tem das linguagens.
+
+[02:30] Então, quando que começou o estudo da linguagem? A gente já começou a conversar um pouquinho sobre isso. Foi com os estudos das afazias, né? Foram as afazias as que deram o impulso principal para estudar as diferentes áreas em que poderiam se encontrar, para as bases neuroanatômicas da linguagem. E o exame dos três tipos de afazia, a afazia de Broca, que é uma grave deficiência na produção da linguagem,
+
+[03:02] assim como uma dificuldade para compreender orações que são gramaticalmente muito complexas. A afazia de Wernicke, que é um dano na capacidade de compreender a linguagem. E a afazia de condução, que é uma lesão que o Wernicke já tinha falado que poderia acontecer. Uma lesão no fascículo arqueado, que é o fascículo que une a área de Broca e a área de Wernicke. E vai causar um deterioro na produção da linguagem, que vai ser evidenciado pelo uso incorreto de palavras.
+
+[03:31] Então, analisando essas afazias, o Wernicke foi o primeiro que propôs um modelo. Um modelo foi que a linguagem, ela exige a união de habilidades motoras, sensoriais, semânticas e sintácticas, e que isso vai envolver diferentes áreas do cérebro. Também lembrem que a gente tinha conversado que a maioria dos indivíduos vai processar a linguagem com o hemisfério esquerdo. Então, Norman Gershwin veio uns anos depois e ele acabou melhorando um pouco a teoria de Wernicke.
+
+[04:07] Hoje em dia é chamado modelo de Wernicke-Gershwin. Ele falou que quando você escuta uma palavra, a informação auditiva vai ser transmitida até o núcleo geniculado lateral e daí vai ser desplaçado até o córtex auditivo primário e o córtex auditivo superior, para posteriormente ser associado no giro angular, que está localizado no córtex associativo da região parietal temporal e occipital.
+
+[04:41] Nessa zona, seria a região onde se integrariam os estúmeros auditivos, visuais, táteis, e a informação resultante da linguagem seria processada na área de Wernicke, que é a área que permite a compreensão da linguagem para depois ativar a área de Broca para a produção da linguagem.
+
+[05:00] Então, basicamente, segundo o modelo de Wernicke-Gershwin, a área de Wernicke analisa os sinais acústicos que formam as palavras. Aqui a gente tem a área 41, que é uma das áreas de Wernicke, vai permitir ouvir e compreender as palavras. A área de Broca vai organizar a articulação da fala, vai ir para a área facial, o córtex motor, para os nervos cranianos e produzir a linguagem. E as duas áreas vão interagir uma com as outras através do passículo arqueado que a gente conversou antes.
+
+[05:35] A capacidade de ler também vai depender dessas áreas e vai ser, finalmente, a área de Wernicke que vai permitir ler um texto escrito. Atualmente, nas últimas décadas, tem sido feita muita pesquisa usando neuroimagem. E o Michael Posner foi um dos científicos que usou neuroimagem e ele conseguiu revelar dados importantes sobre a linguagem.
+
+[06:01] Ele observou que quando uma pessoa escuta uma palavra, quando ela lê uma palavra, são regiões diferentes do cérebro que vão se ativar. A área de Wernicke, em particular, ela se ativa quando o sujeito escuta as palavras, mas não quando observa as palavras sem elas serem ouvidas. Também, Ana e Antônio Damásio, que a gente já conversou quando falamos das emoções, eles também estudaram a linguagem e eles observaram que existem três sistemas.
+
+[06:35] O primeiro sistema é o sistema de implementação da linguagem, que vai analisar os sinais aferentes auditivos e ativar o conhecimento conceitual, ou seja, o que essa mensagem está dizendo e o sistema de mediação vai mediar entre o sistema conceitual e o sistema de implementação. Então, o sistema de implementação vai escutar, o sistema conceitual vai entender e o sistema de intermediação vai mediar a comunicação entre os dois.
+
+[07:05] Muitos estudos foram realizados usando bebês, porque os bebês são especialmente bons em escutar e reproduzir sons. Então, muito do que a gente sabe hoje em dia foi demonstrado utilizando bebês. É interessante que durante os primeiros anos, vou tirar isso aqui. É interessante que durante os primeiros anos, os bebês continuam a aprender o som das línguas e nos seis meses seguintes, eles começam a juntar esses sons que as suas línguas reúnem no fonema-som.
+
+[07:36] O fonema-som é a unidade, a menor unidade da língua, né? E eles continuam discriminando os sons diferentes, que as línguas, eles mantêm separados. Então, eles começam a organizar, por volta dos seis meses, os sons. Nos dez meses, eles já não conseguem mais entender todos os sons possíveis, porque, por exemplo, o Peter Amos, ele falava que os bebês são foneticistas universais.
+
+[08:03] Isso quer dizer que eles entendem todos os sons. Então, eles são bons em escutar e distinguir unidades fonéticas, a menor unidade que compõe a nossa linguagem. E eles, inclusive, podem distinguir unidades fonéticas de idiomas que eles não conhecem. E é isso que ele chamou de percepção categórica. Mas isso acontece só nos primeiros dez meses de idade, mais ou menos. Depois disso, eles vão se enfocar, principalmente, na sua própria língua.
+
+[08:30] Patricia Kau, ela observou que a percepção categórica está presente também em mamíferos não-humanos. Eles conseguem distinguir o próprio modo de comunicação, dos modos de comunicação de outros animais. E também que a interação social tem um papel muito importante no aprendizado de uma nova língua. Por exemplo, em crianças que foram privadas do estímulo da fala por alguma razão, houve um prejuízo na linguagem.
+
+[09:00] As habilidades que elas possuem para produzir a fala não se encontram como se encontrariam num ser humano que esteve em contato com outras pessoas. E também observaram que o olhar do instrutor é muito importante. É um reforçador positivo muito forte que permite que o bebê, por exemplo, aprenda mais rapidamente. Porque se o bebê repete uma palavra e repete a palavra certa, e a mamãe fica toda feliz porque o bebê falou certo,
+
+[09:30] então esse bebê vai ficar feliz e vai querer continuar pronunciando de maneira adequada. Então, a pressão seletiva, falando um pouco em termos darwinianos, acredita-se que a pressão seletiva tenha reforçado as conexões entre o cérebro social e o cérebro linguístico. Desde outro ponto de vista, a gente tem também as teorias de Noam Chomsky. Noam Chomsky é um filósofo e linguista americano.
+
+[10:00] Ele fala que o ser humano tem uma habilidade inata para aprender a estrutura sintáctica de qualquer língua. Então, segundo o Noam Chomsky, ele é um inatista, isso quer dizer que as pessoas já nascem com a habilidade de aprender uma língua, qualquer que ela seja. Ele também fala que a língua é um processo criativo e que essa capacidade inata, ela é transmitida geneticamente
+
+[10:30] e provavelmente vinculada a uma região específica, mas ela não é aprendida. Isso trouxe um grande debate na última metade do século XX, já que Skinner, que a gente vai conversar um pouquinho mais no módulo 4, era um psicólogo behaviorista. E Noam Chomsky, ele também é behaviorista, mas ele se considera inatista. E é interessante que Skinner, ele propunha que o conhecimento da linguagem,
+
+[11:00] ela é construída a partir da análise experimental do comportamento. O que quer dizer? O bebê está em contato com o seu ambiente, ele não tem nenhum conhecimento de linguagem per se, mas ele começa a interagir com o ambiente e esse reforço positivo que a gente conversava anteriormente da relação do bebê com o mundo, com a mãe, com o pai, vai gerar o conhecimento da linguagem no bebê. E Noam Chomsky é tudo o contrário, né? Noam Chomsky, ele fala que o conhecimento da língua é inato
+
+[11:30] e o bebê já nasce com uma gramática e uma fonética universal. A verdade é que nenhuma das duas visões consegue explicar todas as características do processo de aprendizagem de uma língua, já que o aprendizado do bebê, ele envolve uma capacidade sensorial e cognitiva muito mais geral, que modifica a produção e a percepção da fala. Isso quer dizer que o bebê pode ser até que nasça com algumas características inatas, mas essas características vão sendo modificadas ao longo do tempo pelo ambiente.
+
+[12:03] Hoje em dia tem três fontes de pesquisa, né? A aquisição da língua em crianças é muito importante porque também ajuda a entender as dificuldades dos alunos em aprender uma língua estrangeira. Existe uma hipótese que é chamada do comprometimento neural para a linguagem nativa, que ela propõe que o aprendizado da linguagem constrói redes neuronais que elas vão ser codificadas com padrões da língua nativa.
+
+[12:30] Então, esse conhecimento de uma outra língua vai ter que ser colocado em uma outra região do cérebro, por exemplo. Então, a aquisição em crianças é um dos métodos de estudo da aquisição da língua, já que as crianças conseguem dominar a linguagem a nível fonológico, lexical e sintáctico. Também, como a gente viu, né, com Posner, tem muito estudo sendo feito utilizando neuroimagem e a gente também viu, como eu acabei de falar, que o processamento da língua nativa
+
+[13:03] se dá numa região diferente do processamento das línguas estrangeiras. E a desintegração das faculdades em pacientes com lesões cerebrais, como a gente vai falar no próximo vídeo, é uma coisa muito importante, já que permite observar como se interconectam os processos linguísticos com os sistemas de percepção, controle motor, conhecimento conceitual e as intenções. Então, na próxima aula, a gente vai começar a estudar um pouquinho por que é interessante estudar pessoas que têm alguns tipos de desordens
+
+[13:34] e o que isso nos permite elucidar das pessoas que são rígidas, que são sadias, que não têm nenhum problema. Espero vocês, então, na próxima aula. Até mais! Tchau!

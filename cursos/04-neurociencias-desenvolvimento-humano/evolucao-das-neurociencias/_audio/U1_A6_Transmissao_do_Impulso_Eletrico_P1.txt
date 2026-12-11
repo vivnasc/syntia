@@ -1,0 +1,64 @@
+Transmissão do Impulso Elétrico
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 1: Primeiras Perguntas. Antiguidade Clássica e Idade Média
+Aula 6 | Parte 1 | Duração: 14:21
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. A legenda apresenta grafias possivelmente incorretas de alguns termos.
+
+[00:00] Olá, bem-vindos a mais um vídeo da nossa disciplina Evolução das Neurociências e nesse vídeo vamos falar como que se produz a transmissão do impulso elétrico. Na aula passada conversamos bastante sobre os diferentes tipos celulares que vamos encontrar no sistema nervoso, temos os neurônios, as células da glia, mas nesse vídeo a gente vai se concentrar especificamente nos neurônios. Falando um pouquinho da estrutura do neurônio, tem algumas partes dessa estrutura
+
+[00:31] que é preciso entrar em um pouquinho mais de detalhe. Primeiro, a parte da sinapse. A sinapse vai ser o ponto de contato entre o neurônio pré-sináptico e o neurônio pós-sináptico, por exemplo, e vai ser o ponto de transmissão das informações de um neurônio para o outro. Outra parte que é importante lembrar é que os neurônios vão ter uma bicamada lipídica. Todo o neurônio vai estar, a estrutura do neurônio vai estar delimitada pela bicamada lipídica.
+
+[01:07] A bicamada lipídica é uma membrana que delimita o exterior e o interior, o meio externo e o meio interno. Essa bicamada lipídica, vocês têm que lembrar que ela é impermeável, ela não permite o passo de moléculas de grande tamanho, se permite o passo de moléculas de água e de algumas moléculas pequenas,
+
+[01:30] mas geralmente para que alguma substância entre dentro da célula, ela vai precisar de um transportador específico. Esse transportador pode ser um canal, por exemplo. Um canal é um poro, é uma proteína que ela tem um buraco no meio e ela permite a passagem de substâncias específicas. E a gente vai conversar um pouquinho mais sobre isso, um pouquinho mais para frente. Então, a comunicação entre os neurônios é feita através da sinapse.
+
+[02:00] Esse neurônio aqui, por exemplo, pode receber um estímulo e esse estímulo vai gerar um potencial de ação e esse potencial de ação vai ser comunicado para o neurônio seguinte, que vai comunicar, por sua vez, a informação para o neurônio seguinte até chegar, por exemplo, ao cérebro e gerar uma resposta. Um exemplo disso é o seguinte que a gente vai ver aqui. Por exemplo, pensemos que a gente martela o dedo
+
+[02:31] ou pisa em uma tachinha, como a gente estava conversando anteriormente. Essa sensação de dor vai ser recebida por um receptor sensorial. O receptor sensorial vai, por sua vez, enviar o sinal para a célula sensorial e o estímulo vai ser transformado nessa célula sensorial em um sinal elétrico. Esse sinal elétrico vai ser conduzido até o sistema nervoso central
+
+[03:00] e vai ser conduzido para a região específica que a energia do estímulo indica. Por exemplo, no caso de pisar na tachinha ou martelar o dedo, vai ser transmitido para a região correspondente do tato ou da nociocepção. E após a integração desse sinal, o cérebro vai emitir uma resposta. Por exemplo, se eu pisei na tachinha, pode ser levantar o pé.
+
+[03:31] Então, como que a gente gera um impulso elétrico? Só lembrando, então, eu vou receber um estímulo e esse estímulo vai gerar um potencial de ação que vai ser transmitido na rede celular. Esse potencial de ação vai ser gerado através dos dendritos e vai ser transmitido ao longo do corpo do neurônio até o axônio. E do axônio vai ser transmitido, esse aqui seria o neurônio pré-sináptico, vai ser transmitido para o neurônio pós-sináptico até chegar ao lugar onde tem que ser integrada a informação.
+
+[04:03] Então, a gente, para isso, tem uma certa diferença de potencial que existe quando a célula está em repouso. Ou seja, o neurônio tem uma diferença de carga com o meio. A gente pode ver isso no seguinte vídeo. A gente está vendo que na parte externa da célula, que está representada aqui em rosa, tem muitas moléculas de sódio. Enquanto que na parte interna tem uma grande quantidade
+
+[04:33] de moléculas de potássio, mas também tem uma grande quantidade muito maior de moléculas negativas, carregadas negativamente, que são as proteínas. Então, o potencial de repouso do neurônio quando ele não está excitado, por exemplo, quando ele ainda não recebeu o estímulo, já é um potencial de ação negativo. É um potencial que está por baixo do cero.
+
+[05:00] Quando eu recebo um estímulo, o que vai acontecer vai ser que esse potencial de ação vai propagar, como a gente conversou antes, dos dendritos para o corpo celular e do corpo celular para o axônio. Essa propagação vai ser permitida graças à abertura de canais. Eu falei anteriormente que essa abertura de canais vai ser a que vai permitir que outras substâncias diferentes entrem dentro da célula, diferentes da água, de pequenas moléculas, por exemplo. As partículas carregadas, seja positiva ou negativamente,
+
+[05:32] elas têm dificuldade de entrar na célula. Então, para que elas consigam entrar dentro da célula, tem que existir essa abertura desses canais. Aqui a gente tem um esquema, um gráfico, de um potencial de ação similar ao potencial que a gente viu, ao gráfico que a gente viu no slide anterior. No eixo Y, a gente tem o potencial e no eixo X, a gente tem o tempo. Podemos ver aqui que a gente começa com um potencial
+
+[06:02] de repouso, como a gente conversou anteriormente. O potencial de repouso é o potencial normal da célula. Geralmente, é algum canal de potássio que permite a entrada e saída livremente dos íons potássio. Agora, quando essa célula recebe um estímulo, ela começa a despolarizar. No caso da tachinha, o estímulo mecânico provocado pela deformação da membrana vai ser o que vai gerar esse potencial de ação
+
+[06:33] que vai ser propagado para o restante do neurônio. E quando o potencial começa a aumentar, a gente está vendo aqui, o que acontece é que alguns canais de sojo, eles abrem. Podem abrir por diferentes razões. No caso da tachinha, pode ser uma abertura mecânica. No caso de um neurônio pós-sináptico sendo excitado por um neurônio pré-sináptico, vai ser, por exemplo, a ação de um neurotransmissor. A razão pela qual o canal iônico abre é diferente.
+
+[07:02] Mas se a quantidade de canais iônicos que estão abrindo é suficiente, o que vai acontecer vai ser que o potencial de ação vai começar a aumentar. Por quê? Porque estão entrando moléculas positivas dentro da célula. Tem uma maior quantidade de íons de sojo, a gente já viu isso do lado de fora, então a tendência vai ser que eles entrem do lado de dentro da molécula. Só que quando o potencial chega ao máximo, imediatamente abre um canal de potássio.
+
+[07:30] Como tem mais potássio no interior que no exterior, esse potássio também vai ter a tendência de sair da célula. e vai começar a compensar essas cargas positivas que entraram dentro do neurônio. Agora, vai compensar até demais. Então, o potencial de ação vai diminuir até um valor menor que o potencial de repouso. Até que esses canais vão fechando e o potencial volta a ser o mesmo que era
+
+[08:00] só com a abertura de um canal de cálcio que podemos falar que é fisiológico, que está aberto em todas as condições. Então, o que acontece quando essa informação é propagada, como a gente conversou, pelo axônio, até chegar no neurônio pós-sináptico? O que acontece é que esse potencial de ação vai ter que ser transmitido para a célula seguinte. Como que é transmitida?
+
+[08:31] No cérebro, as sinapses, elas têm os neurônios pré-sinápticos, elas têm o que a gente chama de botão pré-sináptico, que é isso que a gente está conseguindo ver aqui. E nesse botão pré-sináptico, a gente tem vesículas que têm neurotransmissores. Na hora que esse potencial de ação chega no botão pré-sináptico, essas vesículas vão ser liberadas e o neurônio pós-sináptico vai receber esses neurotransmissores.
+
+[09:03] Cada neurotransmissor vai ter uma ação fisiológica diferente. Podemos ver aqui no vídeo a mesma coisa que eu estava falando. Vai receber um estímulo, esse neurônio vai gerar um potencial de ação. O potencial de ação vai chegar ao botão sináptico. Esse botão sináptico vai começar a liberar os neurotransmissores dentro da sinapse, ou a fenda sináptica, que é esse espaço que tem entre os dois neurônios.
+
+[09:30] E esses neurotransmissores vão se ligar num receptor. Esses receptores vão ter funções diferentes. A gente tem neurotransmissores que são excitatórios, então pode continuar a transmissão do impulso elétrico. A gente tem neurotransmissores que são inibitórios, então pode acabar por aqui a transmissão do impulso elétrico. Aqui vamos ver, por exemplo, um neurônio que tem um receptor que é excitatório e então atinge um neurotransmissor excitatório, atinge o receptor excitatório também,
+
+[10:02] o receptor que atua com esse neurotransmissor excitatório, e ele abre um canal que permite a entrada de íons cálcio e continua a transmissão. Pelo contrário, se o neurotransmissor tem uma ação inibitória, ele vai se unir a um receptor que vai permitir a entrada de, por exemplo, íons cloreto. Isso vai depender do tipo de neurotransmissor e do tipo de receptor que eu tenho no neurônio pós-sináptico.
+
+[10:34] Então, uma coisa que é importante também, que a transmissão do impulso nervoso tem que ser rápida, o mais rápido possível, porque a informação tem que chegar rapidamente no cérebro para que o cérebro consiga tomar uma decisão de qual que vai ser o caminho, qual que vai ser a melhor opção a partir desse estímulo que foi recebido. E para isso existe a bainha de mielina. Não todos os neurônios têm bainha de mielina, no sistema nervoso central a maior parte deles tem,
+
+[11:01] e a bainha de mielina ajuda a melhorar a condução do impulso nervoso. Ajuda porque essa bainha só vai permitir a geração de um potencial de ação, de uma despolarização da membrana dentro dos nodos de Ranvier, ou nó de Ranvier. Então, o que é o nó de Ranvier? Aqui a gente tem uma célula de Schwann, mas porque é do sistema nervoso periférico, mas no sistema nervoso central a gente teria aqui um oligodendrócito.
+
+[11:32] E o nó de Ranvier, o que ele vai fazer, vai ser uma porção do axônio que não vai estar coberta pela bainha de mielina. Então, o que vai acontecer, vai ser que a despolarização vai acontecer só nessa região aqui. Despolarização é quando o potencial de ação que a gente viu no gráfico aumenta. E nas regiões que estão revestidas pela bainha de mielina, a bainha de mielina funciona como um isolante.
+
+[12:15] Isso quer dizer que a despolarização, ou seja, aquele aumento que a gente viu no gráfico do potencial de ação, o aumento na diferença de potencial, só vai ocorrer nos nós de Ranvier, porque é a parte que não está sendo protegida pela bainha de mielina.
+
+[12:31] Isso quer dizer que a membrana não tem que despolarizar toda ela para permitir a condução do impulso elétrico. Ela tem só que se despolarizar nos nós de Ranvier. E depois o impulso elétrico é conduzido através da região que tem bainha simplesmente pela eletricidade. A bainha de mielina, então, ela é formada por um material isolante. E isso quer dizer que a despolarização, ou seja, aquele pico,
+
+[13:04] aquele aumento do potencial de ação que a gente viu no gráfico, não vai ter que ocorrer ao longo de toda a membrana, senão que vai só ocorrer nas partes da membrana que estão desprotegidas, que não tem bainha de mielina, que são os nós de Ranvier. Portanto, a despolarização só vai ocorrer nessas regiões aqui e enquanto tiver bainha de mielina, o potencial vai ser só conduzido e depois a despolarização vai ser gerada no próximo nó de Ranvier.
+
+[13:33] Isso faz que a condução seja muito mais rápida. Agora, em doenças de mielina e Sainz, o que acontece vai ser que a mielina, ela é degradada e por isso tem vazamento da corrente. Isso retarda a condução elétrica. Um exemplo de doença de mielina e Sainz pode ser a esclerose múltipla. Na próxima aula, a gente vai conversar um pouco sobre as grandes etapas
+
+[14:03] que vamos abordar nessa disciplina do estudo das neurociências, fazer algumas considerações iniciais e fazer uma divisão conceitual de como vão ser estudados os diferentes descobrimentos. Espero vocês na próxima.

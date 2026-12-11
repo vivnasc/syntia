@@ -1,0 +1,82 @@
+Estudo da Consciência
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 3: Cognição, Aprendizado e Memória
+Aula 7 | Parte 1 | Duração: 18:42
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:01] Olá! Neste novo vídeo da nossa disciplina Evolução das Neurociências, a gente vai falar sobre o estudo da consciência. A gente já conversou bastante sobre Eric Kandel, ele foi o descobridor da consolidação das memórias a longo prazo, da formação de memórias a curto prazo, e ele falou que a unidade da consciência, ou seja, o sentido de ser um mesmo, é o maior mistério por resolver do cérebro. Quem falava a mesma coisa foi Francis Crick, e a gente já conversou um pouquinho dele,
+
+[00:34] ele foi o descobridor da estrutura do DNA, a dupla élite, e ele achava que um dos candidatos mais prometedores para estudar a consciência é a atenção, porque a gente consegue focar em um objeto determinado, no estímulo e consegue inibir o restante dos estímulos. Então, para ele, isso era um sujeito, um tema muito importante que poderia ser abordado para estudar, por exemplo, a consciência. Alguns, muitos anos atrás, né, Herman von Helmholtz,
+
+[01:04] a gente já conversou sobre ele, ele foi um dos criadores da teoria de Jan von Helmholtz em relação à visão, ele tinha muito interesse em esclarecer a natureza da atenção, e ele achava que a atenção era necessária para a percepção. Em particular, ele achava que o homem vai perceber os elementos ao redor dele e vai gerar
+
+[01:30] inferências, ele vai, através de um cálculo probabilístico, representar a realidade exterior baseado nos conhecimentos prévios dele. Essa ideia foi evoluindo com o passo dos anos e, hoje em dia, a gente tem uma aproximação do cérebro como uma máquina predictiva. Então, o que essa teoria fala é que os estímulos sensoriais, eles vão ser processados por um sistema de detecção e também vão ser processados por um sistema de predição.
+
+[02:01] essa teoria, porém, ele não tem nenhuma base neurobiológica, não tem sido proposto um lugar onde que essa máquina de predição ocorra no cérebro, quais que são os circuitos subjacentes, nem como que essa inter-relação entre a máquina a máquina de detecção e a máquina de percepção poderia estar acontecendo.
+
+[02:32] Sir Francis Crick, ele também estudou... Outro candidato que tem bastante interesse no estudo da consciência vai ser o estudo do sono e da vigília, principalmente porque quando a gente está acordado, a gente está consciente, por exemplo, do nosso entorno, e quando a gente está dormido, é uma perda da consciência. Hoje em dia, e graças ao desenvolvimento de técnicas como neuroimagem, os cientistas, eles conseguiram observar
+
+[03:04] as alterações funcionais que afetam as diferentes regiões cerebrais durante as etapas de sono e as etapas de vigília. Então, surgiu uma nova rama também da neurociência, que é o estudo da neurofisiologia do sono. Porém, Sir Francis Crick, ele pensava que para conseguir estudar a consciência, a gente deveria decompor essa consciência em elementos menores, em elementos essenciais, aqueles mecanismos neuronais mínimos necessários e suficientes
+
+[03:32] para que eles, em conjunto, consigam produzir qualquer percepção consciente. E é muito interessante que um dos principais descobrimentos em relação à consciência foi feita por Sigmund Freud, e ele pensava que não era possível compreender a consciência sem antes entender que tem uma série de processos inconscientes muito complexos que vão estar impregnando esse pensamento consciente. Então, ele falou que a percepção consciente vai depender na sua totalidade de processos inconscientes
+
+[04:05] e que a representação interna do mundo exterior vai ser feita utilizando tanto processos conscientes como inconscientes que vão orientar o comportamento e os pensamentos. E aqui que entra, né, essa nova também rama da neurociência que vai estudar a biologia da mente, que vai ser uma mistura de psicologia cognitiva com neurociências. Mas antes vamos começar um pouquinho mais sobre o conceito freudiano de mente.
+
+[04:34] Ele falava que a mente está dividida em elementos conscientes e inconscientes, como a gente conversou anteriormente. A mente consciente, ele chamava de ego, ou numa tradução mais recente, de eu. E essa mente consciente, ela seguia pelo princípio da realidade. Ou seja, ela se ocupa da percepção, do racionamento, da planificação das ações, da experimentação de prazer, de dor. A mente inconsciente vai ser o it, que vai ser regido pelo princípio do prazer, ou seja, ele vai buscar o prazer e evitar o dolor.
+
+[05:12] E o inconsciente instintivo, que o Freud chamou de superego, que é o elemento ético da mente. Vai ter uma estrutura intermediária, que vai ser a que vai, a mente é preconsciente, que vai processar a informação inconsciente que precisa a mente consciente. Vai enviar as informações inconscientes para o ego.
+
+[05:31] Segundo Freud, ele considerava que os instintos eram a principal força de todas as funções mentais. E ele tinha, em particular, dois instintos que ele achava que também eram os que iam impulsionar os comportamentos das pessoas, que é o instinto de eros, que é a pulsão de prazer, e o instinto do tânatos, que é a pulsão de morte. E elas vão ser, então, a força motriz de todas as funções mentais. Alguns anos atrás, foi descoberto que esse aqui tem um correlato biológico.
+
+[06:04] Então, a gente vai conversar um pouquinho sobre isso. Mas antes, lembrem que a gente conversou que a amígdala vai ser encarregada de organizar as emoções e que o hipotálamo, que comunica com a amígdala, vai ser a região do cérebro que vai controlar as condutas instintivas, tais como a alimentação, o acasalamento, o medo. Então, o hipotálamo, você pode encontrar nele alguns neurônios que estão ativos.
+
+[06:34] Esses neurônios vão estar ativos no acasalamento, como a gente consegue ver aqui em verde, e tem outros neurônios que vão estar ativos durante um estado de agressividade, por exemplo. Porém, uma coisa interessante é que tem alguns neurônios que têm um estado misto. Isso aqui dos neurônios verdes e os neurônios vermelhos é o que o Freud falou, né? Tem o instinto do acasalamento, o princípio do prazer, e tem o instinto de agressividade, de morte, a pulsão de morte, né?
+
+[07:04] E esses neurônios mistos, eles podem ser ativados, tanto por estímulos relacionados com o acasalamento, como com estímulos relacionados com a agressividade. O que vai acontecer é que se esses estímulos são fracos, a estimulação é fraca, esses neurônios vão ter uma tendência maior a ir para o acasalamento. Mas se o estímulo é forte, esses neurônios vão ter uma tendência maior para ir para a luta, para a agressividade. Então, a teoria de Freud, a gente consegue também encontrar um correlato anatômico relacionado com isso.
+
+[07:38] Mas a gente vai conversar um pouquinho agora da psicologia cognitiva e qual que é a visão da consciência, que é um pouco diferente a visão da consciência que o Freud tem. É interessante que, segundo a nossa definição de consciência, a gente pode fazer experimentos diferentes para tratar de elucidar esses circuitos básicos que a gente estava conversando no começo, né?
+
+[08:03] Então, a psicologia cognitiva, ela não vai se centrar nos instintos. O que ela tem mais interesse é saber como os processos inconscientes, eles são realizados sem que a mente consciente consiga perceber que estão sendo realizados. Então, ela vai dividir a consciência em duas partes. Primeiro, o estado de agitação geral do cérebro, ou seja, se eu estou acordado ou dormido na vigília, no sono, que a gente conversou antes.
+
+[08:33] E a gente tem diferentes níveis de consciência, né? Eu vou ter um estado de alerta e excitação, um estado de alerta ou um estado de excitação, ou eu vou ter uma falta de consciência. Isso pode ser, por exemplo, o sono, mas também pode ser alguma patologia, como um coma, ou pode ser alguma droga, como a anestesia geral. ou seja, os sentidos, o que eu estou sentindo, as informações sensoriais que são ou não conscientes.
+
+[09:03] Mas é muito importante que essas duas perspectivas estão relacionadas, porque eu não posso processar o conteúdo das informações sensoriais se eu estou dormindo. Então, eu tenho que estar acordada para conseguir processar os estímulos sensoriais de maneira consciente ou inconsciente. Então, tem muita importância o estudo da vigília e do sono. E também tem uma base neurobiológica. Pouco tempo atrás, era considerado que o estado de vigília,
+
+[09:34] ou seja, de excitação, de vigilância, era o resultado da entrada de informação no córtex cerebral. Quando o aporte sensorial está inativado, a gente dorme. Porém, em 1918, um cientista chamado Konstantin von Economo, ele era um psiquiatra e neurólogo austríaco, ele investigava uma pandemia de gripe, que não sei se vocês lembram que teve lugar no começo do século XX.
+
+[10:02] E ele teve vários pacientes que entraram em coma antes de morrer. E ele analisou o cérebro deles e encontrou que tinha uma região do tronco encefálico que ela estava danificada. E ele chamou essa região do núcleo da vigília, porque ele achava que esses pacientes, por conta de terem esse dano nessa região, eles entravam em um estado de coma. Isso foi confirmado posteriormente, já que alguns cientistas, em particular Giuseppe Moruzzi e Horace Mago,
+
+[10:32] um em Itália e outro nos Estados Unidos, eles descobriram concomitantemente, trabalhando com animais, que se eles cortavam esses circuitos neuronais, provocavam uma lesão nessa região, os animais ficavam em um estado de coma. Então, a lesão nessa região, que hoje em dia a gente conhece como sistema reticular, que é essa região que está aqui, produzem o estado de coma, mas essa região não se ocupa do conteúdo consciente.
+
+[11:01] Então, qualquer estímulo nessa região não vai chegar a uma consciência, a chegar na consciência do animal, mas se vai acordar, se o animal está dormindo, vai produzir que esse animal acorde. Quem regula o conteúdo da consciência vai ser o córtex cerebral. Então, uma nova definição de consciência, que foi feita alguns anos atrás, é que a consciência, na verdade,
+
+[11:30] é um estado de percepção ou de sensibilidade. Ela começa de manhã, quando a gente acorda, e funciona durante o dia todo, até que a gente vai dormir e a gente fica inconsciente, a gente não fica com consciência do nosso entorno. Então, essa definição foi feita por um cientista chamado Sean Searle, um cientista contemporâneo da gente, e ele define que a percepção e a sensibilidade, elas têm algumas características.
+
+[12:00] Primeiro que a consciência, então, vai ser um sentimento qualitativo, quer dizer, não é a mesma coisa eu cheirar uma flor, como a gente vê na imagem, que é eu comer uma maçã. A sensação, a percepção que eu vou receber vão ser diferentes. Por outra parte, a subjetividade. Então, eu vou ter uma sensação, se eu como uma maçã, que vai ser diferente da sensação de outra pessoa. E, por outra parte, a unidade da consciência. Então, eu como uma maçã e eu estou tendo informações multissensoriais,
+
+[12:33] o gosto, o tato, a visão, mas eu consigo unificar tudo isso para entender que tudo isso está vindo da maçã que eu estou comendo. Eu não tenho percepções separadas e diferentes entre si, é tudo parte da mesma percepção. E Herman von Helmholtz, voltando um pouquinho a ele, ele foi um dos primeiros em pensar que o cérebro consegue, através dessas diferentes percepções, extrair conclusões.
+
+[13:05] Ele também percebeu que o processamento inconsciente da informação, ele é instintivo, mas também ele é adaptativo. Porque se eu não conseguisse processar inconscientemente essa informação, eu não conseguiria sobreviver no mundo. Então, eu consigo tirar conclusões complexas a partir de muito pouca informação, graças à integração de todas essas sensações, de todos esses estímulos.
+
+[13:31] Então, só para dar um exemplo, quando a gente vê a face de uma pessoa, a gente não vê dois olhos, um nariz, uma boca, a gente vê uma face, a gente integra todos esses conhecimentos e tira uma conclusão. A mesma coisa acontece aqui, por exemplo, nessa ilusão ótica, que é chamada de quadrado de caniza. Na verdade, se a gente olha para essa imagem, não tem nenhum quadrado. A gente tem algumas esferas que estão faltando um pedaço,
+
+[14:02] só que quando elas estão organizadas desse jeito, essa construção fica bem evidente no meio. Mas simplesmente um outro jeito do nosso cérebro tirar uma conclusão baseada em informação que não está aí. Hoje em dia, o que está sendo feito em relação ao estudo da consciência foi elaborada a teoria da área de trabalho global, o espaço de trabalho global. Essa teoria, elaborada por Bars,
+
+[14:31] em essa teoria, ele fala que a consciência vai ser a difusão da informação que antes era inconsciente, através da corteza cerebral. Então, eu vou primeiro receber uma informação inconsciente e essa informação vai ser feita consciente através da interação com a corteza, com o córtex cerebral. E é interessante, porque antigamente era difícil encontrar métodos para estudar a consciência. Mas a gente percebe que, graças, por exemplo,
+
+[15:02] à psicologia experimental, a gente tem muitas técnicas para examinar a consciência, os processos conscientes e os processos inconscientes. E isso foi o que Stanislas de Heine fez. Ele projetou numa tela os números 1, 2, 3 e 4, mas de um jeito tal que não sempre a pessoa que estava olhando conseguia fazer consciente essa informação. Porque às vezes a informação é projetada tão rápido
+
+[15:30] que o cérebro consegue enxergar, mas ele não consegue processar como informação consciente. Então, isso é chamado de imagens subliminais. Elas estão no limite da percepção. E o que observou Stanislas de Heine foi que o que percebemos como consciente é o resultado de um conjunto de circuitos neuronais diferente daquilo que percebemos como inconsciente. Então, se eu estou fazendo um estudo de imagem, enquanto eu mostro uma imagem subliminal,
+
+[16:02] o que vai ativar primeiro é o córtex visual. E você vai ativar muito, sim? Só que se a palavra que a gente viu foi muito rápida e ela foi vista de um jeito inconsciente, pouco tempo depois, alguns 200, 300 milissegundos depois, essa informação vai sumir, sem chegar ao córtex cerebral. Agora, a percepção consciente, quando eu vejo a palavra, também se inicia com signos de atividade na córtex visual.
+
+[16:32] Mas essa atividade, se ela é consciente, vai aumentar. E depois de uns 200, 300 milissegundos, ela vai ser muito intensa e vai ser enviada essa informação até o córtex pré-frontal, para fazer essa informação consciente. Então, isso foi o que Stanislas de Rennie observou com seus estudos de imagens subliminais. Então, basicamente, o que a gente consegue também falar,
+
+[17:03] então, os novos estudos feitos em 1989, por exemplo, usaram a rivalidade binopular. Isso quer dizer que meus olhos, os dois, eles veem imagens diferentes. Só que eles conseguem, depois, integrar isso numa imagem só. Nikos Logotetis, ele conseguiu fazer um trabalho no qual essas imagens, elas não conseguiam ser integradas.
+
+[17:31] Ele trabalhou com animais. Então, o que ele observou foi que alguns neurônios, eles vão responder à imagem física, mas outros neurônios, eles vão responder à percepção do animal, o que o animal pensa que está vendo. Isso que é um perceptos, que ele chamou. É uma representação mental de um objeto. Então, ele observou que esses animais, eles podem, alguns neurônios desses animais vão reagir às imagens, e outros neurônios vão reagir aos perceptos.
+
+[18:01] Essas representações mentais que eles estão fazendo, do que estão observando. Então, ele observou que os sistemas que criam os processos de consciência não estão relacionados só a portos sensoriais, mas também a sinais internos, que vão ser uma expectativa do que esse animal espera ver, baseado em experiências anteriores. Na próxima aula, a gente vai conversar um pouco do comportamento social. Primeiro, vamos estudar ali em animais,
+
+[18:30] e depois vamos ver como podemos fazer para levar esse conhecimento que a gente tem de animais para os seres humanos. Muito obrigada e até a próxima. Obrigada.

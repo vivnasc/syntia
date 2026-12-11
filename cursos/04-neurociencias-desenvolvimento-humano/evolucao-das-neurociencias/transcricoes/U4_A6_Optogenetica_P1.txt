@@ -1,0 +1,54 @@
+Optogenética
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 6 | Parte 1 | Duração: 11:55
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:01] Olá, nesse novo vídeo da nossa disciplina Evolução das Neurociências, vamos conversar sobre optogenética. Optogenética é uma técnica muito moderna, que está começando a ser desenvolvida atualmente, e é uma técnica que vai combinar não só a luz e a genética, como o nome indica, mas também a bioengenharia e muitas outras técnicas das neurociências. Então, a ideia dessa técnica é que ela permite o estudo de circuitos neuronais
+
+[00:30] e os comportamentos provavelmente associados a esses circuitos neuronais, já que consiga atuar em células muito específicas. Vamos falar um pouquinho sobre a optogenética, basicamente a ativação ou inativação de um gene através da luz, mas a gente precisa primeiro conversar um pouco sobre quais foram os descobrimentos que permitiram o desenvolvimento dessa técnica. E o primeiro descobrimento foi feito em 1962 por Oshimura, o pesquisador, e ele conseguiu a purificação de uma proteína chamada a equorina, a partir de uma medusa.
+
+[01:06] Essa proteína é muito interessante porque ela, quando se une a uma molécula, a um átomo de cálcio, por exemplo, ela começa a florescer em azul. Então, ela começou a ser utilizada para detectar quando tinha uma concentração de cálcio dentro das células, porque ela começava a florescer. Porém, a equorina teve dois problemas. O primeiro problema foi que ela precisava de uma coenzima para florescer.
+
+[01:33] E essa proteína, que atuava como coenzima, ela era consumida durante o processo de fluorescência. E o segundo problema é que no começo ela deveria ser injetada. Então, a gente precisava injetar duas proteínas, a equorina para florescer e a coenzima que permitia a fluorescência da proteína. Posteriormente, em 1985, a proteína equorina foi sequenciada e começou a poder ser inserida dentro do genoma dos animais.
+
+[02:03] Mas, pela razão de precisar dessa coenzima para florescer, então não foi tão utilizada quanto outras proteínas que foram descobertas mais para frente. No mesmo ano e pelo mesmo pesquisador, foi descoberta uma outra proteína chamada de proteína verde fluorescente, ou pelas siglas em inglês, é chamada de GFP, Green Fluorescent Protein. E essa proteína tem a vantagem de que não precisa de nenhuma coenzima para atuar.
+
+[02:30] Mas ela tem outras desvantagens. Por exemplo, quando essa proteína é estimulada, ela floresce, mas floresce em dois comprimentos de onda diferentes. Isso quer dizer que se eu utilizo essa fluorescência junto com outra fluorescência, posso ter sobreposição dos picos de fluorescência. E ela não tinha uma luminosidade muito grande. Posteriormente, essa proteína, em 1995, após ter sido sequenciada,
+
+[03:00] ela foi melhorada. Teve uma otimização que foi por uma mutação pontual da proteína e ela conseguiu, sim, aumentar a sua luminosidade, ter um pico só de fluorescência. Então, esses foram os primeiros processos em relação à elucidação das proteínas que tinham características fluorescentes. E o processo que levou à optogenética, pode-se pensar que foi sugerido inicialmente por Crick. A gente já falou muito de Francis Crick, ele teve muitas ideias,
+
+[03:31] inclusive foi um dos primeiros a falar da biologia da mente e da consciência. E ele sugeriu também a luz como uma ferramenta para manipular a atividade neuronal. Isso foi ser feito só muitos anos depois, por volta de 1999, que as proteínas foram muito melhoradas. Então, a GFP foi melhorada e depois foram acrescentados outros grupos fluorescentes.
+
+[04:05] Então, as proteínas, a gente já tinha proteínas que conseguiam florescer em verde, florescer em ciano, florescer em amarelo, diferentes tipos de fluorescência. Em 1990, também foi descoberta um tipo de microscopia através da luz, através dos fotões. Então, isso ajudou também com o desenvolvimento da técnica de optogenética. E, particularmente, em 2002, foi feita a primeira estimulação,
+
+[04:34] através da luz, de um circuito neuronal. O que o grupo de Missenbrock fez foi fotoestimular neurônios de mamíferos de forma seletiva, através de uma técnica que eles chamaram de CHARGE. Essa técnica se chama assim porque é um canal iônico que, quando ele é ativado, ele vai ativar uma outra proteína e vai gerar uma cascata de sinalização que finalmente vai produzir a despolarização do neurônio.
+
+[05:01] Então, eles conseguiram, através dessa técnica, em 2002, ativar com a luz um canal iônico que produziria a despolarização de um neurônio e a ativação de um potencial, a geração de um potencial elétrico. Em 2005, o mesmo time de pesquisadores conseguiu controlar também, de forma remota, o comportamento de uma mosca, já que eles estimularam alguns neurônios específicos e produziram uma atividade locomotora.
+
+[05:31] Eles fizeram isso desencadeando um potencial de ação através de um mecanismo fotoquímico também. Eles estimulavam um agonista através da luz. Lembrem que um agonista é uma molécula que tem uma ação de ativação frente a, por exemplo, uma enzima, nesse caso aqui um canal. Então, eles conseguiam abrir o canal através da ativação desse agonista. Porém, eles precisavam inserir o agonista dentro das moscas.
+
+[06:00] Então, foi uma maneira remota, através só da luz, eles conseguiram ativar esse agonista. Porém, era uma maneira que precisava da inserção do agonista, através de, por exemplo, uma injeção ou, de algum modo, inserir o agonista dentro do cérebro das abelhas, das moscas, desculpa. Então, a optogenética é uma teoria que, basicamente, está baseada na introdução de canais, por exemplo, como a gente vê aqui na imagem.
+
+[06:32] Pode ser uma bomba, ou seja, uma proteína que consegue extrair íons do meio interno e levar para o meio externo, ou moléculas, sim? Ou de enzimas que são ativadas pela luz e que vão permitir a manipulação precisa de eventos químicos e elétricos. E vão manter a resolução celular, porque eu consigo ativar uma única célula, por exemplo. Então, a gente consegue ver aqui um canal que, quando ele está inativado,
+
+[07:04] ele, quando a membrana está inativada, ele está no repouso, e quando eu fotoestimulo esse canal, ele pode, por exemplo, abrir. E o que vai gerar vai ser uma despolarização da membrana, então, a geração de um potencial de ação, ou uma hiperpolarização da membrana, então, a dificuldade da geração de um potencial de ação, só por dar alguns exemplos, sim? Pode ser um canal de soja, pode ser um canal de cálcio, de potássio, de cloreto,
+
+[07:33] ou pode ser uma bomba, uma enzima, como a gente já conversou anteriormente. Essa técnica, ela precisa uma modificação genética que permita levar essas estruturas que são sensíveis à luz a populações específicas de neurônios, sim? E vão utilizar sempre essas opcinas, que são essas moléculas que a gente conversou antes, que são sensíveis à luz. É muito interessante, porque houve muitos avanços significativos no desenvolvimento dessa técnica nos últimos anos,
+
+[08:02] já que começaram a ser desenvolvidos cada vez mais canais moleculares, sensíveis à luz, e que eles são sensíveis a diferentes comprimentos de onda, e que eles são restringidos a diferentes populações neuronais, por exemplo. E como eu consigo estimular só o neurônio, como a gente consegue ver aqui na imagem, eu consigo também criar um mapa do cérebro, como a estimulação desse neurônio pode gerar a estimulação de diferentes regiões no cérebro do animal, por exemplo.
+
+[08:33] E como eu falei antes, diferentes tipos de luz podem controlar diferentes tipos de populações neuronais. Como permite, então, a ativação de um neurônio só, através dessa técnica de optogenética, eu consigo separar a atividade de populações muito diferentes dentro do cérebro dos animais. E, como eu falei, posso ter diferentes tipos de resposta. Pode ter uma ativação neuronal, pode ter uma inibição neuronal,
+
+[09:03] pode ter uma resposta mediada por uma cascata de sinalização, como essa aqui, e eu vou ter que fazer a inserção do canal, que me interessa, utilizando provavelmente um vector viral, como a gente conversou no vídeo anterior. E, além disso, eu tenho que conseguir chegar com a ativação lumínica,
+
+[09:30] a ativação luminosa, na população que eu tenho interesse em ativar. Então, muitas vezes, tem que fazer uma cirurgia para inserir uma fibra óptica que permita estimular essa região específica do cérebro. Temos inúmeras aplicações para optogenética. Podemos identificar neurônios e redes neurais. Já tem alguns experimentos que foram feitos sobre o condicionamento de medo na amígdala. Então, expor o ratinho a um estímulo que não seria aversivo e estimular a aversão através da deativação de neurônios específicos na amígdala.
+
+[10:05] A temporalidade do processamento olfatório. Então, estudar quanto tempo que o processamento olfatório demora. Ou utilizar para estudar farmacoterapia para diferentes doenças ou para tratamento, como aqui fala, da dependência da cocaína, que é um exemplo só. Intervenções temporais precisas, porque a gente consegue ativar e desativar muito rapidamente. Uso como receptores artificiais para recuperar a visão.
+
+[10:30] Já foi feito isso, sim. Eles utilizam a optogenética para estimular os cones e os bastonetes para recuperar a visão. E entender as vias de finalização dentro da célula. Só dois exemplos muito rápidos que a gente tem aqui. Temos o primeiro ratinho que vai estar sendo estimulado, o que os pesquisadores acham que são os neurônios responsáveis pela compulsão por comida. Ele está agora aí, quando a luz ativa, esses neurônios estão sendo estimulados e ele começa a comer. Na hora que a luz desativa,
+
+[11:02] ele para de comer. Então, cada vez que a luz ativa, ele come. Cada vez que a luz desativa, ele para de comer. E aqui a gente tem a indução do comportamento predatório. Tem um animal que é exposto a um pedacinho de madeira. Se o laser não está ligado, o animal não tem nenhum interesse no pedacinho de madeira. Mas na hora que o laser ativa, ele vai ter um comportamento agressivo
+
+[11:30] com o pedacinho de madeira. Ele vai estar... Vocês podem ver que o laser está sendo ativado e desativado. Então, quando ele ativa, ele tem um comportamento agressivo. E quando desativa, ele volta para o comportamento normal. Muito bem, isso foi tudo pela aula de hoje. Eu espero que vocês tenham gostado. E a gente se encontra no próximo vídeo. Até mais.

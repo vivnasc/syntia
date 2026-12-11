@@ -1,0 +1,56 @@
+Teoria Química da Transmissão Sináptica
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 2: Desenvolvimento do Conhecimento Científico
+Aula 5 | Parte 1 | Duração: 12:27
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:02] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências. E nesse novo vídeo, vamos conversar sobre a teoria química da transmissão sináptica. A primeira parte do descobrimento foi feita por Sir Henry Daly e por Otto Lewy. Eles foram os primeiros que descobriram que quando o potencial de ação de um neurônio do sistema nervoso autonômico, eles estudaram o sistema nervoso autonômico, a gente vai conversar um pouquinho sobre o experimento do Otto Lewy em particular. O potencial de ação, então, chega na terminal do axônio, ele vai liberar uma substância química.
+
+[00:36] Eles chamaram de neurotransmissor. Essa substância vai ser liberada dentro da sinapse, já existia a palavra sinapse nessa época, e vai ser capturada por moléculas especializadas na superfície externa da membrana celular, da célula seguinte. O experimento que o Otto Lewy fez foi muito interessante. Ele fez o seguinte, ele sabia que se ele estimulava o nervo vago,
+
+[01:02] o coração, ele trabalhou com rãs também, o coração da rã, ele ia diminuir as pulsações, os batimentos. Então, e a história conta o seguinte, que Otto Lewy estava dormindo um dia, e ele acordou no meio da noite com um sonho que ele sabia que ia ser muito importante na sua pesquisa. Então, ele acordou e rapidamente conseguiu escrever, rabiscar num caderninho que ele tinha do lado da cama,
+
+[01:32] o que era que ele tinha sonhado. Só que no dia seguinte, quando ele acordou, ele olhou aquele caderninho e não dava para entender nada que ele tinha escrito. Então, ele ficou muito triste, ficou o dia todo tentando lembrar, só que não conseguiu lembrar de jeito nenhum. E quando foi dormir, na noite seguinte, ele teve o mesmo sonho, mas dessa vez ele acordou e saiu correndo para o laboratório dele e ele fez o experimento. E o experimento é o seguinte, ele pegou o coração de uma rã e ele estimulou o nervo vago,
+
+[02:03] e ele viu como as pulsações, os batimentos diminuíam de velocidade, e ele pegou um pouquinho de líquido do meio em que o coração estava submerso, e tirou um pouquinho desse líquido e colocou em outro coração de rã, que ele não tinha estimulado o nervo vago. E ele viu que também diminuía os batimentos daquele segundo coração. Então, ele pensou que provavelmente tinha alguma substância química
+
+[02:34] que estava sendo a mediadora dessa diminuição do batimento. No caso, a gente sabe hoje que esse neurotransmissor é acetilcolina, e a gente vai conversar um pouquinho dele mais para frente. Mas, nessa época, ele só sabia que tinha alguma substância química, provavelmente nesse meio, que fazia que o nervo vago fosse... Desculpa, não fazia que o nervo vago fosse ativado, mas que fazia que os batimentos do coração diminuíssem,
+
+[03:02] mesmo assim, embora o nervo vago não tivesse sido ativado. Então, aí começou uma certa discussão se a transmissão entre os neurônios era de natureza elétrica ou de natureza química. E depois a gente vai ver que tem os dois tipos, tem tanto de natureza elétrica como de natureza química, mas na época pensava-se que poderia ser só um dos dois. Aí, como o Otto Lui, ele estudou o sistema nervoso autônomo, e estudou, em particular, o coração,
+
+[03:32] as pessoas começaram a se perguntar, mas será que a transmissão química é no sistema nervoso periférico e não no sistema nervoso central? No sistema nervoso central, a transmissão é elétrica? Porque, até esse momento, o que as pessoas conheciam era que, com um potencial de ação, poderia ser transmitido para o neurônio seguinte. Então, a teoria mais popular era que a transmissão era elétrica dentro do sistema nervoso central, né?
+
+[04:01] Mas aí a pergunta subsistia, porque se a transmissão fosse elétrica, então por que tinha uma demora na transmissão do impulso elétrico? Por que não era automático, né? O impulso elétrico se transmite à velocidade da luz. Então, por que existiu uma demora de 0.2, 0.4 milissegundos? Se a transmissão fosse elétrica, essa demora não deveria acontecer. Alguns anos depois, o microscópio eletrônico também ajudou a dirimir essa questão porque eles conseguiram observar o espaço sináptico.
+
+[04:32] E uma das pessoas que observou a presença de neurotransmissores na medula espinhal foi o Sir John Eccles, que a gente já conversou dele anteriormente. A gente foi um dos que pensaram na existência de canais iônicos ativados por voltagem. E ele observou a existência de dois tipos de transmissões sinápticas. E ele realmente observou que existia uma transmissão elétrica. Então, nessa transmissão elétrica, o que acontece é que as membranas das duas células
+
+[05:03] encontram-se muito perto uma da outra e tem um sistema de conexão entre as duas membranas. E esse sistema de conexão é feito a partir de umas proteínas que se chamam conexinas e elas formam como se fosse um canal também. Só que esse canal pode estar no modo fechado ou no modo aberto. Quando o canal está no modo aberto, a condução elétrica é instantânea. O sinal elétrico passa de uma célula para outra instantaneamente.
+
+[05:34] Mas ele também observou a presença de uma transmissão química. Então, ele observou que aqui a gente tem um neurônio pré-sináptico, né? Antes da sinapse. E aqui a gente tem um neurônio pós-sináptico, depois da sinapse. E ele observou que o neurônio pré-sináptico, ele liberava algumas substâncias. E essas substâncias interagiam com receptores na membrana do neurônio pós-sináptico.
+
+[06:03] E essa interação gerava uma resposta. Poderia ser, como a gente já conversou antes, um potencial de ação, a inibição do potencial ou alguma outra interação, outra possível resposta a essa interação. Após esses descobrimentos, vieram uma outra série de descobrimentos, sim? Porque o neurotransmissor que se conhecia até o momento era a cetilcolina, que tinha sido mais estudado. Mas eles descobriram, por exemplo, a presença de GABA.
+
+[06:33] GABA é o principal neurotransmissor inibitório. Não sei se vocês lembram quando a gente falou do Sherrington um par de videoaulas atrás. Ele foi o primeiro em propor que a inibição era mediada também por algum tipo de processo. E é exatamente isso que acontece, como a gente também viu nos conceitos gerais. O GABA é um neurotransmissor inibitório. Ele vai inibir a propagação desse sinal elétrico.
+
+[07:01] O Bernard Katz também foi muito importante porque ele observou que a liberação de cetilcolina, por exemplo, que era o neurotransmissor mais estudado na época, ela era produzida em quantos? Quantos é tipo uma quantidade determinada. Ela não é uma liberação ininterrumpida, né? Ela é uma liberação que é em determinadas quantidades. E então ele conseguiu propor que a liberação da cetilcolina é feita através de vesículas.
+
+[07:34] E é o que a gente conhece hoje, né? A gente tem os neurotransmissores dentro de uma vesícula no axônio pré-sináptico. E quando esse axônio pré-sináptico é excitado, ele despolariza, ele gera um potencial de ação. Quando esse potencial de ação chega na membrana do terminal axônico, libera esse conteúdo das vesículas que vão para o dendrito do neurônio pós-sináptico.
+
+[08:02] Isso foi o que Bernard Katz propôs. E um outro descobrimento muito importante foi a recaptação de neurotransmissores, que foi proposta por Julius Axelrod. A recaptação tem a seguinte função.
+
+[08:36] Eles são recebidos pelos receptores e eles vão ter uma função, eles vão gerar uma ação no neurônio pós-sináptico. Porém, se esses neurotransmissores, eles ficam o tempo todo na fenda sináptica, eles vão ficar o tempo todo ativando, inativando, né? Gerando a resposta que esse neurotransmissor produza, vão ficar o tempo todo gerando a resposta no neurônio pós-sináptico. Então, após o potencial de ação,
+
+[09:02] esses neurotransmissores devem ser ou recaptados ou degradados. Os dois processos acontecem na fenda sináptica. Para alguns neurotransmissores é um tipo, para outros é outro, para alguns é os dois. E Julius Axelrod foi o primeiro em propor que esses neurotransmissores eram recaptados e voltavam para o neurônio pós-sináptico. Finalmente, nos anos 70, houve uma grande descoberta
+
+[09:31] que foi a observação de que os receptores que poderiam ser encontrados no neurônio pós-sináptico, eles tinham dois tipos de receptores diferentes. Os receptores que se chamam ionotrópicos e os receptores que se chamam metabotrópicos. Os receptores do tipo ionotrópico são um canal e esse canal é ativado pelo neurotransmissor e o canal abre. Na hora que ele é ativado, esse canal abre. Se o receptor, por exemplo, é ionotrópico excitatório,
+
+[10:03] pode ser um canal de sódio, por exemplo, ele vai abrir e vai deixar passar íon sódio e aí vai acontecer a despolarização do neurônio seguinte, a geração de um potencial de ação e a continuidade do impulso elétrico. Pode ser também um canal iônico inibitório. Nesse caso, pode ser um neurotransmissor, um nesse receptor. Todos os receptores são específicos para esses neurotransmissores. Cada neurotransmissor pode ter mais de um tipo de receptor,
+
+[10:31] mas o neurotransmissor não pode ativar receptores de outros neurotransmissores, né? Então, esse neurotransmissor, por exemplo, se for inibitório, pode ativar um canal e o canal vai deixar passar os íons cloreto e desse jeito vai gerar uma carga ainda mais negativa na membrana interna, o que vai dificultar mais a geração da despolarização e, por conseguinte, a geração do potencial de ação. E os receptores do tipo metabotrópicos,
+
+[11:01] que eles não são canais, eles são proteínas que vão agir através de, muitas vezes, através de segundos mensageiros. Então, o que vai acontecer vai ser que o receptor se vai ligar, o neurotransmissor se vai ligar no receptor, esse receptor vai ser ativado e ele vai ativar uma cascata de sinalização. Vai ativar uma proteína e essa proteína vai ativar a outra e vai ativar outra proteína e o objetivo pode ser, por exemplo,
+
+[11:31] abrir um canal, uma série de reações químicas que vão terminar com a apertura de um canal iônico, por exemplo, ou pode ser a produção de segundos mensageiros. Esses segundos mensageiros têm múltiplas funções. Eles podem produzir outros tipos de moléculas, podem ativar enzimas que vão abrir outros canais, podem fazer modificações dentro da expressão das proteínas ou da produção de proteínas e a transcrição gênica.
+
+[12:01] Então, eles têm muitas funções diferentes. E esse foi um grande avanço, encontrar que existiam esses dois tipos de receptores dentro da membrana pós-sináptica. Vejo vocês, então, na próxima aula para a gente continuar discutindo como foram os avanços na elucidação da fito-arquitetura do cérebro. Vejo vocês na próxima. Até mais!

@@ -1,0 +1,54 @@
+Modelos Animais de Aprendizado e Memória
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 2 | Parte 1 | Duração: 11:51
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:01] Olá, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências. E, em particular, em esse vídeo vamos conversar sobre os modelos animais de aprendizado e memória. Esse vídeo vai ter uma continuação que vai ser o próximo vídeo. Antes de começar, a gente vai conversar um pouquinho, fazer um pequeno repasso de alguns conceitos que a gente já viu historicamente e de conceitos que vamos precisar para entender os experimentos. Primeiro, lembrem que o Carl Lashley foi o primeiro em falar de engramas.
+
+[00:33] Não foi o primeiro, mas ele tentou encontrar a localização dos engramas. Ele não conseguiu, ele achava que os engramas estavam distribuídos pelo cérebro todo. Posteriormente, Donald Hebb, ele também falou isso, que a memória é uma propriedade que está distribuída, que é inerente a todos os circuitos neurais. E, finalmente, em 1996, Squire e Sola foram os que começaram a falar um pouquinho
+
+[01:00] a partir dos experimentos feitos com o HM, aquele paciente que tinha tido a retirada dos lobos temporais bilaterais, sobre os tipos de memória. Eles falaram da memória de longo prazo, como sendo memória explícita, que é a memória que a gente consegue falar, e memória implícita. Nesse primeiro vídeo, a gente vai conversar um pouquinho das memórias implícitas, em particular, do condicionamento clássico, das habilidades associativas,
+
+[01:30] e da habituação e da sensibilização. Então, vamos conversar sobre, principalmente, esses tipos de aprendizagem aqui. Vamos conversar sobre a aprendizagem não associativa, que são a habituação e a sensibilização, e a aprendizagem associativa, que são o condicionamento clássico e o condicionamento operante, e as diferentes formas de condicionamento operante que podemos encontrar. Primeiro, vamos começar um pouquinho com a habituação. Lembrem que a habituação é o processo pelo qual um estímulo é apresentado, repetido às vezes,
+
+[02:05] e o organismo vai se acostumando a esse estímulo e não gera uma resposta. Então, a gente tem a via aqui, em particular, a gente tem a via da sensibilização, mas no começo, vamos só olhar essa via que está aqui, que é a via da habituação. Então, o que a gente vai ter vai ser um ratinho, vamos escutar um barulho, e esse ratinho vai ter um comportamento de freezing, de medo, na hora que ele escuta o barulho.
+
+[02:34] Mas depois de muito tempo, ele escuta o barulho, e ele vê que esse barulho não vai produzir nenhum problema, e ele começa a ter um comportamento mais tranquilo, até que finalmente esquece do barulho. Esse aqui é o barulho, e o ratinho, às vezes, ele assusta, ele pula um pouquinho, e depois de algum tempo, escutando o barulho, simplesmente para de prestar atenção. Aí ele já está prestando cada vez menos atenção no barulho, e finalmente ele continua com o seu comportamento normal,
+
+[03:09] porque percebe que esse barulho não vai produzir nenhuma ameaça para a sua vida. Se aqui tivesse um outro estímulo, por exemplo, aqui tem uma corrente de ar forte, ou se fosse um outro barulho diferente, nesse caso, o ratinho entraria num estado de sensibilização, e ele voltaria a ter medo, tanto do barulho original, ou do golpe de ar,
+
+[03:33] quanto do barulho anterior, até ele se habituar mais uma vez. Aqui temos um exemplo de condicionamento clássico em humanos, tá? Esse aqui é um vídeo um pouco engraçadinho. O menino esse, esse aqui é o estímulo incondicionado, e a resposta incondicionada. Então, cada vez que o telefone faz um barulhinho, o menino chega uma bolinha de papel para o amiguinho. Aí ele vai fazer isso, repetir isso várias vezes,
+
+[04:02] até que finalmente, só com o barulho, o amigo vai esperar a bola, a bola de papel. Aí ele pergunta, você quer atenção? O que você quer? E o outro não responde, né? Então, vai continuar várias vezes, né? O barulhinho do celular, a bola, o amigo vai ficando cada vez mais irritado. Até que finalmente, o estímulo incondicionado.
+
+[04:42] Aí, o amigo não fez nada, não jogou a bola, mas só com escutar o barulho do celular, ele achou que ia ter uma bola vindo para a cabeça dele. Esse aqui é um experimento de condicionamento operante. Lembrem que a gente conversou na aula passada, condicionamento operante, o condicionamento, o comportamento que o animal tem,
+
+[05:02] para receber um estímulo. Esse vídeo aqui, um vídeo feito durante meu mestrado, eu trabalhei com o macaco prego, e eles tinham uma tela, touch, touch screen, e eles tinham que escolher entre duas linhas, a linha de maior tamanho. Se eles escolhessem a linha de maior tamanho, uma uva passa, que é quase que chocolate para os macacos, ia cair por aqui, e eles iam receber o reforço positivo. Então, ela escolhe certo, e cada vez que ela escolhe certo, ela recebe uma uva passa.
+
+[05:32] A gente tem um outro exemplo aqui, que com o ratinho, é a mesma ideia, na hora que essa luz liga, ele pode puxar a alavanca, e ele vai receber um reforço positivo aqui. Então, mas tem que esperar até a luz ligar. Quando a luz liga, ele puxa a alavanca, essa luz liga aqui, quer dizer que tem um reforço, né? Então, tem que esperar, liga a luz, puxa a alavanca, recebe o reforço. Muito bem.
+
+[06:06] Então, vamos conversar agora de outro tipo de aprendizagem associativa, que é chamado de preferência acondicionada de lugar. O que vai acontecer, vai ser, por exemplo, a gente vai ter duas câmaras diferentes, né? Que vai ter alguma demarcação diferente, por exemplo, aqui a gente vai ver um experimento com zebrafish, que vai ter bolinha em uma das câmaras e listras do outro lado. E é muito interessante, porque, como eu falei antes,
+
+[06:32] quando o processo é muito comum para todas as espécies, a gente pode trabalhar com animais muito simples, porque as bases neurais subjacentes são as mesmas. Então, o que vai acontecer vai ser que o animal vai receber um reforço numa das duas, especificamente. Por exemplo, nesse caso, vai ser na listrada. Pode ser comida, pode ser cocaína, pode ser qualquer tipo de reforço positivo. E o animal, então, vai passar mais tempo no lugar onde ele está acostumado
+
+[07:02] a receber esse reforço positivo que em qualquer outro lugar. Aqui temos o animal sem ainda ter recebido nenhum reforço positivo, né? E ele vai passear pelo espaço todo sem fazer nenhuma diferença de lugar, sem preferência, né? Quando a gente vê esse aqui, foi depois do condicionamento, o animal vai ter a tendência, aqui a gente consegue ver o percurso feito pelo zebrafish, vai ver a tendência a ficar principalmente no lado da chaula, ou nesse caso, da piscininha, né?
+
+[07:35] Que ele recebeu o reforço positivo. Agora a gente vai falar um pouquinho sobre esquiva passiva ou inibitória. E nesse caso, o que a gente vai fazer é suprimir a resposta do animal. Então, por exemplo, aqui a gente tem um exemplo com um ratinho numa câmara que ela tem muita luz e uma câmara que é muito escura. Os ratinhos, eles têm tendência a ir a lugares escuros, então ele não gosta muito de ficar na luz.
+
+[08:02] Porém, o lugar escuro tem um choque elétrico. Então, na hora que o ratinho entrar na câmara escura, ele vai receber um choque nas patinhas. Então, ele vai ter a preferência de se manter no lugar que ele não gosta tanto para não receber o choque. Aqui a gente vê um experimento feito com um polvo e eles também fizeram esse tipo de aprendizagem. A bola branca está associada com comida. Então, se ele pega na bola branca, porque ele vai receber comida.
+
+[08:32] Mas se ele pega na bola vermelha, ele vai receber um choque. Então, eles começaram a treinar o polvo para que ele não pegasse na bola vermelha. Eles treinaram ele, foram vários trials, várias tentativas, até que finalmente ele aprendeu que não pode pegar na bola vermelha. A branca pode, mas a vermelha não. E isso aqui vai permitir depois examinar a memória a longo prazo, porque eles vão testar isso, depois de que ele aprendeu,
+
+[09:02] no dia seguinte e ver se ele lembra. Então, aqui ainda está no processo de treinamento, mas depois, no dia seguinte, eles vão voltar com a bola vermelha e com a bola branca e eles vão ver se o polvo ainda lembra. Então, aí eles estão testando, colocando a bola vermelha para ver se o polvo decide pegar nela. Vocês estão vendo que ele já aprendeu que não pode. Então, isso aqui foi no dia seguinte. Eles colocaram a bola vermelha e o polvo não encostou nela.
+
+[09:36] Aí eles vão testar agora com a bola branca. Lembrem que a bola branca ele pode, né? Porque significa comida, né? Aí ele vai lá e pega a bola branca. Então, esses experimentos servem para testar, por exemplo, memórias a longo prazo. Um outro experimento, que é esquiva ativa, é um experimento onde o animal recebe uma dica
+
+[10:01] de que vai levar, por exemplo, um choque. Então, a gente tem aqui primeiro também um vídeo do Zebrafish. Ele não sabe, ele tem duas câmaras também, essa câmera aqui e essa câmera aqui. Ele não sabe que quando a luz liga, pouco tempo depois, ele leva um choque. Sim? Então, ele vai ficar aqui, tranquilo, passeando, mas depois agora vai aparecer aqui, chocando. E vai levar um choque. E depois de muito treinamento,
+
+[10:32] agora ele já sabe, então, depois de cinco dias, eles vão ver a resposta de escape. Ele vai esquivar, ele vai sair dessa região. Quando a luz liga, ele vai para o outro ambiente. E outro tipo de condicionamento operante é a esquiva de duas vias. Isso quer dizer que o animal vai receber uma dica luminosa, que quer dizer que vai receber um choque. E se ele recebe uma dica luminosa do outro lado,
+
+[11:01] quer dizer que o choque vai ser do outro lado. Então, ele vê a luz e passa para a outra câmera. A luz depois vai ligar aqui, ele vai passar para a outra câmera. Enquanto não tiver luz ligada, pode ficar nos dois ambientes sem nenhum problema. Aí ele está quietinho, mas agora vai ligar a luz. E ele vai passar para o outro ambiente. Liga a luz e ele passa para o ambiente seguinte.
+
+[11:31] Esses aqui também são diferentes jeitos de estudar, por exemplo, aprendizagem e memória. sobre outros tipos de memória e aprendizagem, em particular, de tipo declarativo. Eu vejo vocês na próxima aula. Até mais!

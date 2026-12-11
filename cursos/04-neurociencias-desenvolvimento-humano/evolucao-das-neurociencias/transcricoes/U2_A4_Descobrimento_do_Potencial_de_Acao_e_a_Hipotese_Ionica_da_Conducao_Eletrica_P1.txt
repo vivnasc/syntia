@@ -1,0 +1,56 @@
+Descobrimento do Potencial de Ação e a Hipótese Iônica da Condução Elétrica
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 2: Desenvolvimento do Conhecimento Científico
+Aula 4 | Parte 1 | Duração: 12:20
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. A legenda apresenta possíveis trocas de termos, incluindo correntes de sódio e potássio. Usar em conjunto com os slides.
+
+[00:00] Oi, bem-vindos a um novo vídeo da nossa disciplina Evolução das Neurociências. Em particular, nesse vídeo, vamos começar conversando um pouquinho sobre o descobrimento do potencial de ação e a hipótese iônica da condução elétrica. A primeira pessoa importante que vamos conversar vai ser o Edgar Adrian. Ele foi o primeiro em pensar nessa lei do tudo ou nada. Isso o que quer dizer? Quer dizer que se eu estimulo um neurônio, ele vai ser estimulado o suficiente
+
+[00:34] como para gerar um potencial elétrico ou não vai ser estimulado o suficiente para gerar um potencial elétrico. Mas eu nunca vou ter um pedacinho de potencial elétrico, meio potencial elétrico. Ou o potencial elétrico acontece e sempre com a mesma intensidade ou não acontece. Então, ele observou que tantos neurônios sensitivos como os neurônios motores, eles enviam sinais do mesmo modo. E ele pensou que poderia ser a formação do potencial de ação.
+
+[01:02] Então, ele usou duas observações. Uma observação que já tinha sido feita por outra pessoa antes dele foi que os músculos, quando eles se contraem totalmente, eles vão contrair todas as fibras. Mas quando eles não se contraem totalmente, o que acontece é que algumas fibras se contraem e outras fibras não se contraem. Mas não acontece que uma fibra se contraem só um pouquinho. Então, isso já começou para ele dar uma ideia de que o potencial de ação é tudo ou nada.
+
+[01:34] Ou eu contraio o músculo ou eu não contraio o músculo. Mas não contraio só um pouquinho o músculo. Outro experimento com o Edgar Adrian Pett foi colocar um nervo de rã submetido a vapores de álcool. Esses vapores de álcool, eles narcotizavam esse nervo de rã. E o que ele pensava era o seguinte. Ele tinha duas partes do nervo expostas ao ar normal e uma parte do nervo exposta a esses vapores de álcool.
+
+[02:03] E o potencial de ação gerado no começo, e essa região narcotizada, o potencial de ação diminuía a sua frequência, se o potencial de ação é tudo ou nada, quando chega do outro lado do nervo de rã, tem que chegar com a mesma força que aquele pedacinho que não está narcotizado. Porque a narcotização, ele está permitindo ainda a passagem do impulso. Então, ele é tudo ou nada.
+
+[02:30] E ele observou exatamente isso, que quando o nervo estava narcotizado, a condução do impulso era mais fraca, mas quando ele voltava para as partes não narcotizadas, a condução do impulso voltava com a força de antes de ser narcotizado. Então, ele observou essas duas coisas. Ele observou que o impulso nervoso é tudo ou nada. A gente tem uma pequena analogia aqui com umas fichas de dominó, que é exatamente assim que funciona o impulso nervoso.
+
+[03:00] Se eu tenho todas as fichas de dominó, uma do ladinho da outra, e eu bato numa delas, todas as fichas vão cair. E é isso mesmo que acontece com o impulso nervoso. Ele também observou que o impulso nervoso tinha uma direção única, que já tinha sido proposto por Ramon e Cajal, só que não tinha sido confirmado ainda. Então, ele observou que a condução do impulso se produz sempre em uma direção. Outra coisa importante também foi que ele viu que o potencial de ação vai ter sempre o mesmo potencial,
+
+[03:36] a mesma voltagem, vai ser sempre igual. Mas a intensidade está dada pela frequência. Então, quanto mais frequente seja o potencial de ação, maior a intensidade do estímulo que ele está codificando. E, finalmente, ele observou que quando um neurônio é estimulado repetidamente, ele para de reagir. Então, ele observou que a taxa de disparo desse neurônio vai ser reduzida.
+
+[04:04] Isso quer dizer que os neurônios vão reagir frente às mudanças. A gente vai conversar um pouquinho mais sobre isso, quando a gente veja a habituação, por exemplo. Mas é importante os neurônios sensitivos, a principal propriedade dos neurônios sensitivos, por exemplo, do tato. Mas essa é uma das propriedades que o Edgar Adrian conseguiu perceber. Após o descobrimento do Edgar Adrian,
+
+[04:30] vieram o descobrimento de Kenneth Cole e Howard Curtis. E eles observaram que, ao gerar um potencial de ação, a membrana do axônio muda a sua conductância iônica. Isso quer dizer que muda a quantidade de íons que tem de um lado e do outro. A gente já conversou disso quando vimos, no começo da disciplina, as bases conceituais que a gente precisava para entender essa disciplina. Mas o que eles descobriram foi realmente isso.
+
+[05:00] Que eles observaram que, quando a membrana está em repouso, vai ter cargas positivas do lado externo da membrana e cargas negativas do lado interno da membrana, que quando começa um processo de despolarização, vai começar a ingressar. Eles não sabiam na época que eram íons sódio, mas hoje a gente sabe que são os íons sódio que entram dentro da membrana, e vai gerar uma carga positiva na membrana interna e uma carga negativa na membrana externa. E no processo de repolarização ou hiperpolarização,
+
+[05:34] o que vai acontecer vai voltar para o estado anterior, para o estado de repouso. Então os íons sódio vão sair e os íons potássio vão entrar. Quem finalmente conseguiu determinar a presença de duas correntes, uma corrente de íons sódio e uma corrente de íons potássio, foram estes pesquisadores aqui, Alan Hodgkin, Andrew Hexley e Sir John Eckler.
+
+[06:01] Eles também propusiram a presença de canais de potássio e de sódio que eram dependentes de voltagem. Então isso foi descoberto só 10 anos depois, mas eles já propusiram nessa época que isso deveria existir. E eles observaram que quando a membrana está em repouso, provavelmente eles tinham canais que são insensíveis à voltagem que permitem a saída do potássio da célula.
+
+[06:31] Que é isso que a gente conversou nas bases gerais. Que a gente tem canais que permitem a saída do sódio da célula sem necessidade de ter uma voltagem. Agora, quando um potencial de ação se gera, o que acontece vai ser a abertura primeiro de canais sensíveis à voltagem de potássio, desculpa, de sódio. Então o sódio vai entrar dentro da célula e após algum tempo, após o aumento da voltagem, vão ser ativados canais sensíveis à voltagem
+
+[07:04] que permitem a entrada de sódio dentro da célula. Então desse jeito começa a repolarização da membrana. Eles usaram uma técnica que é chamada de voltage clamp, que eu vou explicar um pouquinho agora. E a técnica que permitiu o descobrimento dos canais sensíveis à voltagem é uma técnica chamada de patch clamp. Vamos falar um pouquinho das duas técnicas.
+
+[07:30] Basicamente, o que os pesquisadores fizeram para descobrir essas duas correntes de potássio e de sódio foi usar o voltage clamp, que é a imagem da esquerda. Eles usaram um axônio de lula, que é grande, tem um tamanho grande. E eles usaram um sistema que permitia manter a voltagem constante. Agora no patch clamp, a técnica é muito mais precisa. Ele consegue pegar um pedacinho só da membrana
+
+[08:01] e vai ter várias aplicações diferentes que a gente vai conversar agora. Mas o procedimento é o mesmo. Ele deixa a voltagem constante e ele permite observar as mudanças na corrente. Então, só para ter uma ideia, essa é a técnica de voltage clamp. Aqui a gente tem uma representação do experimento que fizeram os pesquisadores para determinar as correntes de potássio e de sódio. Eles colocaram um axônio de lula dentro de uma solução salina que a gente tem aqui.
+
+[08:37] E eles colocaram um eletrodo que vai servir para medir a corrente própria do axônio. Que é esse eletrodo aqui em verde, que ele está só medindo a corrente. Não sei se eu falo corrente, mas é o potencial. O potencial do axônio. E eles colocaram um outro eletrodo que vai ser inserido aqui. Que vai ser o eletrodo que vai gerar a diferença de potencial.
+
+[09:02] O eletrodo que vai dar o potencial fixo que eu vou querer estudar. E ele vai conseguir, então, fazer a medição das correntes. Que é isso que a gente está vendo aqui. Esse aqui é o outro eletrodo. Eu posso fixar o potencial desse eletrodo no valor que eu quiser. E estudar como que a corrente muda. Muda os valores. Na técnica de PET-CRAMP, a gente tem quatro técnicas que vamos ver.
+
+[09:31] Que é muito similar, só que é muito mais preciso. Ele usa uma pipeta, como essa pipeta que está aqui. Que é muito, muito pequena. E ela consegue só estudar, por exemplo, um canal iônico. Só um canal iônico. Então, esse é um tipo de técnica que se chama Cell Attacher Recording Method. E o que ela faz é se grudar muito perto da membrana. Do jeito que nada consegue passar por aqui. Nada consegue passar por aqui.
+
+[10:02] Então, ele consegue estudar o ambiente. Quase que o ambiente desse canal específico. Outra técnica que a gente pode ver aqui. É a técnica de Whole Cell Recording. O que vai acontecer, vai ser que vai retirar um pedaço da membrana. E o citoplasma vai sair e vai ficar aqui dentro da pipeta. E a gente consegue ver como é a corrente elétrica dentro da célula como um tudo.
+
+[10:30] A outra técnica se chama Inside Out Patch Recording. O que vai acontecer, vai ser que vou também colocar a pipeta. Como a gente estava vendo, vou fazer um pouco de sucção e vou retirar essa porção da membrana. E aí eu consigo, então, estudar o que acontece com esse canal iônico dentro do... Exposto ao ar. Então, eu consigo ver, basicamente, o acesso citoplasmático do canal iônico.
+
+[11:03] Esse método se chama Inside Out e o outro método se chama Outside Out. A teoria é a mesma. Eu vou colocar a pipeta. Eu vou fazer uma pequena sucção. Espera aí que o vídeo já está indo. Aí, vou colocar a pipeta. Vou fazer uma pequena sucção. E eu vou fazer o contrário. No lugar de ter o canal iônico exposto ao meio, vou ter o canal iônico exposto ao ambiente da pipeta.
+
+[11:32] Então, eu consigo estudar o domínio extracelular do canal. Esses são os quatro métodos que a gente pode utilizar para o patch clamp. Como vocês podem ver, o método de patch clamp é muito mais versátil que o método de voltage clamp. Mas os dois foram muito úteis no descobrimento da condução elétrica e da teoria iônica da condução elétrica. Então, na próxima aula, a gente vai ver como que a informação se transmite através de mensageiros químicos.
+
+[12:06] Vamos ver as diferenças entre uma sinapse elétrica e uma sinapse química. E, finalmente, vamos falar um pouquinho sobre receptores ionotrópicos e receptores metabotrópicos. Vejo vocês, então, na próxima aula. Até mais! Tchau!

@@ -1,0 +1,52 @@
+Modelos Animais de Doenças Psiquiátricas
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 4: Novos Avanços nas Neurociências
+Aula 3 | Parte 1 | Duração: 11:13
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio. As afirmações clínicas são da videoaula e não foram verificadas para uso diagnóstico.
+
+[00:00] Olá! Nesse novo vídeo da nossa disciplina Evolução das Neurociências, a gente vai conversar sobre diferentes tipos de modelos animais de doenças psiquiátricas. Em primeiro lugar, é importante falar que as doenças psiquiátricas, elas são doenças que têm uma alta prevalência, ou seja, afetam muita quantidade de pessoas. Elas começam cedo na vida do indivíduo e elas têm efeitos muito negativos também na vida, tanto do indivíduo quanto dos familiares, e elas contribuem para o ônus público
+
+[00:32] ao longo do mundo, ou seja, elas gastam muito dinheiro. É muito difícil criar animais dessas doenças por múltiplas razões. Primeiro porque muitas doenças têm múltiplos sintomas. Depois porque não sempre a gente consegue um biomarcador específico, então falar essa doença é por conta dessa proteína. E também muitas vezes não tem testes diagnósticos. Por exemplo, a doença de Alzheimer, ela só é diagnosticada através de uma autópsia, né?
+
+[01:02] Se bem a doença de Alzheimer não é uma doença neuropsiquiátrica, não é uma doença neurodegenerativa, mas só para ilustrar essa dificuldade de diagnóstico muitas vezes desse tipo de doenças multifatoriais. Tem muitas pesquisas que estão sendo realizadas em relação a essas doenças, mas estão todas elas em estado inicial, tanto as bioquímicas quanto as genéticas. E também as drogas não são efetivas 100%. Tem depressão que é refratária a antidepressivos, por exemplo.
+
+[01:32] Um exemplo de como que é difícil gerar esse tipo de animais, de modelos animais para estudar a doença, são, por exemplo, os critérios que a gente tem em relação à depressão. A depressão tem que ter pelo menos cinco de nove critérios diferentes. E que esses sintomas têm que permanecer por mais de duas semanas para que haja um quadro depressivo maior. Então, tem sintomas tão diferentes como perda ou ganho de peso,
+
+[02:01] insônia ou hiperinsônia o dia todo, agitação ou desaceleração psicomotora. Então, por exemplo, vamos supor um paciente 1 e um paciente 2, que tiveram cinco séries de sintomas diferentes, né? O paciente 1 teve um humor depressivo, mas teve também perda de peso, insônia, agitação psicomotora e pensamentos suicidas. Porém, o paciente 2, ele teve diminuição do prazer,
+
+[02:31] ganho de peso em lugar de perda, hiperinsônia no lugar de insônia, desaceleração psicomotora no lugar de agitação e fatiga em lugar de pensamentos suicidas. Então, esses dois pacientes, os dois são diagnosticados com depressão, porém, não têm sintomas em comum. Então, e alguns desses sintomas não podem ser avaliados em modelos animais. Então, é muito difícil chegar a um modelo animal que consiga avaliar todos os sintomas de uma doença neuropsiquiátrica.
+
+[03:03] Então, esses modelos vão ter algumas limitações, né? As limitações principais vão ser que não todos os sintomas podem ser avaliados. Não são os mesmos sintomas que a gente observa em animais, que a gente observa em humanos, por exemplo. Os transtornos obsessivos em humanos podem ser produzidos por diferentes coisas. Nos animais, geralmente, uma limpeza compulsiva, um aliciamento compulsivo, até que acabam se machucando.
+
+[03:32] A influência genética dessas doenças é muito forte, mas também tem um componente ambiental, como a gente já discutiu em vídeos anteriores. E esses dois parâmetros não sempre são reproduzíveis em modelos animais. Às vezes, a gente consegue avaliar os problemas, as diferenças genéticas. Às vezes, a gente consegue avaliar os componentes ambientais. A maior parte dos modelos animais de doenças neuropsiquiátricas é feita em camundongos, porque são animais de fácil manipulação.
+
+[04:03] Eles são isogênicos, quer dizer que todos têm mais ou menos o mesmo genoma. E eles são muito mais parecidos, evolutivamente, com os humanos, que, por exemplo, os ratos. Vamos começar com uma doença psiquiátrica, que é a esquizofrenia. E a esquizofrenia tem muitos sintomas. A esquizofrenia pode ter sintomas positivos, que são, por exemplo, as alucinações,
+
+[04:32] alucinações auditivas, alucinações visuais. Tem os sintomas negativos, que é perda da interação social. Os positivos são sempre uma coisa a mais, os negativos são coisas a menos. E os sintomas cognitivos também. Então, pode ser, por exemplo, dificuldade no aprendizado e problemas desse tipo. No laboratório, não tem muitos testes que possam ser feitos
+
+[05:02] para avaliar a esquizofrenia. Um dos testes que a gente faz se chama prepulse inhibition, ou PPI, é a inibição de prepulso, mas não é exclusivo da esquizofrenia. O que acontece é que você coloca um animal dentro de uma caixa, por exemplo, e se você faz um barulho muito forte, o animal vai assustar. Mas se você faz primeiro um barulho pequenininho e depois um barulho muito forte, você avisa que o barulho forte vai vir. Quando chega o barulho forte, o animal não assusta.
+
+[05:33] Agora, com as pessoas que têm esquizofrenia, porque isso foi feito em humanos também, isso não acontece. As pessoas, elas escutam o barulho e quando vem o segundo barulho, sabendo que vai vir, ainda assim, elas assustam. Mas esse aqui não é um problema único da esquizofrenia. Alguns modelos animais de esquizofrenia que a gente tem hoje em dia são, por exemplo, os animais transgênicos. Eles vão afetar os receptores glutamatérgicos do tipo NMDA,
+
+[06:01] que a gente já falou um pouquinho quando falamos de long-term potentiation. Também tem modelos animais com infecções pré-natais com o vírus da influência, que é um modelo muito controverso e que até hoje em dia não foi mostrado que a infecção de mulheres embarassadas com influência possa gerar crianças com esquizofrenia. Mas foi feito para tentar avaliar essa possibilidade. Tem modelos farmacológicos com algumas drogas,
+
+[06:31] como feniciclidina, ketamina, que vão fazer uma correlação com sintomas positivos. E tem também lesões específicas em regiões do cérebro. Esse aqui foi o meu trabalho de mestrado, por exemplo. Eu trabalhei, como eu falei antes, com macaco e eles tinham que mostrar se eles eram iludidos ou não por essa ilusão aqui que era chamada de Müller-Leier. E eu percebi que quando eles tomavam uma droga,
+
+[07:02] uma droga chamada MK801, que é parecida com a ketamina, ela induz os sintomas positivos semelhantes aos sintomas positivos da esquizofrenia, os animais eram menos inibidos à ilusão do que quando eles não estavam sob o efeito das drogas. Nas primeiras quatro linhas eles não estão sob o efeito das drogas e nas últimas quatro também não. Nas quatro linhas no meio eles estão sob o efeito do MK801.
+
+[07:31] Então não tem muitos testes que possam ser feitos para avaliar, para validar o modelo de esquizofrenia. Em relação aos modelos animais de depressão, também são bastante complicados, porque tem tanto causas genéticas como ambientais. Temos muito mais conhecimento dessa doença que de outras, porém não existe nenhuma anormalidade suficientemente consistente para que a gente consiga diagnosticar os sujeitos
+
+[08:00] ou validar os modelos animais. Como eu já falei, vai ser diagnosticado baseado num conjunto de sintomas e só uma parte desses sintomas pode ser avaliado objetivamente em roedores, como as variações no sistema homeostásico, a anedônia, que é a falta de interesse, e os comportamentos psicomotores. Tem vários modos de gerar esses modelos animais também. Os mais conhecidos são os paradigmas de estresse crônico.
+
+[08:30] A gente aqui no vídeo tem o estresse crônico de derrota social. Vai ter uma mãe que vai ser colocada com os filhotes dentro de uma caixa e essa mãe vai ter a tendência de colocar todos os filhotes, a caixa vai ser dividida em quatro partes, vai ter a tendência de colocar todos os filhotes numa parte só e depois eles vão introduzir um macho dentro dessa caixa. E a fêmea vai começar a brigar com o macho. Então esse aqui vai ser o estresse crônico, né?
+
+[09:01] Estresse crônico de derrota social. Mas tem outros tipos também. Estresse crônico é muito comum, crônico leve, crônico imprevisível, nos primeiros anos de vida com a separação maternal, então eles vão separar os filhotinhos da mãe, ou o isolamento social. E eles observaram também que a perturbação da homeostasia de glicocorticoides producia anedônia. Então eles vão fazer tratamento crônico com glicocorticoides e ou animais modificados geneticamente para serem resistentes às glicocorticoides.
+
+[09:31] Alguns métodos de validação dos modelos animais de depressão podem ser alguns que a gente já viu, né? O labirinto em cruz elevado, isso é porque os animais vão ter mais tendência em ficar nos lados cobertos do labirinto e não vão ter tanta tendência em explorar, né? A mesma coisa com o campo aberto, os animais vão ter mais tendência em caminhar ao redor das paredes do labirinto aberto que é explorar, né?
+
+[10:00] E o teste da caixa luminosa escura, como eu falei no outro vídeo, os ratos ou camundongos, eles têm maior tendência a ficar na caixa escura. Esses animais não vão ter tanta facilidade em explorar o ambiente. O desordem bipolar em humanos vai se apresentar com episódios de mania, com ou sem depressão e vai ter uma influência genética. Em modelos animais, é utilizado psicoestimulantes, principalmente como cocaína ou anfetaminas. Também podem ser modelos baseados em convulsões
+
+[10:31] ou animais transgênicos, que a gente vai conversar um pouquinho mais pra frente. Aqui temos um pequeno resumo de tudo que eu acabei de falar, né? Quais que são os problemas com os modelos genéticos, os farmacológicos, os ambientais e com as leções e a estimulação elétrica, para que vocês consigam entender quais que são as vantagens e as desvantagens dos modelos animais. Na próxima aula, a gente vai conversar um pouquinho sobre as novas técnicas
+
+[11:00] no estudo das neurociências e vamos fazer para isso um pequeno resumo de genética e como que são os conceitos genéticos que precisamos para abordar esse novo tema. Até a próxima!

@@ -1,0 +1,66 @@
+Consolidação da Memória e Novas Pesquisas
+Curso: Neurociências do Desenvolvimento Humano
+Disciplina: Evolução das Neurociências
+Unidade 3: Cognição, Aprendizado e Memória
+Aula 3 | Parte 1 | Duração: 14:35
+Fonte: legendas automáticas da videoaula (Português BR), com tempos aproximados. Texto não revisto contra o áudio.
+
+[00:00] Olá, nesse novo vídeo da nossa disciplina Evolução das Neurociências, vamos conversar sobre a consolidação da memória e as novas pesquisas que estão sendo realizadas em esse campo. Então, o Kandel, que a gente conversou na aula passada, também estava interessado em saber como que era essa transformação de memória de curto ao longo prazo. E ele observou que tem tanto mudanças genéticas quanto modificação das sinapses. A mudança genética vai ser susceptível da regulação
+
+[00:33] baseada no ambiente e os neurônios vão conseguir modificar sinapses específicas. Portanto, a consolidação da memória vai depender só de um número específico de sinapses. Então, como que é esse processo? A gente conversou no vídeo anterior sobre a plícia. Aqui vocês podem pensar uma vez mais que esse aqui é o neurônio sensorial da plícia, aquele que recebe a informação de que o sifão
+
+[01:00] está sendo estimulado. Esse aqui é um neurônio, um interneurônio que vai facilitar ou não o envio desse sinal para o neurônio motor, que é esse aqui em verde. Vamos supor, então, que a gente está querendo consolidar a memória. Então, vai ter uma facilitação da condução do sinal elétrico do neurônio pré-sináptico para o neurônio pós-sináptico. Então, vamos, uma vez mais, pensar que tem essa
+
+[01:30] facilitação. O interneurônio vai liberar serotonina, vai ativar adenilatociclase e adenilatociclase vai produzir AMP cíclico, que vai ativar a proteína sinácea, mas a proteína sinácea vai inativar o canal de potássio, por exemplo, mas também ela vai fosforilar algumas proteínas que são chamadas de CREB, que estão dentro do núcleo. O CREB, ele vai permitir, vai estimular a tradução específica de alguns genes. Então, vai primeiro fazer a transcrição
+
+[02:08] para gerar um RNA mensageiro e depois a tradução formando uma proteína. Vários tipos de proteínas diferentes vão ser produzidos. Por exemplo, a gente tem aqui a ubiquitina hidroxilase. Essa ubiquitina hidroxilase, ela vai desativar essa outra proteína que ela acaba inativando a adenilatociclase, a proteína que
+
+[02:38] fosforila. Então, a proteína que fosforila vai ficar permanentemente ativa. Isso quer dizer que esses canais de potássio vão ser permanentemente inativados. Então, o potássio não vai ter tanta facilidade para sair da célula. Outra proteína que vai ser produzida também vai favorecer a tradução de uma proteína específica, específica. Nesse caso aqui, a gente tem uma proteína não identificada que vai estimular o
+
+[03:03] crescimento sináptico. Então, se a gente observa o circuito de um ponto de vista um pouquinho mais macroscópico, a gente vai ver que esse neurônio sensorial vai criar uma nova sinapse que vai ajudar a estimular esse neurônio motor muito mais facilmente. Então, esse processo, esse mecanismo, são mecanismos duradouros e que vão favorecer a transformação da memória de corto prazo a largo prazo.
+
+[03:33] Vamos conversar, porque até agora a gente já falou sobre habituação, sensibilização, que são processos que são bastante comuns a todos os animais. Mas uma coisa que é muito difícil de estudar é a memória declarativa. Lembrem que a memória declarativa é aquela memória consciente. A gente divide a memória declarativa em dois, que é a episódica e a semântica. A episódica é a memória dos fatos da vida própria e a
+
+[04:02] semântica dos fatos gerais, das palavras, etc. Então, é difícil estabelecer como que a gente pode avaliar isso num animal, por exemplo. Mas essa memória declarativa se associa com o conhecimento que o ser vivo tem do mundo ao redor dele, né? Então, a localização seria um tipo de memória declarativa. O Kiv e Dostrovsky, dois pesquisadores, eles descobriram um grupo de neurônios piramidais dentro do hipocampo que eles vão estar envolvidos com a memória
+
+[04:37] espacial. Eles vão disparar quando o animal se encontra numa posição determinada do ambiente. Por exemplo, a gente aqui consegue ver um percurso em que o animal, seguindo esse percurso, ativou oito células de lugar diferentes. Cada vez que o animal está em um lugar específico, uma célula de lugar é ativada. Então, esse aqui
+
+[05:02] está dando basicamente um mapa também da localização do animal no espaço. Essas células de lugar, elas vão gerar um campo de lugar, né? Assim como a gente fala de campo receptivo no dedo, no sistema somato sensorial, campo de visão no sistema visual, as células de memória que estão envolvidas com o lugar vão criar um campo
+
+[05:31] de lugar, que é uma representação interna do espaço que é ocupado pelo animal. Então, aparentemente, esse armazenamento de memórias no hipocampo, esse armazenamento de lugar, né? Dessa memória de lugar no hipocampo vai estar relacionada com mudança nas forças das sinapses em grandes conjuntos de neurônios membros interconectados. E o hipocampo tem uma característica muito particular, que foi onde foi descoberto o mecanismo de potenciação de longo prazo. Então, esse mecanismo, a gente já conversou nas
+
+[06:07] últimas quatro, cinco aulas várias vezes desse mecanismo, basicamente é um aumento persistente da força sináptica após a estimulação repetida de uma sinapse, né? Isso vai gerar modificações genéticas, geralmente um aumento no número de receptores e uma maior liberação de neurotransmissores. E as sinapses que são submetidas a um LTP, a um long time pronunciation, potenciação de longo prazo, elas tendem a ter mais
+
+[06:35] respostas a estímulos do que outras sinapses, elas são mais estimuláveis, elas reagem mais facilmente. Vamos conversar um pouquinho como que isso acontece? Vamos supor que a gente tem dois neurônios que estão sendo estimulados com frequência, sim? O primeiro que a gente viu vai ser que vai ser criado um potencial de ação. Esse potencial de ação vai ser transmitido de um neurônio para o neurônio seguinte e quando o
+
+[07:02] potencial de ação chega no neurônio seguinte, o neurônio pós-sináptico, neurotransmissores são liberados. Se essa estimulação é bastante frequente, uma grande quantidade de neurotransmissores vai ser liberada. Esses neurotransmissores vão ativar receptores, nesse caso aqui a gente tem um canal ionotrópico, é um receptor que quando ele é ativado ele abre um canal e, por exemplo, nesse caso aqui,
+
+[07:32] íon sódio entram dentro da célula, só que como o número de neurotransmissores era muito grande, uma grande quantidade de receptores de íon sódio vão entrar dentro da célula. Isso vai gerar que nesse outro receptor, que se chama NMDA, receptor de tipo NMDA, acha uma carga positiva muito grande, ele já está ativado, mas ele não permite a entrada de íons cálcio porque ele tinha esse íon magnésio aqui no centro. Só que quando
+
+[08:00] tem uma grande quantidade de íons sódio do outro lado da membrana, esse íon magnésio ele é expulsado, ele é repelido, porque tem muita carga positiva aqui. Então esse íon magnésio sai do centro do canal e os íons cálcio eles conseguem entrar dentro da célula. Quando essa estimulação, como a gente conversou, ela é repetida, esse mecanismo vai começar a acontecer. Não vão ser só estimulados os receptores ionotrópicos normais, também vão ser estimulados outros tipos de receptores
+
+[08:35] ionotrópicos, chamados receptores de tipo NMDA. E com o influxo de cálcio dentro da célula, duas coisas vão acontecer. A primeira é a chamada fase inicial do LTP e o que vai acontecer vai ser que o cálcio vai se unir a alguma proteína que vai permitir a liberação de receptores na membrana, incorporação de receptores na membrana. O cálcio, vocês lembram, ele funciona para a fusão das vesículas na
+
+[09:05] membrana e essa vesícula que já tem transmissores que já estavam sintetizados dentro da célula, eles vão ser colocados colocados na membrana pós-sináptica. Então, com uma menor quantidade de neurotransmissores, essa célula vai ser estimulada. Na fase mais tardia, o cálcio vai ativar essas proteínas Krebs que a gente viu também na consolidação da memória a longo prazo e o que vai acontecer vai ser que a proteína Krebs vai estimular a
+
+[09:38] produção de novo, produção de novo, quer dizer, produzir do zero, né? A criação de novos receptores. E também vai estimular a produção de, por exemplo, dendritos. Então, essas duas células vão estar conectadas entre si muito mais fortemente. Aqui a gente tem uma outra imagem, só representando a mesma coisa, sim?
+
+[10:00] A liberação de um neurotransmissor vai gerar um influxo de cálcio, isso vai gerar um aumento na quantidade de receptores aqui, por exemplo. E essa retroalimentação também é no sentido contrário. O neurônio pré-sináptico também vai ser estimulado a, por exemplo, produzir muito mais neurotransmissores que antes, gerando um influxo maior de cálcio, gerando uma quantidade maior de receptores. Então, as mudanças do LTP são mudanças que também são duradouras e que envolvem um processo genético, tem um processo genético por trás.
+
+[10:39] Uma outra descoberta bastante recente vai ser a célula de memória. Estas células de memória associativas são células, primeiro foram observadas na memória, no córtex visual, mas já foram encontradas em outras regiões do cérebro. E são células corticais que disparam enquanto tem processos de aprendizado a corto prazo, que a gente chama de memória operacional, memória de trabalho.
+
+[11:07] Então, a memória de curto prazo e a memória de longo prazo, segundo esses experimentos, elas acabam compartilhando as mesmas redes corticais. Mas esses neurônios de memória e células associativas, elas vão disparar especificamente com a memória a curto prazo. E vai ser específico, por exemplo, na visão para um objeto. Então, eu vejo a maçã, vai disparar um neurônio específico, que vai interagir com outro grupo de neurônios para fazer o processamento da palavra, por exemplo.
+
+[11:38] Então, essa aqui é memória de trabalho, porque eu estou associando uma palavra com sua imagem. A mesma coisa com as outras frutas, e quando eu tenho as três frutas, os três grupos de neurônios vão disparar juntos. Existem muitas teorias, duas na verdade, em relação ao armazenamento da memória. A primeira teoria vai ser que o armazenamento está numa região específica do cérebro, voltando outra vez à hipótese localizacionista.
+
+[12:08] Então, a codificação vai ser feita pela atividade de neurônios específicos. E tem outra teoria que fala que as memórias são uma atividade integrada do cérebro. Então, que não tem uma região específica que guarda as memórias, senão que as memórias estão todas espalhadas em diferentes regiões do cérebro. Até agora, a gente não consegue saber qual das duas teorias é certa,
+
+[12:33] mas o mais importante nesse momento não é tanto aonde que estão localizadas as memórias, senão identificar as unidades funcionais da organização neural que permite estabelecer aonde que estão as memórias localizadas. A gente consegue ver, a gente tem, desculpa, a definição do engrama. O engrama foi uma palavra que apareceu uns 200 anos atrás,
+
+[13:01] que basicamente identifica uma série de mudanças no sistema nervoso que são subjacentes ao armazenamento da memória. Seria como um registro das experiências. E a gente tem um experimento aqui, que em verde a gente consegue ver as células que estão envolvidas na formação de um engrama específico, por exemplo. Então, como eu falei antes, o ponto principal agora não é tanto saber aonde que estão as memórias, senão qual que é a unidade funcional encarregada de armazenar essas memórias.
+
+[13:31] Um outro descobrimento bastante importante, também muito recente, é os neurônios espelho. Esses neurônios são neurônios visuais e motores que vão se relacionar com processos fundamentais no aprendizado, porque eles medeiam a imitação e o aprendizado de novos comportamentos, principalmente em primatas superiores, que foi identificado até agora, mas também foi observado em humanos. E as implicações desses tipos celulares no aprendizado e em outros processos cognitivos,
+
+[14:01] ainda é discutido, ainda não se sabe realmente se eles participam ou não, mas é um descobrimento bastante recente que permitiria que os animais, os primatas superiores e os humanos, logicamente, conseguissem aprender imitando outra pessoa ou outro animal. Na próxima aula, a gente vai falar sobre emoções, vamos conversar sobre os antecedentes históricos no estudo das emoções, o que é uma emoção e como ela é representada no cérebro.
+
+[14:33] Até a próxima!
